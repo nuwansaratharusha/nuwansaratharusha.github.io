@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tharusha Nuwansara">
+  <rect width="64" height="64" rx="14" fill="#050507"/>
+  <path d="M32 10L51 17.4v15.1c0 9.7-7.8 16-19 19.6-11.2-3.6-19-9.9-19-19.6V17.4L32 10z" fill="none" stroke="#ff6207" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M21 25h22M32 25v18" fill="none" stroke="#f5f6f8" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

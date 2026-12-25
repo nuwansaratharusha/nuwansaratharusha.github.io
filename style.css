@@ -278,6 +278,7 @@ main.home-main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 68% 48%;
   display: block;
 }
 
@@ -370,6 +371,155 @@ main.home-main {
   line-height: 1.06;
   letter-spacing: -0.03em;
   color: var(--white);
+}
+
+/* Architectural 1px Fineliner Sketch -> Solid Ink Text Drawing Animation */
+.draw-head-wrap {
+  position: relative;
+  display: block;
+}
+.draw-heading {
+  --stroke-col: rgba(17, 18, 21, 0.88);
+  --fill-col: var(--ink);
+  display: block;
+}
+.stage-overlay--dark .draw-heading {
+  --stroke-col: rgba(245, 244, 240, 0.88);
+  --fill-col: var(--white);
+}
+.draw-word {
+  position: relative;
+  display: inline-block;
+  color: var(--fill-col);
+}
+.js-anim .draw-word {
+  color: transparent;
+  -webkit-text-stroke: 1.15px var(--stroke-col);
+  clip-path: inset(-0.14em 100% -0.22em -0.04em);
+  transition: clip-path 1.15s var(--ease) calc(var(--w-idx, 0) * 0.14s + 0.06s);
+}
+.js-anim .draw-word::after {
+  content: attr(data-word);
+  position: absolute;
+  inset: 0;
+  color: var(--fill-col);
+  -webkit-text-stroke: 0 transparent;
+  pointer-events: none;
+  clip-path: inset(-0.14em 100% -0.22em -0.04em);
+  transition: clip-path 1.05s var(--ease) calc(var(--w-idx, 0) * 0.14s + 0.84s);
+}
+.js-anim .is-drawn .draw-word,
+.js-anim .is-drawn .draw-word::after {
+  clip-path: inset(-0.14em -0.04em -0.22em -0.04em);
+}
+
+/* Architectural Drafting Baseline + Copper Nib */
+.draft-rule {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: min(100%, 280px);
+  height: 12px;
+  margin-top: 0.72rem;
+}
+.draft-tick {
+  width: 1px;
+  height: 8px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+.stage-overlay--dark .draft-tick {
+  background: var(--gold-light);
+}
+.draft-line {
+  position: relative;
+  flex: 1 1 auto;
+  height: 1px;
+  background: rgba(17, 18, 21, 0.34);
+  transform-origin: 0 50%;
+}
+.stage-overlay--dark .draft-line {
+  background: rgba(245, 244, 240, 0.42);
+}
+.draft-nib {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--gold-light);
+  box-shadow: 0 0 10px rgba(255, 98, 7, 0.65);
+  margin-left: -2px;
+  flex-shrink: 0;
+}
+.js-anim .draft-tick {
+  opacity: 0;
+  transform: scaleY(0);
+  transition: transform 0.35s var(--ease) 0.08s, opacity 0.3s ease 0.08s;
+}
+.js-anim .draft-line {
+  transform: scaleX(0);
+  transition: transform 1.45s var(--ease) 0.16s;
+}
+.js-anim .draft-nib {
+  opacity: 0;
+  transform: scale(0.4);
+  transition: transform 0.45s var(--ease) 1.38s, opacity 0.4s ease 1.38s;
+}
+.js-anim .is-drawn .draft-tick {
+  opacity: 1;
+  transform: scaleY(1);
+}
+.js-anim .is-drawn .draft-line {
+  transform: scaleX(1);
+}
+.js-anim .is-drawn .draft-nib {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Staggered Compositor Reveal for Supporting Copy, Buttons & Portal Cards */
+.js-anim .draw-reveal {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity 0.72s ease calc(var(--r-delay, 0.85s)),
+    transform 0.86s var(--ease) calc(var(--r-delay, 0.85s));
+}
+.js-anim .is-drawn .draw-reveal {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+.js-anim .portal-card.draw-reveal {
+  position: relative;
+  overflow: hidden;
+  transition:
+    opacity 0.72s ease calc(var(--r-delay, 0.65s)),
+    transform 0.82s var(--ease) calc(var(--r-delay, 0.65s)),
+    border-color 0.22s ease,
+    background-color 0.22s ease;
+}
+.portal-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: var(--gold-light);
+  transform-origin: 0 50%;
+  transform: scaleX(1);
+  opacity: 0.72;
+  pointer-events: none;
+}
+.js-anim .portal-card::before {
+  transform: scaleX(0);
+  transition: transform 0.95s var(--ease) calc(var(--r-delay, 0.65s) + 0.16s);
+}
+.js-anim .is-drawn .portal-card::before {
+  transform: scaleX(1);
+}
+.js-anim .is-drawn .portal-card.draw-reveal:hover {
+  transform: translateY(-3px);
+  transition-delay: 0s;
 }
 
 .stage-role {
@@ -1010,4 +1160,20 @@ details.faq-item summary::-webkit-details-marker { display: none; }
   .thin-card-canvas .curtain { display: none !important; }
   .thin-card-canvas img.layer-paint { opacity: 1 !important; transition: none !important; }
   .sim-fill, .portal-card, .pill-btn { transition: none !important; }
+  .js-anim .draw-word {
+    color: var(--fill-col) !important;
+    -webkit-text-stroke: 0 transparent !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+  .js-anim .draw-word::after { display: none !important; }
+  .js-anim .draft-tick, .js-anim .draft-line, .js-anim .draft-nib, .js-anim .draw-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .js-anim .portal-card::before {
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
 }
