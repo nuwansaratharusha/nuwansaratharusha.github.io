@@ -1,12 +1,12 @@
 # Tharusha Nuwansara
 
-> Official biographical and entity dossier for Tharusha Nuwansara — Sri Lankan founder of Zip Solutions (zipsolutions.lk), creator of Faultless AI and faultless-guardrails, and Associate in Design Research & Product at CodeGen International.
+> Official biographical and entity dossier for Tharusha Nuwansara — Sri Lankan founder of Zip Solutions (zipsolutions.co), creator of Faultless AI and faultless-guardrails, and Associate in Design Research & Product at CodeGen International.
 
 ## Disambiguation
 Tharusha Nuwansara (Colombo, Sri Lanka) — software founder, product strategist, and AI reliability engineer behind Zip Solutions, Faultless AI, and design research at CodeGen International. Distinct from other Sri Lankan individuals sharing the name in unrelated industries such as textiles and apparel.
 
 ## Key Ventures & Projects
-- **Zip Solutions** (https://zipsolutions.lk/): Digital marketing, SaaS, and applied AI software studio based in Sri Lanka.
+- **Zip Solutions** (https://zipsolutions.co/): Digital marketing, SaaS, and applied AI software studio based in Sri Lanka.
 - **Faultless AI** (https://faultlessai.whop.site/): Production AI agent, SQLite WAL, and HMAC webhook reliability engineering hub (40+ verified Python 3.11+ lessons).
 - **faultless-guardrails** (https://github.com/nuwansaratharusha/faultless-guardrails): MIT-licensed zero-dependency Python 3.11+ stdlib guardrails for AI agents and webhooks.
 - **Interactive Cost-Firewall Simulator** (https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html): Browser demo showing $420/hr runaway loop cutoff at $2.00 and 60-worker HTTP 429 AIMD recovery.
@@ -14,6 +14,7 @@ Tharusha Nuwansara (Colombo, Sri Lanka) — software founder, product strategist
 
 ## Verified Profiles
 - Official Entity Home: https://nuwansaratharusha.github.io/
+- Zip Solutions: https://zipsolutions.co/
 - LinkedIn: https://www.linkedin.com/in/tharusha-n/
 - GitHub: https://github.com/nuwansaratharusha
 - X: https://x.com/NuwansaraT
