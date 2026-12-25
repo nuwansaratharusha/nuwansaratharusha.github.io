@@ -7,16 +7,17 @@
   <meta name="description" content="Official monograph, biography, software systems, and publications of Tharusha Nuwansara — Sri Lankan founder of Zip Solutions (zipsolutions.co), creator of Faultless AI and faultless-guardrails, and Associate in Design Research &amp; Product at CodeGen International." />
   <meta name="author" content="Tharusha Nuwansara" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="theme-color" content="#e9e2d4" />
+  <meta name="theme-color" content="#ece5d8" />
   <link rel="canonical" href="https://nuwansaratharusha.github.io/" />
   <link rel="alternate" type="text/plain" href="https://nuwansaratharusha.github.io/llms.txt" title="LLM Entity Dossier" />
-  <link rel="preload" as="image" href="./art/plate-i-observatory.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/sketch-01.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/plate-01.jpg" fetchpriority="high" />
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI" />
-  <meta property="og:description" content="Official monograph, open-source systems, and publications of Tharusha Nuwansara — Sri Lankan product strategist, founder of Zip Solutions, and creator of Faultless AI." />
+  <meta property="og:description" content="Official fine-art gallery monograph, open-source systems, and publications of Tharusha Nuwansara — founder of Zip Solutions and creator of Faultless AI." />
   <meta property="og:url" content="https://nuwansaratharusha.github.io/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/228377590?v=4" />
-  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/plate-i-observatory.jpg" />
+  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/plate-01.jpg" />
   <meta property="profile:first_name" content="Tharusha" />
   <meta property="profile:last_name" content="Nuwansara" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -39,53 +40,62 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@300;400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
   <style>
     :root {
       color-scheme: light dark;
-      --font-editorial: 'Newsreader', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-editorial: 'Newsreader', Georgia, 'Times New Roman', serif;
       --font-grotesk: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
       --font-crest: 'Cinzel', Georgia, serif;
       --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
 
-      /* Sunlit Limestone Plaster (Default) */
-      --bg: #e9e2d4;
-      --bg-fallback-grad: radial-gradient(ellipse 900px 620px at 78% 12%, rgba(255, 246, 220, 0.72), transparent 64%), radial-gradient(ellipse 760px 580px at 18% 78%, rgba(202, 189, 164, 0.42), transparent 62%);
-      --ink: #121316;
+      /* Sunlit Venetian Limestone Gallery (Default) */
+      --bg: #ece5d8;
+      --paper: #f2ebdd;
+      --paper-edge: #d8cebc;
+      --ink: #16171a;
       --ink-soft: #434039;
-      --ink-muted: #5d584e;
-      --rule: rgba(18, 19, 22, 0.16);
-      --rule-strong: rgba(18, 19, 22, 0.34);
-      --surface-veil: rgba(246, 241, 231, 0.56);
-      --drawer-bg: rgba(235, 228, 214, 0.96);
+      --ink-muted: #5d574c;
+      --rule: rgba(22, 23, 26, 0.14);
+      --rule-strong: rgba(22, 23, 26, 0.30);
+      --surface-veil: rgba(247, 242, 232, 0.62);
+      --drawer-bg: rgba(236, 229, 216, 0.97);
       --accent: #1d3575;
       --gold: #8c5d12;
+      --gold-sheen: rgba(255, 236, 179, 0.38);
       --ok: #0e6346;
       --danger: #9e2626;
-      --shadow-art: 0 26px 60px -24px rgba(18, 19, 22, 0.28);
+      --shadow-art: 0 26px 54px -26px rgba(22, 23, 26, 0.28), 0 6px 18px -10px rgba(140, 93, 18, 0.12);
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
       --pad-x: clamp(1.25rem, 4.2vw, 3.8rem);
-      --gutter: clamp(1rem, 2.2vw, 2rem);
+      --gap-gallery: clamp(1.75rem, 3.6vw, 3.4rem);
     }
 
     :root[data-theme="dark"] {
       --bg: #101218;
-      --bg-fallback-grad: radial-gradient(ellipse 900px 620px at 78% 12%, rgba(228, 180, 92, 0.14), transparent 64%), radial-gradient(ellipse 760px 580px at 18% 78%, rgba(58, 72, 112, 0.24), transparent 62%);
+      --paper: #1b1f2a;
+      --paper-edge: #2b3142;
       --ink: #f1eee7;
-      --ink-soft: #c4bfb5;
+      --ink-soft: #c5bfb4;
       --ink-muted: #98938a;
-      --rule: rgba(241, 238, 231, 0.16);
-      --rule-strong: rgba(241, 238, 231, 0.36);
-      --surface-veil: rgba(20, 23, 31, 0.56);
+      --rule: rgba(241, 238, 231, 0.14);
+      --rule-strong: rgba(241, 238, 231, 0.34);
+      --surface-veil: rgba(22, 25, 34, 0.66);
       --drawer-bg: rgba(14, 16, 22, 0.97);
       --accent: #9ab2ff;
       --gold: #e4b45c;
+      --gold-sheen: rgba(228, 180, 92, 0.24);
       --ok: #5cd6a9;
       --danger: #f07b7b;
-      --shadow-art: 0 30px 68px -22px rgba(0, 0, 0, 0.72);
+      --shadow-art: 0 28px 60px -24px rgba(0, 0, 0, 0.68);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
+
+    /* Zero italic typography anywhere across the entire monograph */
+    html, body, em, i, cite, dfn, address, q, blockquote {
+      font-style: normal;
+    }
 
     html {
       scroll-behavior: smooth;
@@ -99,12 +109,11 @@
       font-weight: 400;
       color: var(--ink);
       background-color: var(--bg);
-      background-image: var(--bg-fallback-grad);
-      line-height: 1.62;
+      line-height: 1.56;
       max-width: 100%;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
-      transition: background-color 0.55s ease, color 0.45s ease;
+      transition: background-color 0.5s ease, color 0.4s ease;
     }
 
     @media (hover: hover) and (pointer: fine) {
@@ -145,15 +154,6 @@
       border-radius: 2px;
     }
 
-    code {
-      font-family: var(--font-mono);
-      font-size: 0.84em;
-      padding: 0.08em 0.34em;
-      border: 1px solid var(--rule);
-      background: var(--surface-veil);
-      border-radius: 2px;
-    }
-
     .tabular { font-variant-numeric: tabular-nums; }
 
     .sr-only {
@@ -182,7 +182,7 @@
     }
     .skip-link:focus { left: 1rem; }
 
-    /* Fixed Full-Viewport Sculpted Limestone WebGL Canvas */
+    /* Fixed Quiet Venetian Limestone WebGL Canvas */
     #plaster-webgl {
       position: fixed;
       inset: 0;
@@ -193,22 +193,7 @@
       display: block;
     }
 
-    /* Ultra-subtle static film/plaster grain overlay (no scroll repaint) */
-    .plaster-grain {
-      position: fixed;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      opacity: 0.045;
-      background-image: radial-gradient(rgba(18, 19, 22, 0.55) 0.5px, transparent 0.5px);
-      background-size: 4px 4px;
-    }
-    :root[data-theme="dark"] .plaster-grain {
-      opacity: 0.055;
-      background-image: radial-gradient(rgba(241, 238, 231, 0.4) 0.5px, transparent 0.5px);
-    }
-
-    /* Minimalist 4-Corner Spatial HUD (Immersive Garden Architecture) */
+    /* 4-Corner Spatial HUD */
     .hud {
       position: fixed;
       inset: 0;
@@ -217,7 +202,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: clamp(1rem, 2.2vw, 1.75rem) var(--pad-x);
+      padding: clamp(0.9rem, 2vw, 1.55rem) var(--pad-x);
     }
     .hud-row {
       display: flex;
@@ -241,17 +226,9 @@
       letter-spacing: 0.04em;
       text-decoration: none;
       cursor: pointer;
-      transition: opacity 0.2s ease, color 0.2s ease;
+      transition: opacity 0.2s ease;
     }
-    .hud-control:hover {
-      opacity: 0.72;
-      color: var(--ink);
-    }
-
-    .hud-brand {
-      gap: 0.65rem;
-      text-decoration: none;
-    }
+    .hud-control:hover { opacity: 0.68; color: var(--ink); }
     .hud-crest {
       width: 24px;
       height: 26px;
@@ -270,14 +247,12 @@
     @media (max-width: 520px) {
       .hud-brand-text { display: none; }
     }
-
     .hud-actions {
       display: flex;
       align-items: center;
-      gap: clamp(0.7rem, 1.6vw, 1.4rem);
+      gap: clamp(0.75rem, 1.8vw, 1.45rem);
       pointer-events: auto;
     }
-
     .theme-label-light,
     .theme-label-dark { display: inline; }
     :root[data-theme="dark"] .theme-label-light { display: none; }
@@ -299,25 +274,13 @@
     #menu-toggle:hover .menu-bars span:first-child { transform: translateX(3px); }
     #menu-toggle:hover .menu-bars span:last-child { transform: translateX(-3px); }
 
-    .hud-bottom-link {
-      font-size: 0.76rem;
-      letter-spacing: 0.03em;
-    }
-    .orbit-glyph {
-      width: 16px;
-      height: 16px;
-      display: inline-block;
-      transition: transform 0.55s var(--ease-out);
-    }
-    .hud-bottom-link:hover .orbit-glyph { transform: rotate(90deg); }
-
     .hud-chapter-status {
       pointer-events: none;
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;
-      font-size: 0.74rem;
-      letter-spacing: 0.06em;
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ink-soft);
     }
@@ -335,12 +298,8 @@
       transform-origin: 0 50%;
       transform: scaleX(0);
     }
-    @media (max-width: 560px) {
-      .hud-progress-track { width: 28px; }
-      .hud-chapter-text { font-size: 0.68rem; }
-    }
 
-    /* Full-Screen Architectural Index Overlay */
+    /* Full-Screen Architectural Index Drawer */
     .index-drawer {
       position: fixed;
       inset: 0;
@@ -354,18 +313,14 @@
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
-      transition: opacity 0.42s var(--ease-out), visibility 0.42s ease;
+      transition: opacity 0.4s var(--ease-out), visibility 0.4s ease;
     }
     .index-drawer.is-open {
       opacity: 1;
       visibility: visible;
       pointer-events: auto;
     }
-    .drawer-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+    .drawer-top { display: flex; justify-content: space-between; align-items: center; }
     .drawer-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
@@ -374,17 +329,9 @@
       margin: auto 0;
       padding: 2rem 0;
     }
-    @media (max-width: 820px) {
-      .drawer-grid { grid-template-columns: 1fr; gap: 2rem; }
-    }
-    .drawer-nav {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .drawer-nav li {
-      border-bottom: 1px solid var(--rule);
-    }
+    @media (max-width: 820px) { .drawer-grid { grid-template-columns: 1fr; } }
+    .drawer-nav { list-style: none; padding: 0; margin: 0; }
+    .drawer-nav li { border-bottom: 1px solid var(--rule); }
     .drawer-nav a {
       display: flex;
       align-items: baseline;
@@ -393,25 +340,17 @@
       padding: 0.85rem 0;
       text-decoration: none;
       font-family: var(--font-editorial);
-      font-size: clamp(1.7rem, 3.8vw, 3.1rem);
+      font-size: clamp(1.6rem, 3.6vw, 2.9rem);
       font-weight: 300;
       line-height: 1.08;
-      letter-spacing: -0.02em;
-      transition: transform 0.35s var(--ease-out), color 0.25s ease;
+      transition: transform 0.35s var(--ease-out), color 0.2s ease;
     }
-    .drawer-nav a:hover {
-      transform: translateX(10px);
-      color: var(--accent);
-    }
+    .drawer-nav a:hover { transform: translateX(10px); color: var(--accent); }
     .drawer-idx {
       font-family: var(--font-crest);
       font-size: 0.76rem;
       letter-spacing: 0.16em;
       color: var(--gold);
-    }
-    .drawer-meta-col {
-      font-size: 0.88rem;
-      color: var(--ink-soft);
     }
     .drawer-meta-label {
       font-size: 0.7rem;
@@ -424,7 +363,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem 1.2rem;
-      margin-bottom: 1.6rem;
+      margin-bottom: 1.5rem;
     }
     .drawer-links a {
       font-size: 0.88rem;
@@ -433,365 +372,347 @@
       padding-bottom: 0.15rem;
     }
 
-    /* Main Content Stage Above WebGL Plaster */
-    main {
-      position: relative;
-      z-index: 10;
-    }
-
-    .grid-wrap {
+    /* Main Gallery Container */
+    main { position: relative; z-index: 10; }
+    .wrap {
       width: 100%;
-      max-width: 1480px;
+      max-width: 1520px;
       margin: 0 auto;
       padding: 0 var(--pad-x);
     }
 
-    .grid-12 {
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: var(--gutter);
-      align-items: center;
-    }
-
-    /* Hero Stage (Immersive Garden Spatial Breathing Room) */
+    /* Hero Stage: Image-First Masterpiece with Live WebGL Sketch -> Paint */
     section.hero-stage {
       min-height: 94svh;
-      display: grid;
-      grid-template-rows: 1fr auto;
-      align-items: center;
-      padding: 6rem var(--pad-x) 4.8rem;
-      position: relative;
-    }
-    .hero-inner {
-      width: 100%;
-      max-width: 1480px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: var(--gutter);
-      align-items: center;
-    }
-    .hero-left {
-      grid-column: 1 / span 3;
-      font-size: 0.76rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-    }
-    .hero-center {
-      grid-column: 4 / span 7;
-    }
-    .hero-right {
-      grid-column: 11 / span 2;
-      text-align: right;
-      font-size: 0.76rem;
-      letter-spacing: 0.06em;
-      color: var(--ink-muted);
-    }
-    .hero-statement {
-      font-family: var(--font-editorial);
-      font-weight: 300;
-      font-size: clamp(2.5rem, 5.2vw, 5.1rem);
-      line-height: 1.04;
-      letter-spacing: -0.025em;
-      color: var(--ink);
-      will-change: transform, opacity;
-    }
-    .hero-statement em {
-      font-style: italic;
-      font-weight: 300;
-    }
-    .hero-eyebrow {
-      display: block;
-      font-family: var(--font-grotesk);
-      font-size: 0.74rem;
-      font-weight: 400;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 1.25rem;
-    }
-    .hero-sub {
-      margin: 1.6rem 0 0;
-      max-width: 44ch;
-      font-family: var(--font-grotesk);
-      font-size: 0.94rem;
-      font-weight: 300;
-      color: var(--ink-soft);
-      line-height: 1.65;
-    }
-    @media (max-width: 960px) {
-      .hero-left { grid-column: 1 / -1; margin-bottom: 0.4rem; }
-      .hero-center { grid-column: 1 / -1; }
-      .hero-right { grid-column: 1 / -1; text-align: left; margin-top: 1.8rem; }
-    }
-
-    .scroll-cue {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      color: var(--ink-muted);
-      font-size: 0.76rem;
-      letter-spacing: 0.08em;
-    }
-    .scroll-cue-line {
-      width: 1px;
-      height: 28px;
-      background: currentColor;
-      display: inline-block;
-      transform-origin: 50% 0%;
-      animation: cue-breathe 2.2s ease-in-out infinite;
-    }
-    @keyframes cue-breathe {
-      0%, 100% { transform: scaleY(0.45); opacity: 0.5; }
-      50% { transform: scaleY(1); opacity: 1; }
-    }
-
-    /* Editorial Masked Line Reveals */
-    .line-mask {
-      display: block;
-      overflow: hidden;
-      padding-bottom: 0.08em;
-      margin-bottom: -0.08em;
-    }
-    html.js-ready .line-inner {
-      display: block;
-      transform: translate3d(0, 108%, 0);
-      opacity: 0;
-      transition: transform 0.92s var(--ease-out), opacity 0.75s ease;
-    }
-    html.js-ready .is-revealed .line-inner,
-    html.js-ready .hero-stage .line-inner {
-      transform: translate3d(0, 0, 0);
-      opacity: 1;
-    }
-    .d1 { transition-delay: 0.06s !important; }
-    .d2 { transition-delay: 0.14s !important; }
-    .d3 { transition-delay: 0.22s !important; }
-    .d4 { transition-delay: 0.30s !important; }
-
-    html.js-ready [data-reveal] {
-      opacity: 0;
-      transform: translate3d(0, 26px, 0);
-      transition: opacity 0.82s var(--ease-out), transform 0.82s var(--ease-out);
-    }
-    html.js-ready [data-reveal].is-revealed {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-    }
-
-    /* Editorial Chapter Spacing */
-    section.chapter {
-      padding: clamp(5rem, 11vw, 9.5rem) 0;
-      position: relative;
-      scroll-margin-top: 2rem;
-    }
-    .chapter-eyebrow {
-      font-family: var(--font-grotesk);
-      font-size: 0.74rem;
-      font-weight: 400;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      margin-bottom: 1.1rem;
       display: flex;
       align-items: center;
-      gap: 0.7rem;
+      padding: clamp(5rem, 8vw, 6.5rem) 0 clamp(3.6rem, 6vw, 4.8rem);
     }
-    .chapter-roman {
-      font-family: var(--font-crest);
-      color: var(--gold);
-      font-weight: 600;
-      letter-spacing: 0.16em;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.42fr);
+      gap: clamp(2rem, 4.2vw, 4.4rem);
+      align-items: center;
+      width: 100%;
     }
-    .manifesto-lead {
-      font-family: var(--font-editorial);
-      font-weight: 300;
-      font-size: clamp(1.95rem, 3.6vw, 3.35rem);
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-    .manifesto-lead em { font-style: italic; }
-
-    .editorial-body {
-      font-family: var(--font-editorial);
-      font-weight: 300;
-      font-size: clamp(1.25rem, 1.9vw, 1.62rem);
-      line-height: 1.38;
-      color: var(--ink);
-    }
-    .editorial-body p { margin: 0 0 1.2rem; }
-    .editorial-body p:last-child { margin-bottom: 0; }
-
-    .micro-prose {
-      font-family: var(--font-grotesk);
-      font-size: 0.92rem;
-      font-weight: 300;
-      line-height: 1.72;
-      color: var(--ink-soft);
-    }
-    .micro-prose p { margin: 0 0 1rem; }
-
-    /* Grid Placements */
-    .col-1-7 { grid-column: 1 / span 7; }
-    .col-8-12 { grid-column: 8 / span 5; }
-    .col-1-5 { grid-column: 1 / span 5; }
-    .col-6-12 { grid-column: 6 / span 7; }
-    .col-1-6 { grid-column: 1 / span 6; }
-    .col-7-12 { grid-column: 7 / span 6; }
-    .col-2-11 { grid-column: 2 / span 10; }
-    .col-3-10 { grid-column: 3 / span 8; }
-    .col-1-12 { grid-column: 1 / -1; }
-    .center-text { text-align: center; }
-
     @media (max-width: 960px) {
-      .col-1-7, .col-8-12, .col-1-5, .col-6-12, .col-1-6, .col-7-12, .col-2-11, .col-3-10 {
-        grid-column: 1 / -1;
-      }
-      .order-mobile-1 { order: 1; }
-      .order-mobile-2 { order: 2; }
+      .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+    .hero-kicker {
+      display: block;
+      font-family: var(--font-crest);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.85rem;
+    }
+    .hero-title {
+      font-family: var(--font-editorial);
+      font-weight: 300;
+      font-size: clamp(2.65rem, 5.2vw, 4.8rem);
+      line-height: 1.03;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .hero-role {
+      margin: 1rem 0 0;
+      font-family: var(--font-grotesk);
+      font-size: clamp(0.88rem, 1.1vw, 0.98rem);
+      font-weight: 300;
+      color: var(--ink-soft);
+      max-width: 34ch;
+      line-height: 1.55;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.6rem;
+      align-items: center;
+      margin-top: 1.75rem;
+    }
+    .btn-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0.4rem 0;
+      font-family: var(--font-grotesk);
+      font-size: 0.82rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--ink);
+      cursor: pointer;
+      transition: gap 0.25s var(--ease-out), color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-line:hover {
+      gap: 0.8rem;
+      color: var(--accent);
+      border-bottom-color: var(--accent);
     }
 
-    /* Frameless Fine-Art Painting Stage + Shared WebGL Fluid Hover Canvas */
-    figure.art-stage {
+    /* Museum Canvas Frame (Zero rounded plastic boxes; crisp fine-art mount) */
+    figure.art-plate {
       margin: 0;
     }
-    .media-stage {
+    .hero-canvas-box {
       position: relative;
-      overflow: hidden;
       aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--paper);
       box-shadow: var(--shadow-art);
-      background: rgba(18, 19, 22, 0.08);
     }
-    .media-stage img {
+    .hero-canvas-box img.hero-fallback {
       display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transform: scale(1.03);
-      transition: transform 1.2s var(--ease-out);
     }
-    .art-stage.is-revealed .media-stage img {
+    #hero-gl {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    #hero-gl.is-ready { opacity: 1; }
+
+    /* Two-Stage Scroll-Driven Sketch -> Paint Canvas (Plates 02..18) */
+    .art-canvas {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: var(--shadow-art);
+    }
+    .art-canvas img.layer-sketch,
+    .art-canvas img.layer-paint {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .art-canvas img.layer-sketch {
+      z-index: 1;
+    }
+    /* Compositor-only archival paper curtain revealing the pencil sketch from left to right */
+    .sketch-curtain {
+      position: absolute;
+      inset: 0 -22% 0 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(96deg, rgba(242, 235, 221, 0) 0%, var(--paper) 14%, var(--paper) 100%);
+      transform: translate3d(0%, 0, 0);
+      will-change: transform;
+    }
+    /* Oil painting layer blooming cleanly over the finished pencil sketch */
+    .art-canvas img.layer-paint {
+      z-index: 3;
+      opacity: 0;
+      transform: scale(1.035);
+      will-change: opacity, transform;
+    }
+    /* Subtle golden sunlight wet-paint sheen sweeping diagonally during Stage 2 */
+    .paint-wash {
+      position: absolute;
+      inset: -15%;
+      z-index: 4;
+      pointer-events: none;
+      background: linear-gradient(108deg, transparent 28%, var(--gold-sheen) 49%, transparent 70%);
+      transform: translate3d(-120%, 0, 0);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+    /* Fine architectural pencil border drawing around the frame in Stage 1 */
+    .draft-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 5;
+      pointer-events: none;
+    }
+    .draft-svg rect {
+      fill: none;
+      stroke: var(--gold);
+      stroke-width: 1;
+      opacity: 0.42;
+      stroke-dasharray: 400;
+      stroke-dashoffset: 400;
+      vector-effect: non-scaling-stroke;
+    }
+    .art-canvas.is-painted .sketch-curtain,
+    .art-canvas.is-painted .draft-svg {
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .art-canvas.is-painted img.layer-paint {
+      opacity: 1;
       transform: scale(1);
     }
+
+    /* Shared Fluid Hover Lens Canvas */
     .plate-hover-gl {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
+      z-index: 6;
       pointer-events: none;
       opacity: 0;
-      transition: opacity 0.34s ease;
       display: block;
+      transition: opacity 0.3s ease;
     }
-    .plate-hover-gl.is-active {
-      opacity: 1;
-    }
-    figcaption.stage-cap {
+    .plate-hover-gl.is-active { opacity: 1; }
+
+    figcaption.plate-cap {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 0.75rem;
       flex-wrap: wrap;
-      margin-top: 0.8rem;
+      margin-top: 0.65rem;
       font-size: 0.72rem;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
-    .stage-cap-num {
+    .cap-num {
       font-family: var(--font-crest);
-      color: var(--gold);
       font-weight: 600;
+      color: var(--gold);
     }
-
-    /* Architectural Hairline Disambiguation & Dossier */
-    .disambig-strip {
-      margin-top: 1.8rem;
-      padding: 1rem 0 1rem 1.2rem;
-      border-left: 1px solid var(--gold);
-      font-size: 0.86rem;
+    .replay-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--rule-strong);
       color: var(--ink-soft);
-      line-height: 1.6;
+      font-family: var(--font-grotesk);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      min-height: 36px;
+      padding: 0.25rem 0;
+      cursor: pointer;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .replay-btn:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+    /* Section Spacing (Curated Gallery Margins) */
+    section.gallery-section {
+      padding: clamp(3.8rem, 7vw, 6.2rem) 0;
+      scroll-margin-top: 2rem;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: clamp(1.8rem, 3.2vw, 2.8rem);
+    }
+    .eyebrow {
+      font-family: var(--font-crest);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    .section-title {
+      font-family: var(--font-editorial);
+      font-weight: 300;
+      font-size: clamp(1.8rem, 3.2vw, 2.75rem);
+      line-height: 1.08;
+      color: var(--ink);
+    }
+    .section-note {
+      font-size: 0.88rem;
+      font-weight: 300;
+      color: var(--ink-soft);
+      max-width: 36ch;
+      margin: 0;
     }
 
-    aside.dossier-band {
-      margin-top: clamp(3.5rem, 6vw, 5.5rem);
-      padding-top: 2.2rem;
-      border-top: 1px solid var(--rule-strong);
-      border-bottom: 1px solid var(--rule);
-      padding-bottom: 2.4rem;
+    /* Beat I: Visual Provenance Diptych + Portrait */
+    .diptych-grid {
       display: grid;
-      grid-template-columns: 180px minmax(0, 1fr);
-      gap: clamp(1.5rem, 3.5vw, 3.2rem);
+      grid-template-columns: repeat(2, minmax(min(100%, 280px), 1fr));
+      gap: var(--gap-gallery);
       align-items: start;
     }
-    @media (max-width: 720px) {
-      aside.dossier-band { grid-template-columns: 1fr; }
+    @media (max-width: 780px) {
+      .diptych-grid { grid-template-columns: 1fr; }
     }
-    .dossier-portrait {
-      display: block;
+
+    aside.provenance-strip {
+      margin-top: clamp(2.2rem, 4vw, 3.4rem);
+      padding: 1.6rem 0;
+      border-top: 1px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 132px minmax(0, 1fr);
+      gap: clamp(1.2rem, 3vw, 2.4rem);
+      align-items: center;
+    }
+    @media (max-width: 680px) {
+      aside.provenance-strip { grid-template-columns: 1fr; }
+    }
+    .portrait-img {
       width: 100%;
-      max-width: 180px;
+      max-width: 132px;
       aspect-ratio: 1 / 1;
       object-fit: cover;
+      display: block;
       box-shadow: var(--shadow-art);
-      filter: contrast(1.02) saturate(0.95);
     }
-    .dossier-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1.1rem;
-    }
-    .dossier-name {
-      font-family: var(--font-editorial);
-      font-size: 1.75rem;
-      font-weight: 300;
-      letter-spacing: -0.015em;
-    }
-    .dossier-tag {
-      font-size: 0.7rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-family: var(--font-crest);
-    }
-    dl.spec-grid {
+    dl.facts-inline {
       margin: 0;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-      gap: 0.9rem 2rem;
-      border-top: 1px solid var(--rule);
-      padding-top: 1.1rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+      gap: 0.85rem 1.8rem;
     }
-    dl.spec-grid dt {
-      font-size: 0.68rem;
+    dl.facts-inline dt {
+      font-size: 0.66rem;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       color: var(--ink-muted);
-      margin-bottom: 0.22rem;
+      margin-bottom: 0.15rem;
     }
-    dl.spec-grid dd {
+    dl.facts-inline dd {
       margin: 0;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--ink);
-      line-height: 1.48;
     }
-    .profile-links {
+    .disambig-line {
+      margin: 1rem 0 0;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    .profile-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem 1.15rem;
-      margin-top: 1.35rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--rule);
+      gap: 0.35rem 1.15rem;
+      margin-top: 0.7rem;
     }
-    .profile-links a {
-      font-size: 0.78rem;
+    .profile-row a {
+      font-size: 0.76rem;
       letter-spacing: 0.04em;
       text-decoration: none;
       color: var(--ink-soft);
@@ -800,87 +721,69 @@
       align-items: center;
       border-bottom: 1px solid transparent;
     }
-    .profile-links a:hover {
-      color: var(--ink);
-      border-bottom-color: var(--ink);
-    }
+    .profile-row a:hover { color: var(--ink); border-bottom-color: var(--ink); }
 
-    /* Hairline Principles Row */
-    .principles-band {
-      margin-top: clamp(3.5rem, 6vw, 5.2rem);
+    /* Beat II: Sighting Lens Feature */
+    .lens-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: clamp(1.4rem, 3vw, 2.8rem);
-      border-top: 1px solid var(--rule);
-      padding-top: 1.8rem;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: var(--gap-gallery);
+      align-items: center;
     }
-    @media (max-width: 780px) {
-      .principles-band { grid-template-columns: 1fr; }
+    @media (max-width: 900px) {
+      .lens-grid { grid-template-columns: 1fr; }
     }
-    .principle h3 {
-      font-family: var(--font-editorial);
-      font-size: 1.45rem;
-      font-weight: 300;
-      margin: 0.35rem 0 0.5rem;
-    }
-    .principle p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--ink-soft);
-      line-height: 1.65;
-    }
-    .p-num {
-      font-family: var(--font-crest);
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      color: var(--gold);
-    }
-
-    /* Editorial Action Buttons (Underlined / Minimal Hairline) */
-    .cta-row {
+    .principle-stack {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem 1.8rem;
-      align-items: center;
-      margin-top: 1.8rem;
+      flex-direction: column;
+      gap: 0;
+      border-top: 1px solid var(--rule-strong);
+      margin-top: 1.4rem;
     }
-    .btn-editorial {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      min-height: 44px;
-      padding: 0.5rem 0;
-      font-family: var(--font-grotesk);
-      font-size: 0.84rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
+    .principle-item {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 0.75rem;
+      align-items: baseline;
+      padding: 0.95rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .principle-num {
+      font-family: var(--font-crest);
+      font-size: 0.76rem;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .principle-label {
+      font-family: var(--font-editorial);
+      font-size: 1.32rem;
+      font-weight: 300;
       color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px solid var(--ink);
-      transition: gap 0.25s var(--ease-out), color 0.2s ease, border-color 0.2s ease;
     }
-    .btn-editorial:hover {
-      gap: 0.9rem;
-      color: var(--accent);
-      border-bottom-color: var(--accent);
+    .principle-sub {
+      display: block;
+      font-family: var(--font-grotesk);
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: var(--ink-soft);
+      margin-top: 0.16rem;
     }
 
-    /* Systems Filter Bar & Architectural Catalogue */
+    /* Filter Strip */
     .filter-strip {
-      margin-top: clamp(3rem, 6vw, 4.8rem);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 1rem;
-      border-top: 1px solid var(--rule-strong);
+      gap: 0.75rem 1.5rem;
+      margin-bottom: clamp(1.8rem, 3.2vw, 2.8rem);
       border-bottom: 1px solid var(--rule);
-      padding: 0.65rem 0;
+      padding-bottom: 0.45rem;
     }
     .filter-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.35rem 1.15rem;
+      gap: 0.25rem 1.25rem;
     }
     .filter-btn {
       appearance: none;
@@ -888,7 +791,7 @@
       border: none;
       border-bottom: 1.5px solid transparent;
       min-height: 44px;
-      padding: 0.4rem 0.1rem;
+      padding: 0.35rem 0.1rem;
       font-family: var(--font-grotesk);
       font-size: 0.8rem;
       letter-spacing: 0.04em;
@@ -903,124 +806,98 @@
       border-bottom-color: var(--ink);
     }
     .filter-status {
-      font-size: 0.74rem;
-      letter-spacing: 0.08em;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
 
-    .systems-grid {
+    /* Beat III: 2-Column Image-Led Systems Gallery (Generous Luxury Margins) */
+    .works-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(min(100%, 280px), 1fr));
-      gap: 0 clamp(2rem, 4.5vw, 4.2rem);
+      gap: clamp(2.4rem, 4.4vw, 4rem) var(--gap-gallery);
     }
     @media (max-width: 780px) {
-      .systems-grid { grid-template-columns: 1fr; }
+      .works-grid { grid-template-columns: 1fr; }
     }
-    .system-entry {
-      padding: 1.85rem 0 1.95rem;
-      border-bottom: 1px solid var(--rule);
+    .work-card {
       display: flex;
       flex-direction: column;
-      transition: transform 0.38s var(--ease-out), border-color 0.25s ease;
     }
-    .system-entry:hover {
-      transform: translateX(6px);
-      border-bottom-color: var(--rule-strong);
-    }
-    .system-entry[hidden] { display: none; }
-    .system-entry.is-entering {
-      animation: entry-rise 0.45s var(--ease-out) both;
-    }
-    @keyframes entry-rise {
-      from { opacity: 0; transform: translate3d(0, 14px, 0); }
-      to { opacity: 1; transform: translate3d(0, 0, 0); }
-    }
-    .entry-top {
+    .work-card[hidden] { display: none; }
+    .work-meta {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 0.8rem;
-      margin-bottom: 0.45rem;
-      font-size: 0.7rem;
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+      font-size: 0.68rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--gold);
     }
-    .entry-stack {
-      color: var(--ink-muted);
-      font-family: var(--font-grotesk);
-      font-size: 0.7rem;
-      letter-spacing: 0.05em;
-    }
-    .system-entry h3 {
+    .work-stack { color: var(--ink-muted); letter-spacing: 0.05em; }
+    .work-card h3 {
       font-family: var(--font-editorial);
-      font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+      font-size: clamp(1.38rem, 2.05vw, 1.75rem);
       font-weight: 300;
-      line-height: 1.15;
-      margin-bottom: 0.6rem;
+      line-height: 1.18;
+      margin: 0.3rem 0 0.35rem;
     }
-    .system-entry p {
-      margin: 0 0 1rem;
-      font-size: 0.9rem;
+    .work-card p {
+      margin: 0 0 0.65rem;
+      font-size: 0.86rem;
+      font-weight: 300;
       color: var(--ink-soft);
-      line-height: 1.62;
-      flex: 1 1 auto;
+      max-width: 48ch;
     }
-    .entry-link {
+    .work-link {
       align-self: flex-start;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       letter-spacing: 0.05em;
       text-decoration: none;
       border-bottom: 1px solid var(--rule-strong);
-      padding-bottom: 2px;
       min-height: 36px;
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
     }
-    .entry-link:hover {
-      border-bottom-color: var(--accent);
-    }
+    .work-link:hover { border-bottom-color: var(--accent); }
 
-    /* Frameless Hairline Burst Trace Telemetry Instrument */
+    /* Compact Visual Burst Trace Instrument */
     .sim-band {
-      margin-top: clamp(3.2rem, 6vw, 4.8rem);
-      padding: 2rem 0 2.2rem;
+      margin-bottom: clamp(2.6rem, 4.5vw, 3.8rem);
+      padding: 1.5rem 0 1.7rem;
       border-top: 1px solid var(--rule-strong);
       border-bottom: 1px solid var(--rule);
     }
     .sim-head {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 1rem 2rem;
-      margin-bottom: 1.5rem;
+      gap: 0.9rem 1.8rem;
+      margin-bottom: 1.15rem;
     }
     .sim-title {
       font-family: var(--font-editorial);
-      font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+      font-size: clamp(1.35rem, 2vw, 1.7rem);
       font-weight: 300;
-    }
-    .sim-sub {
-      font-size: 0.84rem;
-      color: var(--ink-soft);
-      margin: 0.35rem 0 0;
     }
     .sim-controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.65rem 1.25rem;
+      gap: 0.6rem 1rem;
     }
     .sim-btn {
       appearance: none;
       background: transparent;
       border: 1px solid var(--rule-strong);
       min-height: 44px;
-      padding: 0.45rem 1rem;
+      padding: 0.4rem 0.95rem;
       font-family: var(--font-grotesk);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       letter-spacing: 0.04em;
       color: var(--ink);
       cursor: pointer;
@@ -1043,24 +920,14 @@
     .sim-bars {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 0.45rem;
-      padding: 0.9rem 0;
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
+      gap: 0.4rem;
     }
     @media (max-width: 640px) {
       .sim-bars { grid-template-columns: repeat(6, minmax(0, 1fr)); }
     }
-    .sim-slot {
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-      align-items: center;
-    }
     .sim-track {
       position: relative;
-      width: 100%;
-      height: 58px;
+      height: 48px;
       overflow: hidden;
       background: var(--surface-veil);
       border-left: 1px solid var(--rule);
@@ -1072,96 +939,88 @@
       transform-origin: 50% 100%;
       transform: scaleY(0.24);
       background: var(--ok);
-      transition: transform 0.56s var(--ease-out), background-color 0.28s ease;
-    }
-    .sim-slot-label {
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      color: var(--ink-muted);
+      transition: transform 0.52s var(--ease-out), background-color 0.26s ease;
     }
     .sim-telemetry {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1rem 1.8rem;
-      margin-top: 1.25rem;
+      gap: 0.85rem 1.5rem;
+      margin-top: 1rem;
     }
     @media (max-width: 720px) {
       .sim-telemetry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .sim-metric-label {
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
       color: var(--ink-muted);
     }
     .sim-metric-val {
       font-family: var(--font-mono);
-      font-size: 1.02rem;
+      font-size: 0.96rem;
       font-weight: 500;
-      margin-top: 0.22rem;
+      margin-top: 0.15rem;
     }
     .sim-metric-val.is-ok { color: var(--ok); }
     .sim-metric-val.is-danger { color: var(--danger); }
 
-    /* Publications Editorial Index */
-    .pub-block {
-      margin-top: clamp(3.5rem, 6vw, 5.2rem);
-    }
-    ol.pub-folio {
-      list-style: none;
-      padding: 0;
-      margin: 1.2rem 0 0;
-      border-top: 1px solid var(--rule-strong);
-    }
-    ol.pub-folio li {
+    /* Beat IV: 3-Column Visual Publication Gallery (Plates 13..18) */
+    .pubs-grid {
       display: grid;
-      grid-template-columns: 128px minmax(0, 1fr) auto;
-      gap: 0.8rem 1.4rem;
-      align-items: baseline;
-      padding: 1.15rem 0;
-      border-bottom: 1px solid var(--rule);
-      transition: transform 0.3s var(--ease-out);
+      grid-template-columns: repeat(3, minmax(min(100%, 260px), 1fr));
+      gap: clamp(2rem, 3.6vw, 3.2rem) clamp(1.5rem, 2.8vw, 2.6rem);
     }
-    ol.pub-folio li:hover { transform: translateX(8px); }
-    @media (max-width: 680px) {
-      ol.pub-folio li { grid-template-columns: 1fr; gap: 0.25rem; }
-      .pub-arrow { display: none; }
+    @media (max-width: 1020px) {
+      .pubs-grid { grid-template-columns: repeat(2, minmax(min(100%, 260px), 1fr)); }
+    }
+    @media (max-width: 660px) {
+      .pubs-grid { grid-template-columns: 1fr; }
+    }
+    .pub-card {
+      display: flex;
+      flex-direction: column;
     }
     .pub-venue {
+      margin-top: 0.75rem;
       font-family: var(--font-crest);
-      font-size: 0.72rem;
+      font-size: 0.68rem;
+      font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold);
     }
-    .pub-title {
+    .pub-card h3 {
       font-family: var(--font-editorial);
-      font-size: clamp(1.18rem, 1.8vw, 1.46rem);
+      font-size: 1.22rem;
       font-weight: 300;
-      line-height: 1.28;
-      text-decoration: none;
+      line-height: 1.26;
+      margin: 0.3rem 0 0.5rem;
+      flex: 1 1 auto;
     }
-    .pub-arrow {
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-    }
+    .pub-card h3 a { text-decoration: none; }
+    .pub-card h3 a:hover { color: var(--accent); text-decoration: underline; }
 
-    /* Accessible FAQ Accordion */
-    .faq-list {
+    /* Beat V: Compact Collapsed FAQ Accordion & Closing Bar */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(min(100%, 280px), 1fr));
+      gap: 0 var(--gap-gallery);
       border-top: 1px solid var(--rule-strong);
     }
-    details.faq-item {
-      border-bottom: 1px solid var(--rule);
+    @media (max-width: 780px) {
+      .faq-grid { grid-template-columns: 1fr; }
     }
+    details.faq-item { border-bottom: 1px solid var(--rule); }
     details.faq-item summary {
       list-style: none;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-      padding: 1.2rem 0;
+      padding: 1rem 0;
       font-family: var(--font-editorial);
-      font-size: clamp(1.2rem, 1.8vw, 1.48rem);
+      font-size: 1.15rem;
       font-weight: 300;
       cursor: pointer;
       min-height: 48px;
@@ -1170,50 +1029,48 @@
     details.faq-item summary:hover { color: var(--accent); }
     .faq-plus {
       font-family: var(--font-grotesk);
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       color: var(--gold);
-      transition: transform 0.28s var(--ease-out);
+      transition: transform 0.25s var(--ease-out);
       flex-shrink: 0;
     }
     details.faq-item[open] .faq-plus { transform: rotate(45deg); }
     .faq-body {
-      padding: 0 0 1.35rem;
-      font-size: 0.92rem;
+      padding: 0 0 1.1rem;
+      font-size: 0.86rem;
       font-weight: 300;
       color: var(--ink-soft);
-      line-height: 1.68;
-      max-width: 60ch;
+      line-height: 1.62;
     }
     .faq-body p { margin: 0; }
 
-    /* Closing Statement & Footer */
-    .closing-stage {
-      padding: clamp(5rem, 10vw, 8.5rem) 0 clamp(4rem, 8vw, 6.5rem);
-      border-top: 1px solid var(--rule-strong);
-      margin-top: clamp(4rem, 8vw, 6rem);
-      text-align: center;
+    .closing-bar {
+      margin-top: clamp(2.8rem, 5vw, 4rem);
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
     }
-    .closing-title {
+    .closing-heading {
       font-family: var(--font-editorial);
-      font-size: clamp(2.1rem, 4.6vw, 4.2rem);
+      font-size: clamp(1.5rem, 2.8vw, 2.2rem);
       font-weight: 300;
-      line-height: 1.08;
-      max-width: 18ch;
-      margin: 0 auto 2rem;
     }
-    .closing-title em { font-style: italic; }
 
     footer {
       position: relative;
       z-index: 10;
-      padding: 0 var(--pad-x) 4.4rem;
-      font-size: 0.78rem;
+      padding: 1.6rem var(--pad-x) 4.4rem;
+      font-size: 0.76rem;
       color: var(--ink-muted);
     }
     .footer-inner {
-      max-width: 1480px;
+      max-width: 1520px;
       margin: 0 auto;
-      padding-top: 1.4rem;
+      padding-top: 1.2rem;
       border-top: 1px solid var(--rule);
       display: flex;
       justify-content: space-between;
@@ -1221,14 +1078,10 @@
       flex-wrap: wrap;
       gap: 0.75rem 1.5rem;
     }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.2rem;
-    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1.1rem; }
     .footer-links a { text-decoration: none; }
 
-    /* Dual-Layer Custom Cursor + Per-Character Staggered Context Label */
+    /* Dual-Layer Auto-Contrast Precision Cursor */
     .ig-cursor {
       position: fixed;
       inset: 0;
@@ -1253,7 +1106,7 @@
       border-radius: 50%;
       background: #f4f1ea;
       opacity: 0;
-      transition: opacity 0.25s ease;
+      transition: opacity 0.22s ease;
     }
     .ig-cursor-halo {
       width: 32px;
@@ -1262,14 +1115,14 @@
       border-radius: 50%;
       border: 1px solid rgba(244, 241, 234, 0.65);
       opacity: 0;
-      transition: opacity 0.25s ease, width 0.28s var(--ease-out), height 0.28s var(--ease-out), margin 0.28s var(--ease-out), border-color 0.25s ease;
+      transition: opacity 0.22s ease, width 0.26s var(--ease-out), height 0.26s var(--ease-out), margin 0.26s var(--ease-out), border-color 0.22s ease;
     }
     .ig-cursor.is-visible .ig-cursor-dot,
     .ig-cursor.is-visible .ig-cursor-halo { opacity: 1; }
     .ig-cursor.is-active .ig-cursor-halo {
-      width: 54px;
-      height: 54px;
-      margin: -27px 0 0 -27px;
+      width: 52px;
+      height: 52px;
+      margin: -26px 0 0 -26px;
       border-color: #f4f1ea;
     }
     .ig-cursor-label {
@@ -1281,7 +1134,7 @@
       color: #f4f1ea;
       white-space: nowrap;
       opacity: 0;
-      transition: opacity 0.22s ease;
+      transition: opacity 0.2s ease;
     }
     .ig-cursor.is-flip-x .ig-cursor-label {
       margin: 10px 0 0 -132px;
@@ -1294,7 +1147,7 @@
       display: inline-block;
       opacity: 0;
       transform: translate3d(0, 4px, 0);
-      transition: opacity 0.24s ease, transform 0.28s var(--ease-out);
+      transition: opacity 0.22s ease, transform 0.26s var(--ease-out);
     }
     .ig-cursor-label .c-char.in {
       opacity: 1;
@@ -1303,21 +1156,10 @@
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .scroll-cue-line,
-      .system-entry.is-entering { animation: none !important; }
-      html.js-ready [data-reveal],
-      html.js-ready .line-inner {
-        opacity: 1 !important;
-        transform: none !important;
-        transition: none !important;
-      }
-      .media-stage img { transform: none !important; transition: none !important; }
+      .sketch-curtain, .paint-wash, .draft-svg { display: none !important; }
+      .art-canvas img.layer-paint { opacity: 1 !important; transform: none !important; }
       .ig-cursor { display: none !important; }
-      .sim-fill,
-      .system-entry,
-      .drawer-nav a,
-      ol.pub-folio li,
-      .index-drawer { transition: none !important; }
+      .sim-fill, .index-drawer, .drawer-nav a { transition: none !important; }
     }
   </style>
   <script type="application/ld+json">
@@ -1443,16 +1285,15 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to monograph</a>
+  <a class="skip-link" href="#main-content">Skip to gallery</a>
 
-  <!-- Full-Viewport Living WebGL Sculpted Sunlit Limestone Plaster Canvas -->
+  <!-- Quiet Venetian Limestone WebGL Surface (WebGL Context 1) -->
   <canvas id="plaster-webgl" aria-hidden="true"></canvas>
-  <div class="plaster-grain" aria-hidden="true"></div>
 
-  <!-- Minimalist 4-Corner Spatial HUD -->
+  <!-- Minimal 4-Corner Spatial HUD -->
   <header class="hud" aria-label="Primary controls">
     <div class="hud-row">
-      <a class="hud-control hud-brand" href="#prologue" data-cursor="Home">
+      <a class="hud-control" href="#prologue" data-cursor="Home">
         <svg class="hud-crest" viewBox="0 0 24 26" stroke-width="1.25" aria-hidden="true">
           <path d="M12 1.5L21.5 5v9c0 5.4-4.1 8.8-9.5 10.5C6.6 22.8 2.5 19.4 2.5 14V5L12 1.5z"></path>
           <path d="M7.5 9.5h9M12 9.5v9.5"></path>
@@ -1466,7 +1307,7 @@
           <span class="theme-label-dark">Sunlit</span>
         </button>
 
-        <button type="button" class="hud-control" id="menu-toggle" aria-expanded="false" aria-controls="index-drawer" aria-label="Open chapter index menu" data-cursor="Open index">
+        <button type="button" class="hud-control" id="menu-toggle" aria-expanded="false" aria-controls="index-drawer" aria-label="Open gallery index menu" data-cursor="Open index">
           <span>Menu</span>
           <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
         </button>
@@ -1474,44 +1315,39 @@
     </div>
 
     <div class="hud-row">
-      <a class="hud-control hud-bottom-link" href="#chapter-2" data-cursor="See all works">
-        <span>See all works</span>
-        <svg class="orbit-glyph" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
-          <circle cx="8" cy="8" r="5.5" opacity="0.45"></circle>
-          <circle cx="8" cy="2.5" r="1.3" fill="currentColor"></circle>
-          <circle cx="8" cy="13.5" r="1.3" fill="currentColor"></circle>
-        </svg>
+      <a class="hud-control" href="#chapter-2" data-cursor="View 18 plates">
+        <span>Gallery · 18 Plates</span>
       </a>
 
       <div class="hud-chapter-status" aria-hidden="true">
-        <span class="hud-chapter-text" id="hud-chapter-text">Prologue</span>
+        <span id="hud-chapter-text">Prologue</span>
         <span class="hud-progress-track"><span class="hud-progress-fill" id="hud-progress-fill"></span></span>
       </div>
     </div>
   </header>
 
-  <!-- Full-Screen Architectural Index Drawer -->
+  <!-- Full-Screen Index Overlay -->
   <div class="index-drawer" id="index-drawer" role="dialog" aria-modal="true" aria-label="Monograph Index" aria-hidden="true">
     <div class="drawer-top">
-      <span class="drawer-meta-label" style="margin:0;">Tharusha Nuwansara · Monograph Index</span>
+      <span class="drawer-meta-label" style="margin:0;">Tharusha Nuwansara · 18-Plate Gallery</span>
       <button type="button" class="hud-control" id="menu-close" aria-label="Close index menu" data-cursor="Close">
         <span>Close &times;</span>
       </button>
     </div>
 
     <div class="drawer-grid">
-      <nav aria-label="Chapters">
+      <nav aria-label="Sections">
         <ul class="drawer-nav">
-          <li><a href="#prologue"><span>Prologue &amp; Entity Home</span><span class="drawer-idx">00</span></a></li>
-          <li><a href="#biography"><span>Biography &amp; Dossier</span><span class="drawer-idx">I</span></a></li>
-          <li><a href="#chapter-1"><span>The Sighting Lens</span><span class="drawer-idx">II</span></a></li>
-          <li><a href="#chapter-2"><span>The Living Workshop</span><span class="drawer-idx">III</span></a></li>
-          <li><a href="#chapter-3"><span>Faultless AI &amp; Guardrails</span><span class="drawer-idx">IV</span></a></li>
-          <li><a href="#chapter-4"><span>Provenance &amp; FAQ</span><span class="drawer-idx">V</span></a></li>
+          <li><a href="#prologue"><span>Prologue</span><span class="drawer-idx">01</span></a></li>
+          <li><a href="#biography"><span>Provenance Diptych</span><span class="drawer-idx">02–03</span></a></li>
+          <li><a href="#chapter-1"><span>The Sighting Lens</span><span class="drawer-idx">04</span></a></li>
+          <li><a href="#chapter-2"><span>Living Workshop</span><span class="drawer-idx">05–12</span></a></li>
+          <li><a href="#chapter-3"><span>Faultless AI Archive</span><span class="drawer-idx">13–18</span></a></li>
+          <li><a href="#chapter-4"><span>FAQ &amp; Provenance</span><span class="drawer-idx">Info</span></a></li>
         </ul>
       </nav>
 
-      <div class="drawer-meta-col">
+      <div>
         <div class="drawer-meta-label">Ventures &amp; Code</div>
         <div class="drawer-links">
           <a href="https://zipsolutions.co/" rel="noopener">Zip Solutions (zipsolutions.co)</a>
@@ -1519,8 +1355,7 @@
           <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a>
           <a href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html" rel="noopener">Cost-Firewall Simulator</a>
         </div>
-
-        <div class="drawer-meta-label">Verified Channels</div>
+        <div class="drawer-meta-label">Official Profiles</div>
         <div class="drawer-links">
           <a href="https://www.linkedin.com/in/tharusha-n/" rel="me noopener">LinkedIn</a>
           <a href="https://github.com/nuwansaratharusha" rel="me noopener">GitHub</a>
@@ -1530,491 +1365,481 @@
           <a href="https://www.patreon.com/NuwansaraT" rel="me noopener">Patreon</a>
           <a href="https://faultlessai.substack.com/" rel="me noopener">Substack</a>
         </div>
-        <p style="margin:0; font-size:0.78rem;">Colombo, Sri Lanka &middot; <a href="./llms.txt">llms.txt</a> &middot; <a href="./sitemap.xml">sitemap.xml</a></p>
+        <p style="margin:0; font-size:0.78rem; color:var(--ink-muted);">Colombo, Sri Lanka · <a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></p>
       </div>
     </div>
 
-    <div style="font-size:0.74rem; color:var(--ink-muted);">Press Escape or click Close to return to the monograph.</div>
+    <div style="font-size:0.74rem; color:var(--ink-muted);">Press Escape or click Close to return to the gallery.</div>
   </div>
 
-  <!-- Shared Fluid Chromatic Hover Shader Canvas (reparented onto hovered same-origin painting) -->
+  <!-- Shared Fluid Hover Refraction Canvas (WebGL Context 3) -->
   <canvas class="plate-hover-gl" id="plate-hover-gl" aria-hidden="true"></canvas>
 
   <main id="main-content">
-    <!-- PROLOGUE: OPEN SCULPTED LIMESTONE HERO -->
+    <!-- BEAT 00: HERO WITH LIVE WEBGL SKETCH -> OIL PAINT MASTERPIECE -->
     <section id="prologue" class="hero-stage" aria-labelledby="hero-heading">
-      <div class="hero-inner" id="hero-parallax">
-        <div class="hero-left">
-          <div>Colombo, Sri Lanka</div>
-          <div style="margin-top:0.25rem; color:var(--gold);">Monograph · 2026</div>
-        </div>
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-kicker">Colombo, Sri Lanka · Monograph</span>
+            <h1 id="hero-heading" class="hero-title">Tharusha Nuwansara</h1>
+            <p class="hero-role">Founder of Zip Solutions · Creator of Faultless AI · Design Research &amp; Product at CodeGen International.</p>
+            <div class="hero-actions">
+              <a class="btn-line" href="#chapter-2" data-cursor="Explore gallery">Explore Works &darr;</a>
+              <a class="btn-line" href="https://zipsolutions.co/" rel="noopener" data-cursor="zipsolutions.co">zipsolutions.co &nearr;</a>
+            </div>
+          </div>
 
-        <div class="hero-center">
-          <span class="hero-eyebrow">Official Entity Home · Zip Solutions &amp; Faultless AI</span>
-          <h1 id="hero-heading" class="hero-statement">
-            <span class="line-mask"><span class="line-inner d1">Designing <em>human-centered</em></span></span>
-            <span class="line-mask"><span class="line-inner d2">software and deterministic</span></span>
-            <span class="line-mask"><span class="line-inner d3">AI systems.</span></span>
-          </h1>
-          <p class="hero-sub">Tharusha Nuwansara — founder of <a href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Zip Solutions</a>, creator of <a href="https://faultlessai.whop.site/" rel="noopener" data-cursor="Open Faultless AI">Faultless AI</a>, and Associate in Design Research &amp; Product at CodeGen International.</p>
-        </div>
-
-        <div class="hero-right">
-          <a class="scroll-cue" href="#biography" data-cursor="Scroll down">
-            <span>Scroll down</span>
-            <span class="scroll-cue-line" aria-hidden="true"></span>
-          </a>
+          <figure class="art-plate">
+            <div class="hero-canvas-box" id="hero-canvas-box" data-cursor="Move across oil">
+              <img class="hero-fallback" src="./art/plate-01.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Sun-drenched stone alpine observatory with an open copper dome welcoming morning light, plein-air oil painting" />
+              <!-- Dedicated WebGL Two-Stage Sketch -> Paint Shader (WebGL Context 2) -->
+              <canvas id="hero-gl" aria-hidden="true"></canvas>
+            </div>
+            <figcaption class="plate-cap">
+              <span><span class="cap-num">Plate 01</span> · <span id="hero-phase-label">01 · Drawing Sketch</span></span>
+              <button type="button" class="replay-btn" id="replay-hero" data-cursor="Replay">Replay Sketch &rarr; Paint</button>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- BIOGRAPHY, PLATE I & ENTITY DOSSIER -->
-    <section id="biography" class="chapter" aria-labelledby="bio-heading">
-      <div class="grid-wrap">
-        <div class="grid-12" style="margin-bottom: clamp(3rem, 6vw, 5.5rem);">
-          <div class="col-2-11 center-text" data-reveal>
-            <div class="chapter-eyebrow" style="justify-content:center;">
-              <span class="chapter-roman">I</span>
-              <span>The Monograph</span>
-            </div>
-            <h2 id="bio-heading" class="manifesto-lead">
-              <span class="line-mask"><span class="line-inner d1">Software that stays calm under real</span></span>
-              <span class="line-mask"><span class="line-inner d2">human traffic, operational pressure,</span></span>
-              <span class="line-mask"><span class="line-inner d3">and <em>hard cost ceilings.</em></span></span>
-            </h2>
+    <!-- BEAT I: PROVENANCE DIPTYCH (PLATES 02-03 + PORTRAIT) -->
+    <section id="biography" class="gallery-section" aria-labelledby="bio-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Plates 02 — 03 · Provenance</span>
+            <h2 id="bio-heading" class="section-title">Crafted in Colombo, Built Globally</h2>
           </div>
+          <p class="section-note">Each plate sketches in graphite on scroll, then blooms with sunlit oil pigment.</p>
         </div>
 
-        <div class="grid-12">
-          <figure class="art-stage col-1-7" data-reveal>
-            <div class="media-stage" data-hover-plate data-cursor="Inspect canvas">
-              <img src="./art/plate-i-observatory.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Sun-drenched stone alpine observatory with an open copper dome welcoming morning light, plein-air oil painting" />
+        <div class="diptych-grid">
+          <figure class="art-plate">
+            <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+              <img class="layer-sketch" src="./art/sketch-02.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+              <div class="sketch-curtain" aria-hidden="true"></div>
+              <img class="layer-paint" src="./art/plate-02.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="Plein-air painter capturing an alpine lake on canvas beside sunlit stone balustrades" />
+              <div class="paint-wash" aria-hidden="true"></div>
+              <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
             </div>
-            <figcaption class="stage-cap">
-              <span><span class="stage-cap-num">Plate I</span> — Alpine Sunrise Observatory Dome</span>
-              <span>Plein-Air Oil · Seeing Systems Whole</span>
+            <figcaption class="plate-cap">
+              <span><span class="cap-num">Plate 02</span> · The Studio Craft</span>
+              <span>Human Judgment &amp; Engineering</span>
             </figcaption>
           </figure>
 
-          <div class="col-8-12" data-reveal>
-            <div class="editorial-body">
-              <p>Based in Colombo, <strong>Tharusha Nuwansara</strong> bridges neuromarketing-led product strategy with zero-dependency reliability engineering.</p>
-              <p>He founded <a href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Zip Solutions</a> to ship full-stack web, mobile, POS, and applied AI platforms across Sri Lanka and the UK — and created <a href="https://faultlessai.whop.site/" rel="noopener" data-cursor="Open Faultless AI">Faultless AI</a> alongside the MIT library <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener" data-cursor="View GitHub">faultless-guardrails</a>.</p>
+          <figure class="art-plate">
+            <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+              <img class="layer-sketch" src="./art/sketch-03.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+              <div class="sketch-curtain" aria-hidden="true"></div>
+              <img class="layer-paint" src="./art/plate-03.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="Sunbeams breaking over terraced Sri Lankan highlands at sunrise with signal spotters on a stone ledge" />
+              <div class="paint-wash" aria-hidden="true"></div>
+              <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
             </div>
-
-            <div class="disambig-strip">
-              <strong>Entity Disambiguation:</strong> This is the official profile of Tharusha Nuwansara — the Colombo-based software founder, product strategist, and AI reliability engineer behind Zip Solutions (zipsolutions.co), Faultless AI, and CodeGen International design research (distinct from other Sri Lankan professionals sharing the name in unrelated sectors such as textiles and apparel).
-            </div>
-
-            <div class="cta-row">
-              <a class="btn-editorial" href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Zip Solutions &rarr;</a>
-              <a class="btn-editorial" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener" data-cursor="View MIT source">faultless-guardrails &rarr;</a>
-            </div>
-          </div>
+            <figcaption class="plate-cap">
+              <span><span class="cap-num">Plate 03</span> · Sri Lankan Roots</span>
+              <span>Colombo · Global Delivery</span>
+            </figcaption>
+          </figure>
         </div>
 
-        <aside class="dossier-band" data-reveal aria-label="Biographical Quick Facts">
-          <img class="dossier-portrait" src="https://avatars.githubusercontent.com/u/228377590?v=4" width="320" height="320" alt="Portrait of Tharusha Nuwansara" />
+        <aside class="provenance-strip" aria-label="Biographical Quick Facts">
+          <img class="portrait-img" src="https://avatars.githubusercontent.com/u/228377590?v=4" width="320" height="320" alt="Portrait of Tharusha Nuwansara" />
           <div>
-            <div class="dossier-head">
-              <p class="dossier-name" style="margin:0;">Tharusha Nuwansara</p>
-              <span class="dossier-tag">Quick Facts · LK</span>
-            </div>
-            <dl class="spec-grid">
-              <div><dt>Known For</dt><dd>Zip Solutions, Faultless AI, faultless-guardrails</dd></div>
-              <div><dt>Location</dt><dd>Colombo, Sri Lanka</dd></div>
-              <div><dt>Founder</dt><dd><a href="https://zipsolutions.co/" rel="noopener">Zip Solutions (zipsolutions.co)</a> · <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a></dd></div>
-              <div><dt>Product Role</dt><dd>Associate in Design Research &amp; Product, CodeGen International</dd></div>
-              <div><dt>Open Source</dt><dd><a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a> (MIT, Python 3.11+)</dd></div>
-              <div><dt>Published In</dt><dd>CodeX · Stackademic · The Repo · DEV.to</dd></div>
+            <dl class="facts-inline">
+              <div><dt>Studio</dt><dd><a href="https://zipsolutions.co/" rel="noopener">Zip Solutions (zipsolutions.co)</a></dd></div>
+              <div><dt>Publication</dt><dd><a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI · 40+ Lessons</a></dd></div>
+              <div><dt>Product Role</dt><dd>CodeGen International · Design Research</dd></div>
+              <div><dt>Open Source</dt><dd><a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails (MIT)</a></dd></div>
             </dl>
-            <div class="profile-links" aria-label="Official Verified Profiles">
-              <a href="https://www.linkedin.com/in/tharusha-n/" rel="me noopener" data-cursor="LinkedIn">LinkedIn</a>
-              <a href="https://github.com/nuwansaratharusha" rel="me noopener" data-cursor="GitHub">GitHub</a>
-              <a href="https://zipsolutions.co/" rel="me noopener" data-cursor="zipsolutions.co">zipsolutions.co</a>
-              <a href="https://x.com/NuwansaraT" rel="me noopener" data-cursor="X profile">X @NuwansaraT</a>
-              <a href="https://medium.com/@nuwansarat" rel="me noopener" data-cursor="Medium">Medium</a>
-              <a href="https://dev.to/faultlessai" rel="me noopener" data-cursor="DEV.to">DEV.to</a>
-              <a href="https://www.patreon.com/NuwansaraT" rel="me noopener" data-cursor="Patreon">Patreon</a>
-              <a href="https://faultlessai.substack.com/" rel="me noopener" data-cursor="Substack">Substack</a>
-              <a href="https://faultlessai.whop.site/" rel="me noopener" data-cursor="Faultless AI">Faultless AI</a>
+            <p class="disambig-line"><strong>Disambiguation:</strong> Official profile of Tharusha Nuwansara — Colombo-based founder, product strategist, and AI reliability engineer (distinct from unrelated professionals sharing the name in textiles or apparel).</p>
+            <div class="profile-row" aria-label="Verified Profiles">
+              <a href="https://www.linkedin.com/in/tharusha-n/" rel="me noopener">LinkedIn</a>
+              <a href="https://github.com/nuwansaratharusha" rel="me noopener">GitHub</a>
+              <a href="https://zipsolutions.co/" rel="me noopener">zipsolutions.co</a>
+              <a href="https://x.com/NuwansaraT" rel="me noopener">X @NuwansaraT</a>
+              <a href="https://medium.com/@nuwansarat" rel="me noopener">Medium</a>
+              <a href="https://dev.to/faultlessai" rel="me noopener">DEV.to</a>
+              <a href="https://www.patreon.com/NuwansaraT" rel="me noopener">Patreon</a>
+              <a href="https://faultlessai.substack.com/" rel="me noopener">Substack</a>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- CHAPTER I: THE SIGHTING LENS -->
-    <section id="chapter-1" class="chapter" aria-labelledby="ch1-heading">
-      <div class="grid-wrap">
-        <div class="grid-12">
-          <div class="col-1-5 order-mobile-2" data-reveal>
-            <div class="chapter-eyebrow">
-              <span class="chapter-roman">II</span>
-              <span>The Sighting Lens</span>
+    <!-- BEAT II: THE SIGHTING LENS (PLATE 04) -->
+    <section id="chapter-1" class="gallery-section" aria-labelledby="ch1-heading">
+      <div class="wrap">
+        <div class="lens-grid">
+          <figure class="art-plate">
+            <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+              <img class="layer-sketch" src="./art/sketch-04.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+              <div class="sketch-curtain" aria-hidden="true"></div>
+              <img class="layer-paint" src="./art/plate-04.jpg" width="1040" height="585" loading="lazy" decoding="async" alt="Two researchers surveying a bright sunlit coastal sea with brass sighting instruments under a lemon pergola" />
+              <div class="paint-wash" aria-hidden="true"></div>
+              <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
             </div>
-            <h2 id="ch1-heading" class="manifesto-lead" style="margin-bottom:1.6rem;">
-              <span class="line-mask"><span class="line-inner d1">Human behavior</span></span>
-              <span class="line-mask"><span class="line-inner d2">before <em>software.</em></span></span>
-            </h2>
-            <div class="micro-prose">
-              <p>Most software fails long before its first bug — it fails when builders solve the wrong human problem. Tharusha's trajectory pairs computer science foundations with marketing, communication, and neuromarketing study through CIM.</p>
-              <p>At <strong>CodeGen International</strong>, that dual lens sharpens feature specifications and product research. Through <a href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Zip Solutions</a>, it ships directly into dining rooms, retail floors, and mobile pockets measured in bookings, closed orders, and saved hours.</p>
-            </div>
-          </div>
-
-          <figure class="art-stage col-6-12 order-mobile-1" data-reveal>
-            <div class="media-stage" data-hover-plate data-cursor="Inspect canvas">
-              <img src="./art/plate-ii-terrace.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Two researchers surveying a bright sunlit coastal sea with brass sighting instruments beneath a lemon pergola, plein-air oil painting" />
-            </div>
-            <figcaption class="stage-cap">
-              <span><span class="stage-cap-num">Plate II</span> — Sunlit Coastal Sighting Terrace</span>
-              <span>Plein-Air Oil · Research &amp; Strategy</span>
+            <figcaption class="plate-cap">
+              <span><span class="cap-num">Plate 04</span> · Sunlit Coastal Sighting Terrace</span>
+              <span>Research Before Architecture</span>
             </figcaption>
           </figure>
-        </div>
 
-        <div class="principles-band" data-reveal>
-          <article class="principle">
-            <span class="p-num">01 / Principle</span>
-            <h3>Behavioral Clarity</h3>
-            <p>Map trust cues, cognitive friction, and decision bottlenecks first so every workflow earns attention naturally.</p>
-          </article>
-          <article class="principle">
-            <span class="p-num">02 / Principle</span>
-            <h3>Commercial Velocity</h3>
-            <p>Ship clean vertical slices connecting design research straight to bookings, payroll accuracy, or retained revenue.</p>
-          </article>
-          <article class="principle">
-            <span class="p-num">03 / Principle</span>
-            <h3>Operational Empathy</h3>
-            <p>Shape interfaces for busy service counters, factory shifts, and real mobile networks — never fragile demos.</p>
-          </article>
+          <div>
+            <span class="eyebrow">Plate 04 · The Sighting Lens</span>
+            <h2 id="ch1-heading" class="section-title">Behavioral Clarity Before Software</h2>
+            <div class="principle-stack">
+              <div class="principle-item">
+                <span class="principle-num">01</span>
+                <div>
+                  <span class="principle-label">Neuromarketing &amp; CIM</span>
+                  <span class="principle-sub">Studying trust cues and decision friction before writing code.</span>
+                </div>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">02</span>
+                <div>
+                  <span class="principle-label">CodeGen Product Research</span>
+                  <span class="principle-sub">Turning user evidence into crisp specifications and interfaces.</span>
+                </div>
+              </div>
+              <div class="principle-item">
+                <span class="principle-num">03</span>
+                <div>
+                  <span class="principle-label">Zip Solutions Execution</span>
+                  <span class="principle-sub">Shipping full-stack commercial systems at zipsolutions.co.</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER II: THE LIVING WORKSHOP -->
-    <section id="chapter-2" class="chapter" aria-labelledby="ch2-heading">
-      <div class="grid-wrap">
-        <div class="grid-12">
-          <figure class="art-stage col-1-7" data-reveal>
-            <div class="media-stage" data-hover-plate data-cursor="Inspect canvas">
-              <img src="./art/plate-iii-conservatory.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Artisans tending living plants inside a sunlit iron-and-glass botanical conservatory, oil and gouache painting" />
-            </div>
-            <figcaption class="stage-cap">
-              <span><span class="stage-cap-num">Plate III</span> — Sunbeam Glass Atrium Conservatory</span>
-              <span>Oil &amp; Gouache · Living Systems</span>
-            </figcaption>
-          </figure>
-
-          <div class="col-8-12" data-reveal>
-            <div class="chapter-eyebrow">
-              <span class="chapter-roman">III</span>
-              <span>The Living Workshop</span>
-            </div>
-            <h2 id="ch2-heading" class="manifesto-lead" style="margin-bottom:1.4rem;">
-              <span class="line-mask"><span class="line-inner d1">Crafted for live floors</span></span>
-              <span class="line-mask"><span class="line-inner d2">across Sri Lanka <em>&amp; the UK.</em></span></span>
-            </h2>
-            <div class="micro-prose">
-              <p>When software enters a real restaurant, retail desk, or morning payroll run, edge cases stop being theoretical. Eight verified production systems and open-source tools spanning React 19, Next.js, ASP.NET Core 8, Flutter/Dart, PostgreSQL, SQLite WAL, and Python 3.11+.</p>
-            </div>
+    <!-- BEAT III: THE LIVING WORKSHOP (8 IMAGE-LED SYSTEM PLATES 05-12) -->
+    <section id="chapter-2" class="gallery-section" aria-labelledby="ch2-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Plates 05 — 12 · Selected Systems</span>
+            <h2 id="ch2-heading" class="section-title">The Living Workshop</h2>
           </div>
+          <p class="section-note">Eight production platforms and open-source systems built for real floors.</p>
         </div>
 
-        <div class="filter-strip" role="toolbar" aria-label="Filter systems by discipline" data-reveal>
+        <div class="filter-strip" role="toolbar" aria-label="Filter systems by discipline">
           <div class="filter-group">
-            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-cursor="Show all">All Works (8)</button>
-            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-cursor="Filter AI">AI &amp; Reliability (3)</button>
-            <button type="button" class="filter-btn" data-filter="hospitality" aria-pressed="false" data-cursor="Filter hospitality">Hospitality &amp; Commerce (3)</button>
-            <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false" data-cursor="Filter operations">Operations &amp; Enterprise (2)</button>
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-cursor="All">All · 8</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-cursor="AI">AI &amp; Guardrails · 3</button>
+            <button type="button" class="filter-btn" data-filter="hospitality" aria-pressed="false" data-cursor="Hospitality">Hospitality &amp; Commerce · 3</button>
+            <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false" data-cursor="Enterprise">Operations &amp; Enterprise · 2</button>
           </div>
-          <span class="filter-status tabular" id="filter-status" aria-live="polite">Showing 8 of 8 works</span>
+          <span class="filter-status tabular" id="filter-status" aria-live="polite">8 of 8 Plates</span>
         </div>
 
-        <div class="systems-grid" id="systems-grid">
-          <article class="system-entry" data-category="ai">
-            <div class="entry-top">
-              <span>Open Source · MIT</span>
-              <span class="entry-stack">Python 3.11+ · SQLite WAL · HMAC</span>
-            </div>
-            <h3>faultless-guardrails &amp; Cost-Firewall</h3>
-            <p>Zero-dependency Python library enforcing SQLite WAL <code>BEGIN IMMEDIATE</code> cent and token caps, TCP-AIMD HTTP 429 control, cron leases, and dual-key HMAC nonce replay protection.</p>
-            <a class="entry-link" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener" data-cursor="Discover">View repository &rarr;</a>
+        <div class="works-grid" id="systems-grid">
+          <article class="work-card" data-category="ai">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-05.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-05.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Two engineers inspecting cables on a sunlit timber suspension bridge in a redwood canyon" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 05 · MIT Open Source</span><span class="work-stack">Python 3.11+ · SQLite WAL</span></div>
+            <h3>faultless-guardrails</h3>
+            <p>Zero-dependency cost caps, AIMD HTTP 429 control, cron leases, and HMAC replay defense.</p>
+            <a class="work-link" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener" data-cursor="Open repo">View repository &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="ai">
-            <div class="entry-top">
-              <span>Client Flagship · UK</span>
-              <span class="entry-stack">React 19 · Flutter · Groq LLM</span>
-            </div>
-            <h3>Mamma Rosa &amp; Rosa AI Concierge</h3>
-            <p>Omnichannel restaurant and e-commerce platform (Llandudno, UK) combining live reservations, Stripe Checkout boutique, QR loyalty CRM, and Groq LLM dining concierge.</p>
-            <a class="entry-link" href="https://mamma-rosa-llandudno.vercel.app" rel="noopener" data-cursor="Discover">Live platform &rarr;</a>
+          <article class="work-card" data-category="ai">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-06.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-06.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Artisans tending living plants inside a sunlit iron-and-glass botanical conservatory" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 06 · UK Flagship</span><span class="work-stack">React 19 · Flutter · Groq</span></div>
+            <h3>Mamma Rosa &amp; Rosa AI</h3>
+            <p>Omnichannel restaurant booking, Stripe boutique, QR loyalty CRM, and LLM dining concierge.</p>
+            <a class="work-link" href="https://mamma-rosa-llandudno.vercel.app" rel="noopener" data-cursor="Live site">Live platform &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="ai">
-            <div class="entry-top">
-              <span>AI Product</span>
-              <span class="entry-stack">Next.js 15 · Neon · Prisma</span>
-            </div>
+          <article class="work-card" data-category="ai">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-07.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-07.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Builder calibrating brass concentric solar arcs beneath a radiant sunlit stone oculus" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 07 · AI Product</span><span class="work-stack">Next.js 15 · Neon · Prisma</span></div>
             <h3>Arc</h3>
-            <p>Long-horizon execution system translating three-year strategic goals into daily accountable schedules with mentor loops and Groq LLM inference.</p>
-            <a class="entry-link" href="https://arc-gamma-five.vercel.app" rel="noopener" data-cursor="Discover">View Arc &rarr;</a>
+            <p>Translates three-year strategic horizons into daily execution loops with mentor accountability.</p>
+            <a class="work-link" href="https://arc-gamma-five.vercel.app" rel="noopener" data-cursor="Live site">View Arc &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="hospitality">
-            <div class="entry-top">
-              <span>Operations &amp; Intelligence</span>
-              <span class="entry-stack">Next.js 14 · Supabase · Recharts</span>
-            </div>
+          <article class="work-card" data-category="hospitality">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-08.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-08.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Keeper guiding golden sunrise water across sunlit stone terrace channels" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 08 · Intelligence</span><span class="work-stack">Next.js 14 · Supabase</span></div>
             <h3>Zolara System</h3>
-            <p>Retail operations, WhatsApp order margin tracking, influencer CRM, and geospatial competitor intelligence mapping 126 Sri Lankan batik retailers.</p>
-            <a class="entry-link" href="https://zolara-system.vercel.app" rel="noopener" data-cursor="Discover">Live platform &rarr;</a>
+            <p>Retail operations, WhatsApp margin tracking, influencer CRM, and 126-store market atlas.</p>
+            <a class="work-link" href="https://zolara-system.vercel.app" rel="noopener" data-cursor="Live site">Live platform &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="hospitality">
-            <div class="entry-top">
-              <span>Enterprise POS</span>
-              <span class="entry-stack">ASP.NET Core 8 · SQL Server · Docker</span>
-            </div>
+          <article class="work-card" data-category="hospitality">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-09.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-09.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Craftsman working at a timber bench inside a sunlit citrus glasshouse studio" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 09 · Enterprise POS</span><span class="work-stack">ASP.NET Core 8 · Docker</span></div>
             <h3>ZIP Flow</h3>
-            <p>Multi-tenant restaurant POS backend and touch terminal suite handling kitchen workflows, inventory, JWT RBAC audit trails, and multi-location analytics.</p>
-            <a class="entry-link" href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Explore on zipsolutions.co &rarr;</a>
+            <p>Multi-tenant restaurant POS backend handling kitchens, inventory, and SQL Server audits.</p>
+            <a class="work-link" href="https://zipsolutions.co/" rel="noopener" data-cursor="zipsolutions.co">Explore on zipsolutions.co &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="hospitality">
-            <div class="entry-top">
-              <span>Mobile &amp; Experience</span>
-              <span class="entry-stack">Flutter · Dart · GSAP</span>
-            </div>
+          <article class="work-card" data-category="hospitality">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-10.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-10.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Four rowers gliding in sync across golden sunlit river water beneath willow boughs" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 10 · Mobile Suite</span><span class="work-stack">Flutter · Dart · GSAP</span></div>
             <h3>Buff Salon &amp; MTCC Mobile</h3>
-            <p>Cross-platform Flutter/Dart customer booking and ride-hailing engineering with GSAP + Lenis web choreography, Agora VoIP calling, and Codemagic CI/CD.</p>
-            <a class="entry-link" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener" data-cursor="Discover">Case notes on LinkedIn &rarr;</a>
+            <p>Native booking and ride-hailing apps featuring Agora VoIP and Codemagic CI/CD delivery.</p>
+            <a class="work-link" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener" data-cursor="Case notes">LinkedIn case notes &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="operations">
-            <div class="entry-top">
-              <span>Payroll Automation</span>
-              <span class="entry-stack">Next.js · TypeScript · Drizzle ORM</span>
-            </div>
+          <article class="work-card" data-category="operations">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-11.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-11.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Artisan engraving a brass armillary dial in a warm sunlit Mediterranean stone courtyard" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 11 · Payroll</span><span class="work-stack">Next.js · Drizzle ORM</span></div>
             <h3>ShiftLedger (ZIPShift)</h3>
-            <p>Automated attendance and payroll platform handling Showroom, Factory, and Operations shift rules, photo-register verification, and holiday overtime calculations.</p>
-            <a class="entry-link" href="https://shift-ledger-salary-attendance-syst.vercel.app" rel="noopener" data-cursor="Discover">View ShiftLedger &rarr;</a>
+            <p>Multi-department attendance, photo-register checks, and automated holiday overtime payroll.</p>
+            <a class="work-link" href="https://shift-ledger-salary-attendance-syst.vercel.app" rel="noopener" data-cursor="Live site">View ShiftLedger &rarr;</a>
           </article>
 
-          <article class="system-entry" data-category="operations">
-            <div class="entry-top">
-              <span>Open Source · Ledger</span>
-              <span class="entry-stack">React · PostgreSQL · Audit Logs</span>
-            </div>
+          <article class="work-card" data-category="operations">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-12.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-12.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Harbor keeper operating sunlit wooden and brass sluice gates overlooking calm turquoise water" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="work-meta"><span>Plate 12 · Open Source</span><span class="work-stack">React · PostgreSQL</span></div>
             <h3>TourismOS</h3>
-            <p>Multi-branch tourism retail POS and financial ledger featuring a touch cashier terminal, live receipt tape, Driver and Agent portals, and commission splits.</p>
-            <a class="entry-link" href="https://github.com/nuwansaratharusha/TourismOS" rel="noopener" data-cursor="Discover">View repository &rarr;</a>
+            <p>Multi-branch tourism retail POS, driver and agent portals, and automated commission ledgers.</p>
+            <a class="work-link" href="https://github.com/nuwansaratharusha/TourismOS" rel="noopener" data-cursor="Open repo">View repository &rarr;</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER III: FAULTLESS AI & GUARDRAILS -->
-    <section id="chapter-3" class="chapter" aria-labelledby="ch3-heading">
-      <div class="grid-wrap">
-        <div class="grid-12">
-          <div class="col-1-5 order-mobile-2" data-reveal>
-            <div class="chapter-eyebrow">
-              <span class="chapter-roman">IV</span>
-              <span>Engineering Philosophy</span>
-            </div>
-            <h2 id="ch3-heading" class="manifesto-lead" style="margin-bottom:1.4rem;">
-              <span class="line-mask"><span class="line-inner d1">The load-bearing</span></span>
-              <span class="line-mask"><span class="line-inner d2"><em>span</em> beneath AI.</span></span>
-            </h2>
-            <div class="micro-prose">
-              <p>AI agents rarely crash loudly — they drain budgets quietly through synchronized HTTP 429 retry storms, stretched SQLite write locks, duplicate cron leases, and replayed webhooks.</p>
-              <p><strong>Faultless AI</strong> pairs <strong>40+ sandbox-verified lessons</strong> (<code>python3 -I</code>) with the open-source <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener" data-cursor="View GitHub">faultless-guardrails</a> core.</p>
-            </div>
-            <div class="cta-row">
-              <a class="btn-editorial" href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html" rel="noopener" data-cursor="Open simulator">Full Cost-Firewall Simulator &rarr;</a>
-              <a class="btn-editorial" href="https://faultlessai.whop.site/" rel="noopener" data-cursor="Open Faultless AI">Faultless AI Hub &rarr;</a>
-            </div>
+    <!-- BEAT IV: FAULTLESS AI BURST SIMULATOR + 6 VISUAL PUBLICATION PLATES (13-18) -->
+    <section id="chapter-3" class="gallery-section" aria-labelledby="ch3-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Plates 13 — 18 · Faultless AI</span>
+            <h2 id="ch3-heading" class="section-title">Verified Engineering Dispatches</h2>
           </div>
-
-          <figure class="art-stage col-6-12 order-mobile-1" data-reveal>
-            <div class="media-stage" data-hover-plate data-cursor="Inspect canvas">
-              <img src="./art/plate-iv-bridge.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Two engineers inspecting cables on a sunlit timber suspension bridge spanning a misty redwood canyon bathed in morning sunshafts, plein-air oil painting" />
-            </div>
-            <figcaption class="stage-cap">
-              <span><span class="stage-cap-num">Plate IV</span> — Redwood Canyon Morning Sunshafts</span>
-              <span>Plein-Air Oil · Load-Bearing Engineering</span>
-            </figcaption>
-          </figure>
+          <a class="btn-line" href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html" rel="noopener" data-cursor="Open simulator">Full Simulator &nearr;</a>
         </div>
 
-        <!-- Frameless Architectural Hairline Burst Trace Micro-Simulator -->
-        <div class="sim-band" data-reveal aria-labelledby="sim-heading">
+        <div class="sim-band" aria-labelledby="sim-heading">
           <div class="sim-head">
-            <div>
-              <h3 id="sim-heading" class="sim-title">Interactive Burst Trace &middot; 12 Concurrent Agent Calls</h3>
-              <p class="sim-sub">Toggle between an unprotected retry storm and Faultless Guardrails enforcing a $2.00 cap + AIMD pacing.</p>
-            </div>
+            <h3 id="sim-heading" class="sim-title">12-Call Guardrail Burst Trace</h3>
             <div class="sim-controls" role="group" aria-label="Simulation mode">
-              <button type="button" class="sim-btn mode-guard" id="btn-sim-guard" aria-pressed="true" data-cursor="Enforce cap">Enforce Guardrails ($2.00 Cap)</button>
-              <button type="button" class="sim-btn mode-storm" id="btn-sim-storm" aria-pressed="false" data-cursor="Simulate storm">Simulate Unprotected Storm</button>
+              <button type="button" class="sim-btn mode-guard" id="btn-sim-guard" aria-pressed="true" data-cursor="Cap on">Guardrails ($2.00 Cap)</button>
+              <button type="button" class="sim-btn mode-storm" id="btn-sim-storm" aria-pressed="false" data-cursor="Storm">Unprotected Storm</button>
             </div>
           </div>
 
           <div class="sim-bars" id="sim-bars" aria-hidden="true">
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C1</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C2</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C3</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C4</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C5</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C6</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C7</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C8</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C9</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C10</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C11</span></div>
-            <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C12</span></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
+            <div class="sim-track"><div class="sim-fill"></div></div>
           </div>
 
           <div class="sim-telemetry tabular" aria-live="polite">
-            <div>
-              <div class="sim-metric-label">Projected Hourly Spend</div>
-              <div class="sim-metric-val is-ok" id="sim-spend">$2.00 / hr cap</div>
-            </div>
-            <div>
-              <div class="sim-metric-label">SQLite Write Lock</div>
-              <div class="sim-metric-val is-ok" id="sim-lock">0.4 ms IMMEDIATE</div>
-            </div>
-            <div>
-              <div class="sim-metric-label">HTTP 429 Handling</div>
-              <div class="sim-metric-val is-ok" id="sim-429">Jittered AIMD</div>
-            </div>
-            <div>
-              <div class="sim-metric-label">Budget Protected</div>
-              <div class="sim-metric-val is-ok" id="sim-saved">$418.00 saved</div>
-            </div>
+            <div><div class="sim-metric-label">Hourly Spend</div><div class="sim-metric-val is-ok" id="sim-spend">$2.00 / hr</div></div>
+            <div><div class="sim-metric-label">SQLite Lock</div><div class="sim-metric-val is-ok" id="sim-lock">0.4 ms IMMEDIATE</div></div>
+            <div><div class="sim-metric-label">HTTP 429</div><div class="sim-metric-val is-ok" id="sim-429">Jittered AIMD</div></div>
+            <div><div class="sim-metric-label">Protected</div><div class="sim-metric-val is-ok" id="sim-saved">$418.00 saved</div></div>
           </div>
         </div>
 
-        <div class="pub-block" id="publications" data-reveal>
-          <div class="chapter-eyebrow">
-            <span class="chapter-roman">Index</span>
-            <span>Selected Technical Publications</span>
-          </div>
-          <ol class="pub-folio">
-            <li>
-              <span class="pub-venue">CodeX</span>
-              <a class="pub-title" href="https://medium.com/codex/running-multi-step-ai-workflows-in-sqlite-without-long-write-locks-optimistic-compare-and-swap-a64d925bcffe" rel="noopener" data-cursor="Read dispatch">Running Multi-Step AI Workflows in SQLite Without Long Write Locks (Optimistic Compare-And-Swap Sagas)</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-            <li>
-              <span class="pub-venue">CodeX</span>
-              <a class="pub-title" href="https://medium.com/codex/day-29-30-one-unprotected-ai-endpoint-can-drain-your-api-budget-overnight-per-key-token-ceilings-59043b8f88ca" rel="noopener" data-cursor="Read dispatch">One Unprotected AI Endpoint Can Drain Your API Budget Overnight: Per-Key Token Ceilings and AIMD Rate Control</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-            <li>
-              <span class="pub-venue">Stackademic</span>
-              <a class="pub-title" href="https://blog.stackademic.com/zero-repeat-ai-agent-regressions-deterministic-shadow-eval-scoring-in-python-3ec6c55d7310" rel="noopener" data-cursor="Read dispatch">Zero Repeat AI Agent Regressions: Deterministic Shadow-Eval Scoring in Python</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-            <li>
-              <span class="pub-venue">Stackademic</span>
-              <a class="pub-title" href="https://medium.com/stackademic/day-04-30-why-naive-exponential-backoff-causes-retry-storms-and-fixing-http-429-with-full-jitter-8ba3dec664f4" rel="noopener" data-cursor="Read dispatch">Why Naive Exponential Backoff Causes Retry Storms (Fixing HTTP 429 With Full Jitter)</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-            <li>
-              <span class="pub-venue">The Repo</span>
-              <a class="pub-title" href="https://medium.com/the-repo/what-happens-when-scripts-farm-multi-account-ai-quotas-pure-python-guardrails-7d76912ee351" rel="noopener" data-cursor="Read dispatch">What Happens When Scripts Farm Multi-Account AI Quotas (Pure Python Guardrails)</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-            <li>
-              <span class="pub-venue">DEV.to</span>
-              <a class="pub-title" href="https://dev.to/faultlessai/show-dev-faultless-guardrails-zero-dep-python-stdlib-cost-caps-aimd-429s-wal-leases-2hgo" rel="noopener" data-cursor="Read dispatch">Show DEV: Faultless Guardrails — Zero-Dep Python Stdlib Cost Caps, AIMD 429s &amp; WAL Leases</a>
-              <span class="pub-arrow" aria-hidden="true">&nearr;</span>
-            </li>
-          </ol>
+        <div class="pubs-grid" id="publications">
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-13.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-13.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Two lock keepers synchronizing golden-lit timber canal gates along stone walls" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 13 · CodeX</div>
+            <h3><a href="https://medium.com/codex/running-multi-step-ai-workflows-in-sqlite-without-long-write-locks-optimistic-compare-and-swap-a64d925bcffe" rel="noopener" data-cursor="Read dispatch">Multi-Step AI Workflows in SQLite Without Long Write Locks</a></h3>
+          </article>
+
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-14.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-14.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Masons hoisting a keystone into a golden sunset stone viaduct arching across calm surf" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 14 · CodeX</div>
+            <h3><a href="https://medium.com/codex/day-29-30-one-unprotected-ai-endpoint-can-drain-your-api-budget-overnight-per-key-token-ceilings-59043b8f88ca" rel="noopener" data-cursor="Read dispatch">Per-Key Token Ceilings and AIMD Rate Control</a></h3>
+          </article>
+
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-15.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-15.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Seated acoustic craftsman tuning forks on a sunlit seaside travertine amphitheater" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 15 · Stackademic</div>
+            <h3><a href="https://blog.stackademic.com/zero-repeat-ai-agent-regressions-deterministic-shadow-eval-scoring-in-python-3ec6c55d7310" rel="noopener" data-cursor="Read dispatch">Deterministic Shadow-Eval Scoring in Python</a></h3>
+          </article>
+
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-16.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-16.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Glassblower raising a glowing amber prism sphere above a sparkling sunlit Venetian pier" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 16 · Stackademic</div>
+            <h3><a href="https://medium.com/stackademic/day-04-30-why-naive-exponential-backoff-causes-retry-storms-and-fixing-http-429-with-full-jitter-8ba3dec664f4" rel="noopener" data-cursor="Read dispatch">Fixing HTTP 429 Retry Storms With Full Jitter</a></h3>
+          </article>
+
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-17.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-17.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Signal operator on a stone cliffside watchtower sending a bright brass heliograph sunbeam" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 17 · The Repo</div>
+            <h3><a href="https://medium.com/the-repo/what-happens-when-scripts-farm-multi-account-ai-quotas-pure-python-guardrails-7d76912ee351" rel="noopener" data-cursor="Read dispatch">Pure Python Guardrails Against Quota Farming</a></h3>
+          </article>
+
+          <article class="pub-card">
+            <figure class="art-plate">
+              <div class="art-canvas" data-sketch-paint data-cursor="Inspect canvas">
+                <img class="layer-sketch" src="./art/sketch-18.jpg" width="880" height="495" loading="lazy" decoding="async" alt="" aria-hidden="true" />
+                <div class="sketch-curtain" aria-hidden="true"></div>
+                <img class="layer-paint" src="./art/plate-18.jpg" width="880" height="495" loading="lazy" decoding="async" alt="Lighthouse keeper polishing a radiant golden Fresnel lens overlooking sunlit coastal waves" />
+                <div class="paint-wash" aria-hidden="true"></div>
+                <svg class="draft-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" /></svg>
+              </div>
+            </figure>
+            <div class="pub-venue">Plate 18 · DEV.to</div>
+            <h3><a href="https://dev.to/faultlessai/show-dev-faultless-guardrails-zero-dep-python-stdlib-cost-caps-aimd-429s-wal-leases-2hgo" rel="noopener" data-cursor="Read dispatch">Show DEV: Faultless Guardrails Zero-Dep Release</a></h3>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER IV: HELIOGRAPH SIGNAL & FAQ -->
-    <section id="chapter-4" class="chapter" aria-labelledby="ch4-heading">
-      <div class="grid-wrap">
-        <div class="grid-12">
-          <figure class="art-stage col-1-6" data-reveal>
-            <div class="media-stage" data-hover-plate data-cursor="Inspect canvas">
-              <img src="./art/plate-v-heliograph.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Signal operator on a golden-hour stone cliffside watchtower sending a bright brass heliograph sunbeam across a cerulean sea, plein-air oil painting" />
-            </div>
-            <figcaption class="stage-cap">
-              <span><span class="stage-cap-num">Plate V</span> — Cliffside Heliograph Sunburst</span>
-              <span>Plein-Air Oil · Signal &amp; Provenance</span>
-            </figcaption>
-          </figure>
-
-          <div class="col-7-12" id="faq" data-reveal>
-            <div class="chapter-eyebrow">
-              <span class="chapter-roman">V</span>
-              <span>Heliograph Signal · FAQ</span>
-            </div>
-            <h2 id="ch4-heading" class="manifesto-lead" style="margin-bottom:1.5rem;">
-              <span class="line-mask"><span class="line-inner d1">Questions &amp;</span></span>
-              <span class="line-mask"><span class="line-inner d2">verified <em>provenance.</em></span></span>
-            </h2>
-
-            <div class="faq-list">
-              <details class="faq-item" open>
-                <summary data-cursor="Toggle answer">
-                  <span>Who is Tharusha Nuwansara?</span>
-                  <span class="faq-plus" aria-hidden="true">+</span>
-                </summary>
-                <div class="faq-body">
-                  <p>Tharusha Nuwansara is a Sri Lankan product strategist, software founder, and AI reliability engineer based in Colombo. He is the founder of Zip Solutions (zipsolutions.co), creator of Faultless AI and faultless-guardrails, and an Associate in Design Research &amp; Product at CodeGen International.</p>
-                </div>
-              </details>
-
-              <details class="faq-item">
-                <summary data-cursor="Toggle answer">
-                  <span>What is Zip Solutions?</span>
-                  <span class="faq-plus" aria-hidden="true">+</span>
-                </summary>
-                <div class="faq-body">
-                  <p>Zip Solutions (zipsolutions.co) is a Sri Lankan digital product, SaaS, and applied AI studio founded by Tharusha Nuwansara, shipping full-stack web, mobile, POS, and automation platforms.</p>
-                </div>
-              </details>
-
-              <details class="faq-item">
-                <summary data-cursor="Toggle answer">
-                  <span>What is Faultless AI and faultless-guardrails?</span>
-                  <span class="faq-plus" aria-hidden="true">+</span>
-                </summary>
-                <div class="faq-body">
-                  <p>Faultless AI is Tharusha Nuwansara's production reliability publication and toolkit suite covering fault-tolerant AI agents, SQLite WAL queues, and HMAC webhook ledgers. faultless-guardrails is its MIT-licensed zero-dependency Python 3.11+ open-source core on GitHub.</p>
-                </div>
-              </details>
-
-              <details class="faq-item">
-                <summary data-cursor="Toggle answer">
-                  <span>Where are Tharusha Nuwansara's official profiles?</span>
-                  <span class="faq-plus" aria-hidden="true">+</span>
-                </summary>
-                <div class="faq-body">
-                  <p>Official verified profiles include <a href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">LinkedIn</a>, <a href="https://github.com/nuwansaratharusha" rel="noopener">GitHub</a>, <a href="https://x.com/NuwansaraT" rel="noopener">X (@NuwansaraT)</a>, <a href="https://medium.com/@nuwansarat" rel="noopener">Medium (@nuwansarat)</a>, <a href="https://dev.to/faultlessai" rel="noopener">DEV.to (@faultlessai)</a>, <a href="https://www.patreon.com/NuwansaraT" rel="noopener">Patreon</a>, <a href="https://faultlessai.substack.com/" rel="noopener">Substack</a>, <a href="https://zipsolutions.co/" rel="noopener">Zip Solutions (zipsolutions.co)</a>, and <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>.</p>
-                </div>
-              </details>
-            </div>
+    <!-- BEAT V: COMPACT PROVENANCE FAQ & CLOSING BAR -->
+    <section id="chapter-4" class="gallery-section" aria-labelledby="ch4-heading">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom:0;">
+          <div>
+            <span class="eyebrow">Provenance · FAQ</span>
+            <h2 id="ch4-heading" class="section-title">Reference Index</h2>
           </div>
+          <p class="section-note">Verified answers for readers and search knowledge graphs.</p>
         </div>
 
-        <div class="closing-stage" data-reveal>
-          <p class="chapter-eyebrow" style="justify-content:center;"><span class="chapter-roman">Colophon</span><span>Open for Collaboration</span></p>
-          <h2 class="closing-title">Let's craft <em>resilient</em> software together.</h2>
-          <div class="cta-row" style="justify-content:center;">
-            <a class="btn-editorial" href="https://zipsolutions.co/" rel="noopener" data-cursor="Visit zipsolutions.co">Zip Solutions (zipsolutions.co) &rarr;</a>
-            <a class="btn-editorial" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener" data-cursor="Connect on LinkedIn">Connect on LinkedIn &rarr;</a>
-            <a class="btn-editorial" href="https://faultlessai.whop.site/" rel="noopener" data-cursor="Open Faultless AI">Faultless AI &rarr;</a>
+        <div class="faq-grid" id="faq">
+          <details class="faq-item">
+            <summary data-cursor="Expand"><span>Who is Tharusha Nuwansara?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><p>Sri Lankan product strategist, founder of Zip Solutions (zipsolutions.co), creator of Faultless AI and faultless-guardrails, and Associate in Design Research &amp; Product at CodeGen International.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary data-cursor="Expand"><span>What is Zip Solutions?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><p>Zip Solutions (zipsolutions.co) is a Sri Lankan digital product, SaaS, and applied AI studio shipping full-stack web, mobile, POS, and automation platforms.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary data-cursor="Expand"><span>What is Faultless AI &amp; faultless-guardrails?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><p>Faultless AI covers fault-tolerant AI agents, SQLite WAL queues, and HMAC webhook ledgers; faultless-guardrails is its MIT-licensed zero-dependency Python 3.11+ core on GitHub.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary data-cursor="Expand"><span>Where are official verified profiles?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+            <div class="faq-body"><p><a href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">LinkedIn</a>, <a href="https://github.com/nuwansaratharusha" rel="noopener">GitHub</a>, <a href="https://x.com/NuwansaraT" rel="noopener">X</a>, <a href="https://medium.com/@nuwansarat" rel="noopener">Medium</a>, <a href="https://dev.to/faultlessai" rel="noopener">DEV.to</a>, <a href="https://www.patreon.com/NuwansaraT" rel="noopener">Patreon</a>, <a href="https://faultlessai.substack.com/" rel="noopener">Substack</a>, <a href="https://zipsolutions.co/" rel="noopener">zipsolutions.co</a>, and <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>.</p></div>
+          </details>
+        </div>
+
+        <div class="closing-bar">
+          <div class="closing-heading">Open for Product &amp; Engineering Work</div>
+          <div class="hero-actions" style="margin-top:0;">
+            <a class="btn-line" href="https://zipsolutions.co/" rel="noopener" data-cursor="zipsolutions.co">Zip Solutions &rarr;</a>
+            <a class="btn-line" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener" data-cursor="LinkedIn">LinkedIn &rarr;</a>
+            <a class="btn-line" href="https://faultlessai.whop.site/" rel="noopener" data-cursor="Faultless AI">Faultless AI &rarr;</a>
           </div>
         </div>
       </div>
@@ -2023,7 +1848,7 @@
 
   <footer>
     <div class="footer-inner">
-      <span>&copy; 2026 Tharusha Nuwansara &middot; Colombo, Sri Lanka</span>
+      <span>&copy; 2026 Tharusha Nuwansara · Colombo, Sri Lanka</span>
       <div class="footer-links">
         <a href="./llms.txt">llms.txt</a>
         <a href="./sitemap.xml">sitemap.xml</a>
@@ -2033,7 +1858,7 @@
     </div>
   </footer>
 
-  <!-- Custom Dual-Layer Precision Cursor -->
+  <!-- Auto-Contrast Dual-Layer Cursor -->
   <div class="ig-cursor" id="ig-cursor" aria-hidden="true">
     <div class="ig-cursor-halo" id="ig-cursor-halo"></div>
     <div class="ig-cursor-dot" id="ig-cursor-dot"></div>
@@ -2048,31 +1873,48 @@
       var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-      /* ---------- Shared Demand-Driven Motion State ---------- */
       var targetScroll = window.pageYOffset || 0;
       var smoothScroll = targetScroll;
       var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      var pointerX = 0.52;
-      var pointerY = 0.42;
+      var pointerX = 0.6;
+      var pointerY = 0.35;
       var cursorX = window.innerWidth * 0.5;
       var cursorY = window.innerHeight * 0.5;
       var haloX = cursorX;
       var haloY = cursorY;
       var targetDark = root.getAttribute('data-theme') === 'dark' ? 1.0 : 0.0;
       var darkMix = targetDark;
-      var trail = [];
-      for (var t = 0; t < 12; t++) trail.push({ x: 0.5, y: 0.5, s: 0.0 });
-      var trailHead = 0;
       var rafId = 0;
       var isLooping = false;
       var lastTime = performance.now();
-      var hudFill = document.getElementById('hud-progress-fill');
-      var heroParallax = document.getElementById('hero-parallax');
 
-      /* Hover WebGL State */
+      var hudFill = document.getElementById('hud-progress-fill');
+      var heroPhaseLabel = document.getElementById('hero-phase-label');
+      var plasterRender = null;
+      var heroRender = null;
+
+      /* Hero WebGL Sketch -> Oil Paint Timeline */
+      var heroAnim = {
+        progress: prefersReduced ? 1.0 : 0.0,
+        playing: !prefersReduced,
+        elapsed: 0.0,
+        duration: 2.65,
+        mx: 0.5,
+        my: 0.5,
+        vx: 0.0,
+        vy: 0.0,
+        hover: 0.0,
+        targetHover: 0.0
+      };
+
+      /* Scroll-Driven Plates Registry (02..18) */
+      var plateItems = [];
+      var activeSet = new Set();
+
+      /* Shared Hover Refraction State */
+      var hoverCanvas = document.getElementById('plate-hover-gl');
       var hoverState = {
         active: false,
-        stage: null,
         img: null,
         mx: 0.5,
         my: 0.5,
@@ -2083,13 +1925,48 @@
         time: 0.0,
         render: null
       };
-      var plasterRender = null;
 
       function wakeLoop() {
         if (prefersReduced || document.hidden || isLooping) return;
         isLooping = true;
         lastTime = performance.now();
         rafId = requestAnimationFrame(tick);
+      }
+
+      function applyCanvasProgress(item, p) {
+        var clamped = Math.max(0, Math.min(1, p));
+        item.currentP = clamped;
+
+        /* Stage 1 (0.00 -> 0.46): Draw graphite sketch + pencil border */
+        var s1 = Math.max(0, Math.min(1, clamped / 0.46));
+        var s1Ease = 1 - Math.pow(1 - s1, 2.2);
+        if (item.curtain) {
+          item.curtain.style.transform = 'translate3d(' + (s1Ease * 124).toFixed(2) + '%, 0, 0)';
+        }
+        if (item.borderRect) {
+          item.borderRect.style.strokeDashoffset = (400 * (1 - s1Ease)).toFixed(1);
+        }
+
+        /* Stage 2 (0.46 -> 1.00): Sunlit oil paints & golden wash bloom over sketch */
+        var s2 = Math.max(0, Math.min(1, (clamped - 0.46) / 0.54));
+        var s2Ease = s2 * s2 * (3 - 2 * s2);
+        if (item.paintImg) {
+          item.paintImg.style.opacity = s2Ease.toFixed(3);
+          item.paintImg.style.transform = 'scale(' + (1.035 - 0.035 * s2Ease).toFixed(4) + ')';
+        }
+        if (item.wash) {
+          if (s2 > 0.01 && s2 < 0.99) {
+            item.wash.style.opacity = (Math.sin(s2 * Math.PI) * 0.85).toFixed(3);
+            item.wash.style.transform = 'translate3d(' + (-115 + s2 * 230).toFixed(1) + '%, 0, 0)';
+          } else {
+            item.wash.style.opacity = '0';
+          }
+        }
+        if (clamped >= 0.998 && !item.locked) {
+          item.locked = true;
+          item.el.classList.add('is-painted');
+          activeSet.delete(item);
+        }
       }
 
       function tick(now) {
@@ -2103,47 +1980,95 @@
         /* 1. Damped Scroll Progress */
         var scrollDiff = targetScroll - smoothScroll;
         if (Math.abs(scrollDiff) > 0.25) {
-          smoothScroll += scrollDiff * 0.095;
+          smoothScroll += scrollDiff * 0.1;
           keepAlive = true;
         } else {
           smoothScroll = targetScroll;
         }
         var progress = Math.max(0, Math.min(1, smoothScroll / maxScroll));
+        if (hudFill) hudFill.style.transform = 'scaleX(' + progress.toFixed(4) + ')';
 
-        if (hudFill) {
-          hudFill.style.transform = 'scaleX(' + progress.toFixed(4) + ')';
-        }
-        if (heroParallax && !prefersReduced) {
-          var heroFade = Math.max(0, Math.min(1, 1 - (smoothScroll / (window.innerHeight * 0.68))));
-          heroParallax.style.opacity = heroFade.toFixed(3);
-          heroParallax.style.transform = 'translate3d(0,' + (-(smoothScroll * 0.16)).toFixed(1) + 'px,0)';
-        }
-
-        /* 2. Theme Shader Interpolation */
+        /* 2. Theme Interpolation */
         var darkDiff = targetDark - darkMix;
         if (Math.abs(darkDiff) > 0.002) {
-          darkMix += darkDiff * 0.09;
+          darkMix += darkDiff * 0.1;
           keepAlive = true;
         } else {
           darkMix = targetDark;
         }
 
-        /* 3. Decay Pointer Plaster Wake Trail */
-        var energy = 0;
-        for (var i = 0; i < 12; i++) {
-          trail[i].s *= Math.pow(0.24, dt);
-          if (trail[i].s < 0.002) trail[i].s = 0;
-          energy += trail[i].s;
+        /* 3. Quiet Limestone Background Render */
+        if (plasterRender) {
+          plasterRender(darkMix, pointerX, pointerY, progress);
         }
-        if (energy > 0.002) keepAlive = true;
 
-        /* 4. Custom Cursor Halo Lag */
+        /* 4. Hero Two-Stage Sketch -> Paint WebGL Render */
+        if (heroAnim.playing) {
+          heroAnim.elapsed += dt;
+          heroAnim.progress = Math.min(1.0, heroAnim.elapsed / heroAnim.duration);
+          if (heroAnim.progress >= 1.0) {
+            heroAnim.playing = false;
+          } else {
+            keepAlive = true;
+          }
+        }
+        if (heroPhaseLabel) {
+          var nextTxt = heroAnim.progress < 0.46 ? '01 · Drawing Sketch'
+            : heroAnim.progress < 0.99 ? '02 · Applying Oil Pigment'
+            : 'Plein-Air Oil · Sunrise Observatory';
+          if (heroPhaseLabel.textContent !== nextTxt) heroPhaseLabel.textContent = nextTxt;
+        }
+        var hhDiff = heroAnim.targetHover - heroAnim.hover;
+        if (Math.abs(hhDiff) > 0.004 || Math.abs(heroAnim.vx) > 0.001 || Math.abs(heroAnim.vy) > 0.001) {
+          heroAnim.hover += hhDiff * 0.12;
+          heroAnim.vx *= Math.pow(0.06, dt);
+          heroAnim.vy *= Math.pow(0.06, dt);
+          keepAlive = true;
+        } else {
+          heroAnim.hover = heroAnim.targetHover;
+          heroAnim.vx = 0;
+          heroAnim.vy = 0;
+        }
+        if (heroRender) {
+          heroRender(heroAnim.progress, darkMix, heroAnim.mx, heroAnim.my, heroAnim.vx, heroAnim.vy, heroAnim.hover, now * 0.001);
+        }
+
+        /* 5. Active Scroll-Driven Plates (02..18) — zero layout reads! */
+        var vh = window.innerHeight || 900;
+        activeSet.forEach(function (item) {
+          if (item.locked || item.hidden) return;
+          var topInView = item.docTop - smoothScroll;
+          var ratio = (vh * 0.94 - topInView) / (vh * 0.62);
+          var scrollTarget = Math.max(0, Math.min(1, ratio));
+
+          /* Dwell Auto-Complete: pause on crisp sketch briefly, then bloom oil colors to 100% */
+          if (scrollTarget >= 0.36) {
+            if (!item.dwellAt) item.dwellAt = now;
+            var dwellElapsed = (now - item.dwellAt) / 1000;
+            if (dwellElapsed > 0.34) {
+              var autoP = 0.42 + ((dwellElapsed - 0.34) / 1.15) * 0.62;
+              if (autoP > item.floorP) item.floorP = Math.min(1.0, autoP);
+            }
+            if (item.floorP < 1.0) keepAlive = true;
+          }
+
+          var desired = Math.max(scrollTarget, item.floorP);
+          var nextP = item.currentP + (desired - item.currentP) * 0.16;
+          if (Math.abs(desired - nextP) > 0.002) {
+            keepAlive = true;
+          } else {
+            nextP = desired;
+          }
+          applyCanvasProgress(item, nextP);
+        });
+
+        /* 6. Custom Cursor Halo Lag */
         if (finePointer && !prefersReduced) {
           var hxDiff = cursorX - haloX;
           var hyDiff = cursorY - haloY;
           if (Math.abs(hxDiff) > 0.15 || Math.abs(hyDiff) > 0.15) {
-            haloX += hxDiff * 0.17;
-            haloY += hyDiff * 0.17;
+            haloX += hxDiff * 0.18;
+            haloY += hyDiff * 0.18;
             keepAlive = true;
           } else {
             haloX = cursorX;
@@ -2153,12 +2078,7 @@
           if (labelEl) labelEl.style.transform = 'translate3d(' + (haloX * 0.4 + cursorX * 0.6).toFixed(1) + 'px,' + (haloY * 0.4 + cursorY * 0.6).toFixed(1) + 'px,0)';
         }
 
-        /* 5. Render Background Sculpted Limestone WebGL */
-        if (plasterRender) {
-          plasterRender(progress, darkMix, pointerX, pointerY, trail);
-        }
-
-        /* 6. Render Shared Hover Displacement Shader on Active Painting */
+        /* 7. Shared Hover Shader on Painted Gallery Plates */
         var hDiff = hoverState.targetHover - hoverState.hoverAmt;
         if (Math.abs(hDiff) > 0.004 || Math.abs(hoverState.vx) > 0.001 || Math.abs(hoverState.vy) > 0.001) {
           hoverState.hoverAmt += hDiff * 0.12;
@@ -2172,9 +2092,7 @@
           hoverState.vx = 0;
           hoverState.vy = 0;
           if (hoverState.render && hoverState.active) hoverState.render();
-          if (hoverState.targetHover === 0 && hoverCanvas) {
-            hoverCanvas.classList.remove('is-active');
-          }
+          if (hoverState.targetHover === 0 && hoverCanvas) hoverCanvas.classList.remove('is-active');
         }
 
         if (keepAlive) {
@@ -2184,341 +2102,191 @@
         }
       }
 
-      /* ---------- 1. Background Sculpted Sunlit Limestone WebGL ---------- */
-      (function initPlasterWebGL() {
+      /* ---------- WebGL 1: Quiet Venetian Limestone Gallery Surface ---------- */
+      (function initPlaster() {
         var canvas = document.getElementById('plaster-webgl');
         if (!canvas) return;
-        var gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'default' }) ||
-                 canvas.getContext('experimental-webgl');
+        var gl = canvas.getContext('webgl', { alpha: false, antialias: false }) || canvas.getContext('experimental-webgl');
         if (!gl) return;
 
-        var vsSrc = [
-          'attribute vec2 aPos;',
-          'varying vec2 vUv;',
-          'void main() {',
-          '  vUv = aPos * 0.5 + 0.5;',
-          '  gl_Position = vec4(aPos, 0.0, 1.0);',
-          '}'
+        var vs = [
+          'attribute vec2 aPos; varying vec2 vUv;',
+          'void main(){ vUv=aPos*0.5+0.5; gl_Position=vec4(aPos,0.0,1.0); }'
         ].join('\n');
 
-        var fsSrc = [
+        var fs = [
           '#ifdef GL_FRAGMENT_PRECISION_HIGH',
           'precision highp float;',
           '#else',
           'precision mediump float;',
           '#endif',
           'varying vec2 vUv;',
-          'uniform vec2 uRes;',
-          'uniform float uScroll;',
           'uniform float uDark;',
           'uniform vec2 uPointer;',
-          'uniform vec3 uTrail[12];',
-          '',
-          'float hash(vec2 p) {',
-          '  p = fract(p * vec2(123.34, 456.21));',
-          '  p += dot(p, p + 45.32);',
-          '  return fract(p.x * p.y);',
+          'uniform float uScroll;',
+          'float hash(vec2 p){ p=fract(p*vec2(127.1,311.7)); p+=dot(p,p+34.5); return fract(p.x*p.y); }',
+          'float noise(vec2 p){',
+          '  vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);',
+          '  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y);',
           '}',
-          'float vnoise(vec2 p) {',
-          '  vec2 i = floor(p);',
-          '  vec2 f = fract(p);',
-          '  f = f * f * (3.0 - 2.0 * f);',
-          '  float a = hash(i);',
-          '  float b = hash(i + vec2(1.0, 0.0));',
-          '  float c = hash(i + vec2(0.0, 1.0));',
-          '  float d = hash(i + vec2(1.0, 1.0));',
-          '  return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);',
-          '}',
-          'float fbm(vec2 p) {',
-          '  float v = 0.0;',
-          '  float amp = 0.5;',
-          '  mat2 rot = mat2(0.80, 0.60, -0.60, 0.80);',
-          '  for (int i = 0; i < 4; i++) {',
-          '    v += amp * vnoise(p);',
-          '    p = rot * p * 2.02;',
-          '    amp *= 0.5;',
-          '  }',
-          '  return v;',
-          '}',
-          'float petal(vec2 p, vec2 c, float r, float ang, float sx, float sy) {',
-          '  vec2 d = p - c;',
-          '  float cs = cos(ang), sn = sin(ang);',
-          '  d = mat2(cs, -sn, sn, cs) * d;',
-          '  d.x /= sx; d.y /= sy;',
-          '  float dist = length(d) / r;',
-          '  float ridge = sin(clamp(d.x * 6.0, -3.14, 3.14)) * 0.055;',
-          '  return smoothstep(1.08, 0.14, dist) * (0.85 + ridge) * (1.0 - smoothstep(0.0, 0.9, dist) * 0.25);',
-          '}',
-          'float ring(vec2 p, vec2 c, float r, float w) {',
-          '  return exp(-pow((length(p - c) - r) / w, 2.0));',
-          '}',
-          'float bell(float x, float center, float width) {',
-          '  float t = (x - center) / width;',
-          '  return exp(-t * t);',
-          '}',
-          'float reliefHeight(vec2 uv) {',
-          '  float aspect = uRes.x / max(uRes.y, 1.0);',
-          '  vec2 p = vec2((uv.x - 0.5) * aspect, uv.y - 0.5);',
-          '  float grain = fbm(p * 3.8 + vec2(1.7, 0.9)) * 0.13 + fbm(p * 11.0) * 0.035;',
-          '',
-          '  /* Scroll-morphing bas-relief chapters inspired by sculpted plaster art */',
-          '  float wHero = bell(uScroll, 0.06, 0.19);',
-          '  float wCh1  = bell(uScroll, 0.30, 0.19);',
-          '  float wCh2  = bell(uScroll, 0.54, 0.20);',
-          '  float wCh3  = bell(uScroll, 0.76, 0.18);',
-          '  float wCh4  = bell(uScroll, 0.96, 0.18);',
-          '',
-          '  /* 0: Hero — Embossed botanical petals, wing arc & solar astrolabe */',
-          '  float heroR = 0.0;',
-          '  heroR += petal(p, vec2(-0.08, -0.18), 0.29, -0.45, 1.35, 0.78) * 0.85;',
-          '  heroR += petal(p, vec2(0.14, -0.05), 0.21, 0.52, 1.25, 0.65) * 0.72;',
-          '  heroR += petal(p, vec2(-0.26, -0.26), 0.22, -0.95, 1.6, 0.52) * 0.58;',
-          '  heroR += petal(p, vec2(0.24, 0.09), 0.16, 0.85, 1.8, 0.42) * 0.55;',
-          '  heroR += ring(p, vec2(0.06, -0.08), 0.34, 0.011) * 0.36;',
-          '  heroR += ring(p, vec2(0.06, -0.08), 0.22, 0.008) * 0.24;',
-          '',
-          '  /* 1: Chapter I — Optical sighting arcs & coastal olive sprig */',
-          '  float c1R = 0.0;',
-          '  c1R += ring(p, vec2(0.42, 0.06), 0.36, 0.012) * 0.45;',
-          '  c1R += ring(p, vec2(0.42, 0.06), 0.23, 0.009) * 0.34;',
-          '  c1R += petal(p, vec2(0.26, 0.14), 0.19, 0.6, 1.8, 0.44) * 0.65;',
-          '  c1R += petal(p, vec2(0.32, -0.10), 0.21, -0.35, 1.7, 0.46) * 0.62;',
-          '  c1R += petal(p, vec2(-0.46, 0.22), 0.26, 0.3, 1.5, 0.70) * 0.52;',
-          '',
-          '  /* 2: Chapter II — Conservatory branching boughs & botanical leaves */',
-          '  float c2R = 0.0;',
-          '  c2R += petal(p, vec2(-0.18, 0.04), 0.28, 0.35, 1.9, 0.42) * 0.72;',
-          '  c2R += petal(p, vec2(0.05, 0.16), 0.22, 0.75, 1.8, 0.42) * 0.65;',
-          '  c2R += petal(p, vec2(-0.02, -0.12), 0.24, -0.55, 1.9, 0.40) * 0.66;',
-          '  c2R += petal(p, vec2(0.19, -0.02), 0.18, 0.15, 1.65, 0.45) * 0.58;',
-          '  c2R += ring(p, vec2(-0.05, 0.02), 0.42, 0.012) * 0.28;',
-          '',
-          '  /* 3: Chapter III — Load-bearing catenary bridge ribs */',
-          '  float c3R = 0.0;',
-          '  float catY = -0.16 + p.x * p.x * 0.68;',
-          '  c3R += exp(-pow((p.y - catY) / 0.019, 2.0)) * 0.72;',
-          '  float catY2 = 0.18 - p.x * p.x * 0.44;',
-          '  c3R += exp(-pow((p.y - catY2) / 0.015, 2.0)) * 0.48;',
-          '  c3R += ring(p, vec2(0.0, -0.02), 0.26, 0.011) * 0.35;',
-          '  c3R += petal(p, vec2(0.36, -0.12), 0.20, 0.5, 1.5, 0.55) * 0.42;',
-          '',
-          '  /* 4: Chapter IV — Heliograph sunburst rays & concentric wave relief */',
-          '  float c4R = 0.0;',
-          '  vec2 hc = p - vec2(0.28, 0.14);',
-          '  float hd = length(hc);',
-          '  float ha = atan(hc.y, hc.x);',
-          '  c4R += (0.5 + 0.5 * cos(ha * 12.0)) * exp(-hd * 2.1) * smoothstep(0.04, 0.16, hd) * 0.58;',
-          '  c4R += ring(p, vec2(0.28, 0.14), 0.16, 0.012) * 0.55;',
-          '  c4R += ring(p, vec2(0.28, 0.14), 0.30, 0.011) * 0.38;',
-          '  c4R += ring(p, vec2(0.28, 0.14), 0.44, 0.010) * 0.25;',
-          '',
-          '  float sculpt = (heroR * wHero + c1R * wCh1 + c2R * wCh2 + c3R * wCh3 + c4R * wCh4) * 0.58;',
-          '',
-          '  /* Interactive damped liquid-plaster pointer wake */',
-          '  float wake = 0.0;',
-          '  for (int i = 0; i < 12; i++) {',
-          '    vec3 tr = uTrail[i];',
-          '    if (tr.z > 0.002) {',
-          '      vec2 tp = vec2((tr.x - 0.5) * aspect, (1.0 - tr.y) - 0.5);',
-          '      float d = length(p - tp);',
-          '      float ringW = sin(d * 28.0 - (1.0 - tr.z) * 6.0) * 0.5 + 0.5;',
-          '      wake += (exp(-d * d * 52.0) * 0.42 + exp(-d * d * 18.0) * ringW * 0.14) * tr.z;',
-          '    }',
-          '  }',
-          '  return grain + sculpt + wake * 0.32;',
-          '}',
-          '',
-          'void main() {',
-          '  float eps = 0.0036;',
-          '  float hC = reliefHeight(vUv);',
-          '  float hR = reliefHeight(vUv + vec2(eps, 0.0));',
-          '  float hU = reliefHeight(vUv + vec2(0.0, eps));',
-          '  vec3 n = normalize(vec3((hC - hR) * 6.8, (hC - hU) * 6.8, 1.0));',
-          '',
-          '  vec3 lDir = normalize(vec3((uPointer.x - 0.25) * 0.9 + 0.45, (1.0 - uPointer.y - 0.25) * 0.8 + 0.48, 0.82));',
-          '  float diff = clamp(dot(n, lDir), 0.0, 1.0);',
-          '  vec3 hVec = normalize(lDir + vec3(0.0, 0.0, 1.0));',
-          '  float spec = pow(clamp(dot(n, hVec), 0.0, 1.0), 18.0);',
-          '  float vig = smoothstep(1.25, 0.15, length((vUv - vec2(0.5)) * vec2(1.15, 1.0)));',
-          '',
-          '  /* Sunlit Limestone Palette */',
-          '  vec3 lShadow = vec3(0.825, 0.790, 0.728);',
-          '  vec3 lBase   = vec3(0.922, 0.896, 0.843);',
-          '  vec3 lSun    = vec3(1.000, 0.972, 0.905);',
-          '  vec3 lightCol = mix(lShadow, lBase, smoothstep(0.35, 0.92, diff));',
-          '  lightCol = mix(lightCol, lSun, clamp(spec * 0.55 + max(hC - 0.18, 0.0) * 0.24, 0.0, 0.75));',
-          '  lightCol *= (0.955 + 0.065 * vig);',
-          '',
-          '  /* Nocturne Basalt Palette */',
-          '  vec3 dShadow = vec3(0.048, 0.055, 0.075);',
-          '  vec3 dBase   = vec3(0.076, 0.088, 0.120);',
-          '  vec3 dAmber  = vec3(0.620, 0.490, 0.270);',
-          '  vec3 darkCol = mix(dShadow, dBase, smoothstep(0.32, 0.92, diff));',
-          '  darkCol += dAmber * (spec * 0.22 + max(hC - 0.22, 0.0) * 0.14);',
-          '  darkCol *= (0.92 + 0.14 * vig);',
-          '',
-          '  vec3 col = mix(lightCol, darkCol, uDark);',
-          '  gl_FragColor = vec4(col, 1.0);',
+          'float fbm(vec2 p){ float v=0.0, a=0.5; for(int i=0;i<3;i++){ v+=a*noise(p); p*=2.05; a*=0.5; } return v; }',
+          'void main(){',
+          '  vec2 uv = vUv;',
+          '  float grain = fbm(uv * 5.2 + vec2(0.0, uScroll * 0.45)) * 0.045;',
+          '  /* Soft diagonal golden-hour gallery window shaft */',
+          '  float beam = exp(-pow(((uv.x + uv.y * 0.52) - (0.98 - uScroll * 0.28)) * 2.1, 2.0));',
+          '  float pGlow = exp(-length((uv - vec2(uPointer.x, 1.0 - uPointer.y)) * vec2(1.3, 1.0)) * 2.6) * 0.35;',
+          '  vec3 lBase = vec3(0.922, 0.896, 0.847) - grain * 0.45;',
+          '  vec3 lSun  = vec3(0.988, 0.962, 0.902);',
+          '  vec3 lightCol = mix(lBase, lSun, clamp(beam * 0.52 + pGlow * 0.45, 0.0, 0.72));',
+          '  vec3 dBase = vec3(0.064, 0.072, 0.098) + grain * 0.14;',
+          '  vec3 dWarm = vec3(0.145, 0.130, 0.115);',
+          '  vec3 darkCol = mix(dBase, dWarm, clamp(beam * 0.48 + pGlow * 0.4, 0.0, 0.65));',
+          '  gl_FragColor = vec4(mix(lightCol, darkCol, uDark), 1.0);',
           '}'
         ].join('\n');
 
-        function compile(type, src) {
-          var s = gl.createShader(type);
-          gl.shaderSource(s, src);
-          gl.compileShader(s);
-          if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
-            console.warn('Plaster shader error:', gl.getShaderInfoLog(s));
-            gl.deleteShader(s);
-            return null;
-          }
-          return s;
+        function mk(t, s) {
+          var sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh);
+          return gl.getShaderParameter(sh, gl.COMPILE_STATUS) ? sh : null;
         }
-        var vs = compile(gl.VERTEX_SHADER, vsSrc);
-        var fs = compile(gl.FRAGMENT_SHADER, fsSrc);
-        if (!vs || !fs) return;
         var prog = gl.createProgram();
-        gl.attachShader(prog, vs);
-        gl.attachShader(prog, fs);
-        gl.linkProgram(prog);
+        var v = mk(gl.VERTEX_SHADER, vs), f = mk(gl.FRAGMENT_SHADER, fs);
+        if (!v || !f) return;
+        gl.attachShader(prog, v); gl.attachShader(prog, f); gl.linkProgram(prog);
         if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
         gl.useProgram(prog);
-
-        var buf = gl.createBuffer();
-        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
         gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-        var aPos = gl.getAttribLocation(prog, 'aPos');
-        gl.enableVertexAttribArray(aPos);
-        gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
-
-        var uRes = gl.getUniformLocation(prog, 'uRes');
-        var uScroll = gl.getUniformLocation(prog, 'uScroll');
+        var loc = gl.getAttribLocation(prog, 'aPos');
+        gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
         var uDark = gl.getUniformLocation(prog, 'uDark');
         var uPointer = gl.getUniformLocation(prog, 'uPointer');
-        var uTrail = gl.getUniformLocation(prog, 'uTrail');
-        var trailData = new Float32Array(36);
+        var uScroll = gl.getUniformLocation(prog, 'uScroll');
 
-        function resizeCanvas() {
-          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-          var w = Math.max(1, Math.floor(window.innerWidth * dpr));
-          var h = Math.max(1, Math.floor(window.innerHeight * dpr));
-          if (canvas.width !== w || canvas.height !== h) {
-            canvas.width = w;
-            canvas.height = h;
-            gl.viewport(0, 0, w, h);
-          }
-          maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        function resize() {
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.25);
+          canvas.width = Math.max(1, Math.floor(window.innerWidth * dpr));
+          canvas.height = Math.max(1, Math.floor(window.innerHeight * dpr));
+          gl.viewport(0, 0, canvas.width, canvas.height);
         }
-        resizeCanvas();
-
-        plasterRender = function (scrollP, dMix, px, py, tr) {
-          gl.useProgram(prog);
-          gl.uniform2f(uRes, canvas.width, canvas.height);
-          gl.uniform1f(uScroll, scrollP);
-          gl.uniform1f(uDark, dMix);
-          gl.uniform2f(uPointer, px, py);
-          for (var i = 0; i < 12; i++) {
-            trailData[i * 3] = tr[i].x;
-            trailData[i * 3 + 1] = tr[i].y;
-            trailData[i * 3 + 2] = tr[i].s;
-          }
-          gl.uniform3fv(uTrail, trailData);
-          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-        };
-
+        resize();
         window.addEventListener('resize', function () {
-          resizeCanvas();
-          if (prefersReduced) {
-            plasterRender(Math.max(0, Math.min(1, (window.pageYOffset || 0) / maxScroll)), targetDark, 0.52, 0.42, trail);
-          } else {
-            wakeLoop();
-          }
+          resize();
+          if (plasterRender) plasterRender(darkMix, pointerX, pointerY, Math.max(0, Math.min(1, targetScroll / maxScroll)));
         }, { passive: true });
 
-        /* Render initial frame immediately */
-        plasterRender(Math.max(0, Math.min(1, targetScroll / maxScroll)), darkMix, pointerX, pointerY, trail);
+        plasterRender = function (dm, px, py, sc) {
+          gl.useProgram(prog);
+          gl.uniform1f(uDark, dm);
+          gl.uniform2f(uPointer, px, py);
+          gl.uniform1f(uScroll, sc);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        };
+        plasterRender(darkMix, pointerX, pointerY, 0);
       })();
 
-      /* ---------- 2. Shared Fluid/Chromatic Hover Shader on Art Plates ---------- */
-      var hoverCanvas = document.getElementById('plate-hover-gl');
-      (function initHoverWebGL() {
-        if (!hoverCanvas || !finePointer || prefersReduced) return;
-        var gl = hoverCanvas.getContext('webgl', { alpha: false, antialias: false }) ||
-                 hoverCanvas.getContext('experimental-webgl');
+      /* ---------- WebGL 2: Flagship Hero Two-Stage Sketch -> Oil Paint Shader ---------- */
+      (function initHeroGL() {
+        var box = document.getElementById('hero-canvas-box');
+        var canvas = document.getElementById('hero-gl');
+        if (!box || !canvas) return;
+        var gl = canvas.getContext('webgl', { alpha: false, antialias: false }) || canvas.getContext('experimental-webgl');
         if (!gl) return;
 
-        var vsSrc = [
-          'attribute vec2 aPos;',
-          'varying vec2 vUv;',
-          'void main() {',
-          '  vUv = aPos * 0.5 + 0.5;',
-          '  gl_Position = vec4(aPos, 0.0, 1.0);',
-          '}'
+        var vs = [
+          'attribute vec2 aPos; varying vec2 vUv;',
+          'void main(){ vUv=aPos*0.5+0.5; gl_Position=vec4(aPos,0.0,1.0); }'
         ].join('\n');
 
-        var fsSrc = [
+        var fs = [
           '#ifdef GL_FRAGMENT_PRECISION_HIGH',
           'precision highp float;',
           '#else',
           'precision mediump float;',
           '#endif',
           'varying vec2 vUv;',
-          'uniform sampler2D uTex;',
+          'uniform sampler2D uSketch;',
+          'uniform sampler2D uPaint;',
+          'uniform float uProgress;',
+          'uniform float uDark;',
           'uniform vec2 uMouse;',
           'uniform vec2 uVel;',
           'uniform float uHover;',
           'uniform float uTime;',
-          'void main() {',
+          'float hash(vec2 p){ p=fract(p*vec2(127.1,311.7)); p+=dot(p,p+34.5); return fract(p.x*p.y); }',
+          'float noise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);',
+          '  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }',
+          'float fbm(vec2 p){ float v=0.0,a=0.5; for(int i=0;i<4;i++){ v+=a*noise(p); p*=2.04; a*=0.5; } return v; }',
+          'void main(){',
           '  vec2 uv = vUv;',
+          '  /* Subtle oil-paint ripple when hovering once painted */',
           '  vec2 d = uv - uMouse;',
-          '  float dist = length(vec2(d.x * 1.45, d.y));',
-          '  float area = exp(-dist * dist * 6.5) * uHover;',
-          '  float wave = sin(dist * 24.0 - uTime * 5.2) * 0.008 * area;',
-          '  vec2 smear = uVel * 0.045 * area;',
-          '  vec2 disp = normalize(d + vec2(0.0001)) * wave + smear;',
-          '  float r = texture2D(uTex, clamp(uv + disp * 1.22 + smear * 0.42, 0.0, 1.0)).r;',
-          '  float g = texture2D(uTex, clamp(uv + disp, 0.0, 1.0)).g;',
-          '  float b = texture2D(uTex, clamp(uv + disp * 0.78 - smear * 0.35, 0.0, 1.0)).b;',
-          '  vec3 col = vec3(r, g, b);',
-          '  col += vec3(0.045, 0.032, 0.012) * area * (0.4 + abs(wave) * 35.0);',
+          '  float dist = length(vec2(d.x * 1.4, d.y));',
+          '  float area = exp(-dist * dist * 6.5) * uHover * smoothstep(0.65, 1.0, uProgress);',
+          '  vec2 disp = normalize(d + vec2(0.0001)) * sin(dist * 22.0 - uTime * 4.5) * 0.006 * area + uVel * 0.032 * area;',
+          '  vec2 pUv = clamp(uv + disp, 0.0, 1.0);',
+          '',
+          '  vec3 paper = mix(vec3(0.949, 0.922, 0.867), vec3(0.115, 0.130, 0.175), uDark);',
+          '  vec3 sketchRaw = texture2D(uSketch, uv).rgb;',
+          '  vec3 sketchCol = mix(sketchRaw, mix(vec3(0.11, 0.125, 0.17), vec3(0.88, 0.82, 0.70), 1.0 - sketchRaw.r), uDark * 0.92);',
+          '  vec3 paintCol = vec3(',
+          '    texture2D(uPaint, clamp(pUv + disp * 0.35, 0.0, 1.0)).r,',
+          '    texture2D(uPaint, pUv).g,',
+          '    texture2D(uPaint, clamp(pUv - disp * 0.30, 0.0, 1.0)).b',
+          '  );',
+          '',
+          '  /* Stage 1 (0.0 -> 0.46): Charcoal & pencil sketch draws across archival paper */',
+          '  float s1 = clamp(uProgress / 0.46, 0.0, 1.0);',
+          '  float field1 = fbm(uv * 5.2 + vec2(0.8, 0.3)) * 0.32 + uv.x * 0.56 + (1.0 - uv.y) * 0.12;',
+          '  float sketchMask = smoothstep(field1 - 0.16, field1 + 0.06, s1 * 1.18 - 0.04);',
+          '  vec3 col = mix(paper, sketchCol, sketchMask);',
+          '',
+          '  /* Stage 2 (0.46 -> 1.0): Sunlit watercolor & oil pigment blooms from golden sky */',
+          '  float s2 = clamp((uProgress - 0.46) / 0.54, 0.0, 1.0);',
+          '  float originDist = length((uv - vec2(0.32, 0.72)) * vec2(0.95, 1.05));',
+          '  float field2 = fbm(uv * 4.4 + vec2(3.1, 1.4)) * 0.42 + originDist * 0.62;',
+          '  float t2 = s2 * 1.28 - 0.06;',
+          '  float paintMask = smoothstep(field2 - 0.12, field2 + 0.08, t2);',
+          '  float wetEdge = exp(-pow((field2 - t2) / 0.065, 2.0)) * smoothstep(0.02, 0.25, s2) * (1.0 - smoothstep(0.85, 1.0, s2));',
+          '  col = mix(col, paintCol, paintMask);',
+          '  col += vec3(0.18, 0.13, 0.05) * wetEdge;',
           '  gl_FragColor = vec4(col, 1.0);',
           '}'
         ].join('\n');
 
-        function compile(type, src) {
-          var s = gl.createShader(type);
-          gl.shaderSource(s, src);
-          gl.compileShader(s);
-          if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) return null;
-          return s;
+        function mk(t, s) {
+          var sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh);
+          if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) console.warn('Hero GLSL:', gl.getShaderInfoLog(sh));
+          return gl.getShaderParameter(sh, gl.COMPILE_STATUS) ? sh : null;
         }
-        var vs = compile(gl.VERTEX_SHADER, vsSrc);
-        var fs = compile(gl.FRAGMENT_SHADER, fsSrc);
-        if (!vs || !fs) return;
         var prog = gl.createProgram();
-        gl.attachShader(prog, vs);
-        gl.attachShader(prog, fs);
-        gl.linkProgram(prog);
+        var v = mk(gl.VERTEX_SHADER, vs), f = mk(gl.FRAGMENT_SHADER, fs);
+        if (!v || !f) return;
+        gl.attachShader(prog, v); gl.attachShader(prog, f); gl.linkProgram(prog);
         if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
         gl.useProgram(prog);
 
-        var buf = gl.createBuffer();
-        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
         gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-        var aPos = gl.getAttribLocation(prog, 'aPos');
-        gl.enableVertexAttribArray(aPos);
-        gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+        var loc = gl.getAttribLocation(prog, 'aPos');
+        gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
 
+        var uSketch = gl.getUniformLocation(prog, 'uSketch');
+        var uPaint = gl.getUniformLocation(prog, 'uPaint');
+        var uProgress = gl.getUniformLocation(prog, 'uProgress');
+        var uDark = gl.getUniformLocation(prog, 'uDark');
         var uMouse = gl.getUniformLocation(prog, 'uMouse');
         var uVel = gl.getUniformLocation(prog, 'uVel');
         var uHover = gl.getUniformLocation(prog, 'uHover');
         var uTime = gl.getUniformLocation(prog, 'uTime');
-        var texCache = {};
 
-        function getTexture(img) {
-          var key = img.currentSrc || img.src;
-          if (texCache[key]) return texCache[key];
-          if (!img.complete || img.naturalWidth === 0) return null;
+        var texSketch = null, texPaint = null;
+        var loadedCount = 0;
+
+        function makeTex(unit, img) {
           var tex = gl.createTexture();
+          gl.activeTexture(gl.TEXTURE0 + unit);
           gl.bindTexture(gl.TEXTURE_2D, tex);
           gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
           gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
@@ -2526,75 +2294,259 @@
           gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
           gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
           gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
-          texCache[key] = tex;
           return tex;
+        }
+
+        function resizeHero() {
+          var rect = box.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+          canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+          gl.viewport(0, 0, canvas.width, canvas.height);
+        }
+        resizeHero();
+        window.addEventListener('resize', resizeHero, { passive: true });
+
+        function tryStart() {
+          loadedCount += 1;
+          if (loadedCount === 2) {
+            gl.useProgram(prog);
+            gl.uniform1i(uSketch, 0);
+            gl.uniform1i(uPaint, 1);
+            canvas.classList.add('is-ready');
+            if (!prefersReduced) {
+              heroAnim.elapsed = 0.0;
+              heroAnim.progress = 0.0;
+              heroAnim.playing = true;
+              wakeLoop();
+            } else {
+              heroAnim.progress = 1.0;
+              heroRender(1.0, darkMix, 0.5, 0.5, 0, 0, 0, 0);
+            }
+          }
+        }
+
+        var imgS = new Image();
+        imgS.onload = function () { texSketch = makeTex(0, imgS); tryStart(); };
+        imgS.src = './art/sketch-01.jpg';
+
+        var imgP = new Image();
+        imgP.onload = function () { texPaint = makeTex(1, imgP); tryStart(); };
+        imgP.src = './art/plate-01.jpg';
+
+        heroRender = function (p, dm, mx, my, vx, vy, hv, tm) {
+          if (!texSketch || !texPaint) return;
+          gl.useProgram(prog);
+          gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, texSketch);
+          gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, texPaint);
+          gl.uniform1f(uProgress, p);
+          gl.uniform1f(uDark, dm);
+          gl.uniform2f(uMouse, mx, my);
+          gl.uniform2f(uVel, vx, vy);
+          gl.uniform1f(uHover, hv);
+          gl.uniform1f(uTime, tm);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        };
+
+        if (finePointer && !prefersReduced) {
+          var rect = null, px = 0.5, py = 0.5;
+          box.addEventListener('pointerenter', function (e) {
+            rect = box.getBoundingClientRect();
+            heroAnim.mx = (e.clientX - rect.left) / Math.max(rect.width, 1);
+            heroAnim.my = 1.0 - (e.clientY - rect.top) / Math.max(rect.height, 1);
+            px = heroAnim.mx; py = heroAnim.my;
+            heroAnim.targetHover = 1.0;
+            wakeLoop();
+          });
+          box.addEventListener('pointermove', function (e) {
+            if (!rect || !rect.width) return;
+            var nx = (e.clientX - rect.left) / rect.width;
+            var ny = 1.0 - (e.clientY - rect.top) / rect.height;
+            heroAnim.vx = Math.max(-0.8, Math.min(0.8, (nx - px) * 6.0));
+            heroAnim.vy = Math.max(-0.8, Math.min(0.8, (ny - py) * 6.0));
+            heroAnim.mx = nx; heroAnim.my = ny; px = nx; py = ny;
+            wakeLoop();
+          });
+          box.addEventListener('pointerleave', function () {
+            rect = null; heroAnim.targetHover = 0.0; wakeLoop();
+          });
+        }
+
+        var replayBtn = document.getElementById('replay-hero');
+        if (replayBtn) {
+          replayBtn.addEventListener('click', function () {
+            if (prefersReduced) return;
+            heroAnim.elapsed = 0.0;
+            heroAnim.progress = 0.0;
+            heroAnim.playing = true;
+            wakeLoop();
+          });
+        }
+      })();
+
+      /* ---------- WebGL 3: Shared Oil-Brush Hover Shader (Painted Plates 02..18) ---------- */
+      (function initSharedHover() {
+        if (!hoverCanvas || !finePointer || prefersReduced) return;
+        var gl = hoverCanvas.getContext('webgl', { alpha: false, antialias: false }) || hoverCanvas.getContext('experimental-webgl');
+        if (!gl) return;
+        var vs = 'attribute vec2 aPos; varying vec2 vUv; void main(){ vUv=aPos*0.5+0.5; gl_Position=vec4(aPos,0.0,1.0); }';
+        var fs = [
+          '#ifdef GL_FRAGMENT_PRECISION_HIGH',
+          'precision highp float;',
+          '#else',
+          'precision mediump float;',
+          '#endif',
+          'varying vec2 vUv;',
+          'uniform sampler2D uTex; uniform vec2 uMouse; uniform vec2 uVel; uniform float uHover; uniform float uTime;',
+          'void main(){',
+          '  vec2 uv=vUv; vec2 d=uv-uMouse; float dist=length(vec2(d.x*1.4,d.y));',
+          '  float area=exp(-dist*dist*6.5)*uHover;',
+          '  vec2 disp=normalize(d+vec2(0.0001))*sin(dist*22.0-uTime*4.8)*0.006*area + uVel*0.036*area;',
+          '  float r=texture2D(uTex,clamp(uv+disp*1.2,0.0,1.0)).r;',
+          '  float g=texture2D(uTex,clamp(uv+disp,0.0,1.0)).g;',
+          '  float b=texture2D(uTex,clamp(uv+disp*0.8,0.0,1.0)).b;',
+          '  gl_FragColor=vec4(r,g,b,1.0);',
+          '}'
+        ].join('\n');
+        function mk(t, s) {
+          var sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh);
+          return gl.getShaderParameter(sh, gl.COMPILE_STATUS) ? sh : null;
+        }
+        var prog = gl.createProgram(), v = mk(gl.VERTEX_SHADER, vs), f = mk(gl.FRAGMENT_SHADER, fs);
+        if (!v || !f) return;
+        gl.attachShader(prog, v); gl.attachShader(prog, f); gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+        gl.useProgram(prog);
+        var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        var loc = gl.getAttribLocation(prog, 'aPos');
+        gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        var uM = gl.getUniformLocation(prog, 'uMouse'), uV = gl.getUniformLocation(prog, 'uVel');
+        var uH = gl.getUniformLocation(prog, 'uHover'), uT = gl.getUniformLocation(prog, 'uTime');
+        var cache = {};
+
+        function texFor(img) {
+          var k = img.currentSrc || img.src;
+          if (cache[k]) return cache[k];
+          if (!img.complete || img.naturalWidth === 0) return null;
+          var t = gl.createTexture();
+          gl.bindTexture(gl.TEXTURE_2D, t);
+          gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+          gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+          cache[k] = t; return t;
         }
 
         hoverState.render = function () {
           if (!hoverState.img) return;
-          var tex = getTexture(hoverState.img);
-          if (!tex) return;
+          var tx = texFor(hoverState.img); if (!tx) return;
           gl.useProgram(prog);
-          gl.bindTexture(gl.TEXTURE_2D, tex);
-          gl.uniform2f(uMouse, hoverState.mx, hoverState.my);
-          gl.uniform2f(uVel, hoverState.vx, hoverState.vy);
-          gl.uniform1f(uHover, hoverState.hoverAmt);
-          gl.uniform1f(uTime, hoverState.time);
+          gl.bindTexture(gl.TEXTURE_2D, tx);
+          gl.uniform2f(uM, hoverState.mx, hoverState.my);
+          gl.uniform2f(uV, hoverState.vx, hoverState.vy);
+          gl.uniform1f(uH, hoverState.hoverAmt);
+          gl.uniform1f(uT, hoverState.time);
           gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
         };
 
-        document.querySelectorAll('[data-hover-plate]').forEach(function (stage) {
-          var img = stage.querySelector('img');
+        document.querySelectorAll('[data-sketch-paint]').forEach(function (el) {
+          var img = el.querySelector('img.layer-paint');
           if (!img) return;
-          var rect = null;
-          var prevX = 0.5;
-          var prevY = 0.5;
-
-          stage.addEventListener('pointerenter', function (e) {
-            rect = stage.getBoundingClientRect();
+          var rect = null, px = 0.5, py = 0.5;
+          el.addEventListener('pointerenter', function (e) {
+            if (!el.classList.contains('is-painted')) return;
+            rect = el.getBoundingClientRect();
             if (!rect.width || !rect.height) return;
             var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
             hoverCanvas.width = Math.max(1, Math.floor(rect.width * dpr));
             hoverCanvas.height = Math.max(1, Math.floor(rect.height * dpr));
             gl.viewport(0, 0, hoverCanvas.width, hoverCanvas.height);
-            stage.appendChild(hoverCanvas);
-            hoverState.active = true;
-            hoverState.stage = stage;
-            hoverState.img = img;
+            el.appendChild(hoverCanvas);
+            hoverState.active = true; hoverState.img = img;
             hoverState.mx = (e.clientX - rect.left) / rect.width;
             hoverState.my = 1.0 - (e.clientY - rect.top) / rect.height;
-            prevX = hoverState.mx;
-            prevY = hoverState.my;
+            px = hoverState.mx; py = hoverState.my;
             hoverState.targetHover = 1.0;
-            if (getTexture(img)) {
-              hoverCanvas.classList.add('is-active');
-            }
+            if (texFor(img)) hoverCanvas.classList.add('is-active');
             wakeLoop();
           });
-
-          stage.addEventListener('pointermove', function (e) {
-            if (!rect || !rect.width) return;
+          el.addEventListener('pointermove', function (e) {
+            if (!rect || !hoverState.active) return;
             var nx = (e.clientX - rect.left) / rect.width;
             var ny = 1.0 - (e.clientY - rect.top) / rect.height;
-            hoverState.vx = Math.max(-0.8, Math.min(0.8, (nx - prevX) * 6.5));
-            hoverState.vy = Math.max(-0.8, Math.min(0.8, (ny - prevY) * 6.5));
-            hoverState.mx = nx;
-            hoverState.my = ny;
-            prevX = nx;
-            prevY = ny;
+            hoverState.vx = Math.max(-0.8, Math.min(0.8, (nx - px) * 6.0));
+            hoverState.vy = Math.max(-0.8, Math.min(0.8, (ny - py) * 6.0));
+            hoverState.mx = nx; hoverState.my = ny; px = nx; py = ny;
             wakeLoop();
           });
-
-          stage.addEventListener('pointerleave', function () {
-            rect = null;
-            hoverState.active = false;
-            hoverState.targetHover = 0.0;
-            wakeLoop();
+          el.addEventListener('pointerleave', function () {
+            rect = null; hoverState.active = false; hoverState.targetHover = 0.0; wakeLoop();
           });
         });
       })();
 
-      /* ---------- 3. Dual-Layer Precision Cursor + Per-Character Label ---------- */
+      /* ---------- Register All 17 Scroll-Driven Sketch -> Paint Canvases ---------- */
+      function measurePlates() {
+        var sy = window.pageYOffset || 0;
+        plateItems.forEach(function (item) {
+          var card = item.el.closest('.work-card');
+          item.hidden = !!(card && card.hidden);
+          if (!item.hidden) {
+            var r = item.el.getBoundingClientRect();
+            item.docTop = r.top + sy;
+          }
+        });
+        maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      }
+
+      document.querySelectorAll('[data-sketch-paint]').forEach(function (el) {
+        var item = {
+          el: el,
+          curtain: el.querySelector('.sketch-curtain'),
+          paintImg: el.querySelector('img.layer-paint'),
+          wash: el.querySelector('.paint-wash'),
+          borderRect: el.querySelector('.draft-svg rect'),
+          docTop: 0,
+          currentP: prefersReduced ? 1.0 : 0.0,
+          floorP: prefersReduced ? 1.0 : 0.0,
+          dwellAt: 0,
+          locked: prefersReduced,
+          hidden: false
+        };
+        if (prefersReduced) {
+          el.classList.add('is-painted');
+        }
+        plateItems.push(item);
+        el._plateItem = item;
+      });
+
+      measurePlates();
+      window.addEventListener('resize', measurePlates, { passive: true });
+      window.addEventListener('load', measurePlates, { once: true });
+
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        var pIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var item = entry.target._plateItem;
+            if (!item || item.locked) return;
+            if (entry.isIntersecting) {
+              activeSet.add(item);
+              wakeLoop();
+            } else {
+              activeSet.delete(item);
+            }
+          });
+        }, { rootMargin: '140px 0px 140px 0px', threshold: 0 });
+        plateItems.forEach(function (item) { pIO.observe(item.el); });
+      } else {
+        plateItems.forEach(function (item) { applyCanvasProgress(item, 1.0); });
+      }
+
+      /* ---------- Auto-Contrast Dual-Layer Cursor ---------- */
       var cursorWrap = document.getElementById('ig-cursor');
       var dotEl = document.getElementById('ig-cursor-dot');
       var haloEl = document.getElementById('ig-cursor-halo');
@@ -2602,21 +2554,17 @@
       var currentLabel = '';
 
       function setCursorLabel(text, isAmbient) {
-        if (!cursorWrap || !labelEl) return;
-        if (text === currentLabel) return;
+        if (!cursorWrap || !labelEl || text === currentLabel) return;
         currentLabel = text;
         labelEl.textContent = '';
         cursorWrap.classList.toggle('is-ambient', !!isAmbient);
-        if (!text) {
-          cursorWrap.classList.remove('has-label');
-          return;
-        }
+        if (!text) { cursorWrap.classList.remove('has-label'); return; }
         cursorWrap.classList.add('has-label');
         for (var i = 0; i < text.length; i++) {
           var sp = document.createElement('span');
           sp.className = 'c-char';
           sp.textContent = text[i] === ' ' ? '\u00A0' : text[i];
-          sp.style.transitionDelay = (i * 18) + 'ms';
+          sp.style.transitionDelay = (i * 16) + 'ms';
           labelEl.appendChild(sp);
         }
         requestAnimationFrame(function () {
@@ -2627,75 +2575,52 @@
       if (finePointer && !prefersReduced && cursorWrap && dotEl && haloEl) {
         root.classList.add('has-custom-cursor');
         window.addEventListener('pointermove', function (e) {
-          cursorX = e.clientX;
-          cursorY = e.clientY;
+          cursorX = e.clientX; cursorY = e.clientY;
           pointerX = cursorX / Math.max(window.innerWidth, 1);
           pointerY = cursorY / Math.max(window.innerHeight, 1);
-
-          trailHead = (trailHead + 1) % 12;
-          trail[trailHead].x = pointerX;
-          trail[trailHead].y = pointerY;
-          trail[trailHead].s = 1.0;
-
           dotEl.style.transform = 'translate3d(' + cursorX.toFixed(1) + 'px,' + cursorY.toFixed(1) + 'px,0)';
           cursorWrap.classList.add('is-visible');
           cursorWrap.classList.toggle('is-flip-x', cursorX > window.innerWidth - 155);
-
-          var target = e.target && e.target.closest ? e.target.closest('[data-cursor], a, button, summary') : null;
-          if (target) {
+          var t = e.target && e.target.closest ? e.target.closest('[data-cursor], a, button, summary') : null;
+          if (t) {
             cursorWrap.classList.add('is-active');
-            var customText = target.getAttribute('data-cursor') || '';
-            setCursorLabel(customText, false);
+            setCursorLabel(t.getAttribute('data-cursor') || '', false);
           } else {
             cursorWrap.classList.remove('is-active');
-            if ((window.pageYOffset || 0) < window.innerHeight * 0.55) {
-              setCursorLabel('Scroll to explore', true);
-            } else {
-              setCursorLabel('', false);
-            }
+            setCursorLabel((window.pageYOffset || 0) < window.innerHeight * 0.45 ? 'Scroll down' : '', true);
           }
           wakeLoop();
         }, { passive: true });
-
-        document.addEventListener('pointerleave', function () {
-          cursorWrap.classList.remove('is-visible');
-        });
+        document.addEventListener('pointerleave', function () { cursorWrap.classList.remove('is-visible'); });
       }
 
-      /* Scroll input feeds only targetScroll (zero style reads/writes inside scroll listener) */
       window.addEventListener('scroll', function () {
         targetScroll = window.pageYOffset || 0;
         wakeLoop();
       }, { passive: true });
 
       document.addEventListener('visibilitychange', function () {
-        if (document.hidden && rafId) {
-          cancelAnimationFrame(rafId);
-          rafId = 0;
-          isLooping = false;
-        } else if (!document.hidden) {
-          wakeLoop();
-        }
+        if (document.hidden && rafId) { cancelAnimationFrame(rafId); rafId = 0; isLooping = false; }
+        else if (!document.hidden) wakeLoop();
       });
 
-      /* ---------- 4. Theme Toggle (Interpolates WebGL Limestone <-> Basalt) ---------- */
+      /* ---------- Theme Toggle ---------- */
       var themeBtn = document.getElementById('theme-toggle');
       var metaTheme = document.querySelector('meta[name="theme-color"]');
-
       function syncThemeUI() {
         var isDark = root.getAttribute('data-theme') === 'dark';
         targetDark = isDark ? 1.0 : 0.0;
         if (themeBtn) themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-        if (metaTheme) metaTheme.setAttribute('content', isDark ? '#101218' : '#e9e2d4');
+        if (metaTheme) metaTheme.setAttribute('content', isDark ? '#101218' : '#ece5d8');
         if (prefersReduced && plasterRender) {
           darkMix = targetDark;
-          plasterRender(Math.max(0, Math.min(1, targetScroll / maxScroll)), darkMix, 0.52, 0.42, trail);
+          plasterRender(darkMix, 0.6, 0.35, 0);
+          if (heroRender) heroRender(1.0, darkMix, 0.5, 0.5, 0, 0, 0, 0);
         } else {
           wakeLoop();
         }
       }
       syncThemeUI();
-
       if (themeBtn) {
         themeBtn.addEventListener('click', function () {
           var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
@@ -2705,81 +2630,37 @@
         });
       }
 
-      /* ---------- 5. Full-Screen Architectural Index Drawer (Focus-Trapped) ---------- */
+      /* ---------- Index Drawer ---------- */
       var menuToggle = document.getElementById('menu-toggle');
       var menuClose = document.getElementById('menu-close');
       var drawer = document.getElementById('index-drawer');
       var lastFocus = null;
-
       function setDrawer(open) {
         if (!drawer || !menuToggle) return;
         drawer.classList.toggle('is-open', open);
         drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
         menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (open) {
-          lastFocus = document.activeElement;
-          if (menuClose) menuClose.focus();
-        } else if (lastFocus && lastFocus.focus) {
-          lastFocus.focus();
-        }
+        if (open) { lastFocus = document.activeElement; if (menuClose) menuClose.focus(); }
+        else if (lastFocus && lastFocus.focus) lastFocus.focus();
       }
-
       if (menuToggle) menuToggle.addEventListener('click', function () { setDrawer(true); });
       if (menuClose) menuClose.addEventListener('click', function () { setDrawer(false); });
       if (drawer) {
-        drawer.querySelectorAll('a').forEach(function (a) {
-          a.addEventListener('click', function () { setDrawer(false); });
-        });
-        drawer.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape') {
-            setDrawer(false);
-            return;
-          }
-          if (e.key === 'Tab') {
-            var focusables = drawer.querySelectorAll('a, button');
-            if (!focusables.length) return;
-            var first = focusables[0];
-            var last = focusables[focusables.length - 1];
-            if (e.shiftKey && document.activeElement === first) {
-              e.preventDefault();
-              last.focus();
-            } else if (!e.shiftKey && document.activeElement === last) {
-              e.preventDefault();
-              first.focus();
-            }
-          }
-        });
+        drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setDrawer(false); }); });
       }
       document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
-          setDrawer(false);
-        }
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) setDrawer(false);
       });
 
-      /* ---------- 6. Masked Line & Chapter Reveals + Live Chapter HUD ---------- */
-      var reveals = document.querySelectorAll('[data-reveal]');
-      if (prefersReduced || !('IntersectionObserver' in window)) {
-        reveals.forEach(function (el) { el.classList.add('is-revealed'); });
-      } else {
-        var rIO = new IntersectionObserver(function (entries, obs) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-revealed');
-              obs.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-        reveals.forEach(function (el) { rIO.observe(el); });
-      }
-
+      /* ---------- Chapter Indicator ---------- */
       var hudChapterText = document.getElementById('hud-chapter-text');
       var chapterLabels = {
         'prologue': 'Prologue',
-        'biography': 'I · Monograph',
-        'chapter-1': 'II · Sighting Lens',
-        'chapter-2': 'III · Workshop',
-        'chapter-3': 'IV · Guardrails',
-        'chapter-4': 'V · Provenance'
+        'biography': 'Provenance',
+        'chapter-1': 'Sighting Lens',
+        'chapter-2': 'Workshop',
+        'chapter-3': 'Dispatches',
+        'chapter-4': 'Reference'
       };
       if (hudChapterText && 'IntersectionObserver' in window) {
         var cIO = new IntersectionObserver(function (entries) {
@@ -2790,52 +2671,30 @@
           });
         }, { rootMargin: '-38% 0px -50% 0px', threshold: 0 });
         Object.keys(chapterLabels).forEach(function (id) {
-          var sec = document.getElementById(id);
-          if (sec) cIO.observe(sec);
+          var s = document.getElementById(id); if (s) cIO.observe(s);
         });
       }
 
-      /* ---------- 7. Filterable Systems Gallery ---------- */
+      /* ---------- Systems Discipline Filter ---------- */
       var filterBtns = document.querySelectorAll('.filter-btn');
-      var cards = Array.prototype.slice.call(document.querySelectorAll('.system-entry'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
       var statusEl = document.getElementById('filter-status');
-
-      function applyFilter(key) {
-        var shown = 0;
-        var toEnter = [];
-        cards.forEach(function (card) {
-          var match = key === 'all' || card.getAttribute('data-category') === key;
-          card.classList.remove('is-entering');
-          if (match) {
-            card.hidden = false;
-            shown += 1;
-            toEnter.push(card);
-          } else {
-            card.hidden = true;
-          }
-        });
-        if (!prefersReduced && toEnter.length) {
-          requestAnimationFrame(function () {
-            toEnter.forEach(function (card, idx) {
-              card.style.animationDelay = (idx * 30) + 'ms';
-              card.classList.add('is-entering');
-            });
-          });
-        }
-        filterBtns.forEach(function (b) {
-          b.setAttribute('aria-pressed', b.getAttribute('data-filter') === key ? 'true' : 'false');
-        });
-        if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' works';
-        maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      }
-
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          applyFilter(btn.getAttribute('data-filter') || 'all');
+          var key = btn.getAttribute('data-filter') || 'all';
+          var shown = 0;
+          cards.forEach(function (card) {
+            var match = key === 'all' || card.getAttribute('data-category') === key;
+            card.hidden = !match;
+            if (match) shown += 1;
+          });
+          filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          if (statusEl) statusEl.textContent = shown + ' of ' + cards.length + ' Plates';
+          requestAnimationFrame(function () { measurePlates(); wakeLoop(); });
         });
       });
 
-      /* ---------- 8. Inline Faultless Guardrail Burst Trace Simulator ---------- */
+      /* ---------- Burst Trace Simulator ---------- */
       var btnGuard = document.getElementById('btn-sim-guard');
       var btnStorm = document.getElementById('btn-sim-storm');
       var simFills = document.querySelectorAll('#sim-bars .sim-fill');
@@ -2843,45 +2702,34 @@
       var simLock = document.getElementById('sim-lock');
       var sim429 = document.getElementById('sim-429');
       var simSaved = document.getElementById('sim-saved');
-
-      var guardHeights = [0.22, 0.28, 0.26, 0.32, 0.30, 0.24, 0.34, 0.29, 0.27, 0.31, 0.25, 0.28];
-      var stormHeights = [0.58, 0.72, 0.88, 0.96, 1.00, 0.92, 1.00, 0.98, 0.86, 1.00, 0.94, 1.00];
-
-      function setSimMode(mode) {
-        var isStorm = mode === 'storm';
-        if (btnGuard) btnGuard.setAttribute('aria-pressed', isStorm ? 'false' : 'true');
-        if (btnStorm) btnStorm.setAttribute('aria-pressed', isStorm ? 'true' : 'false');
-
-        simFills.forEach(function (bar, i) {
-          bar.style.transitionDelay = prefersReduced ? '0ms' : (i * 22) + 'ms';
-          bar.style.transform = 'scaleY(' + (isStorm ? stormHeights[i] : guardHeights[i]) + ')';
-          bar.style.backgroundColor = isStorm ? 'var(--danger)' : 'var(--ok)';
+      var guardH = [0.22, 0.28, 0.26, 0.32, 0.30, 0.24, 0.34, 0.29, 0.27, 0.31, 0.25, 0.28];
+      var stormH = [0.58, 0.72, 0.88, 0.96, 1.00, 0.92, 1.00, 0.98, 0.86, 1.00, 0.94, 1.00];
+      function setSim(mode) {
+        var storm = mode === 'storm';
+        if (btnGuard) btnGuard.setAttribute('aria-pressed', storm ? 'false' : 'true');
+        if (btnStorm) btnStorm.setAttribute('aria-pressed', storm ? 'true' : 'false');
+        simFills.forEach(function (b, i) {
+          b.style.transitionDelay = prefersReduced ? '0ms' : (i * 20) + 'ms';
+          b.style.transform = 'scaleY(' + (storm ? stormH[i] : guardH[i]) + ')';
+          b.style.backgroundColor = storm ? 'var(--danger)' : 'var(--ok)';
         });
-
-        function updateMetric(el, text, cls) {
-          if (!el) return;
-          el.textContent = text;
-          el.classList.remove('is-ok', 'is-danger');
-          el.classList.add(cls);
-        }
-
-        if (isStorm) {
-          updateMetric(simSpend, '$420.00 / hr runaway', 'is-danger');
-          updateMetric(simLock, '480 ms SQLITE_BUSY', 'is-danger');
-          updateMetric(sim429, 'Synchronized Storm', 'is-danger');
-          updateMetric(simSaved, '$0.00 protected', 'is-danger');
+        function up(el, t, c) { if (!el) return; el.textContent = t; el.classList.remove('is-ok', 'is-danger'); el.classList.add(c); }
+        if (storm) {
+          up(simSpend, '$420.00 / hr', 'is-danger');
+          up(simLock, '480 ms SQLITE_BUSY', 'is-danger');
+          up(sim429, 'Retry Storm', 'is-danger');
+          up(simSaved, '$0.00 saved', 'is-danger');
         } else {
-          updateMetric(simSpend, '$2.00 / hr cap', 'is-ok');
-          updateMetric(simLock, '0.4 ms IMMEDIATE', 'is-ok');
-          updateMetric(sim429, 'Jittered AIMD', 'is-ok');
-          updateMetric(simSaved, '$418.00 saved', 'is-ok');
+          up(simSpend, '$2.00 / hr', 'is-ok');
+          up(simLock, '0.4 ms IMMEDIATE', 'is-ok');
+          up(sim429, 'Jittered AIMD', 'is-ok');
+          up(simSaved, '$418.00 saved', 'is-ok');
         }
       }
-
       if (btnGuard && btnStorm) {
-        btnGuard.addEventListener('click', function () { setSimMode('guard'); });
-        btnStorm.addEventListener('click', function () { setSimMode('storm'); });
-        setSimMode('guard');
+        btnGuard.addEventListener('click', function () { setSim('guard'); });
+        btnStorm.addEventListener('click', function () { setSim('storm'); });
+        setSim('guard');
       }
     })();
   </script>
