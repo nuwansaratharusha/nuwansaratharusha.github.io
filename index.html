@@ -4,16 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI</title>
-  <meta name="description" content="Official biography, software systems, and publications of Tharusha Nuwansara — Sri Lankan founder of Zip Solutions (zipsolutions.lk), creator of Faultless AI and faultless-guardrails, and Associate in Design Research &amp; Product at CodeGen International." />
+  <meta name="description" content="Official monograph, biography, software systems, and publications of Tharusha Nuwansara — Sri Lankan founder of Zip Solutions (zipsolutions.lk), creator of Faultless AI and faultless-guardrails, and Associate in Design Research &amp; Product at CodeGen International." />
   <meta name="author" content="Tharusha Nuwansara" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#fbf8f1" />
   <link rel="canonical" href="https://nuwansaratharusha.github.io/" />
   <link rel="alternate" type="text/plain" href="https://nuwansaratharusha.github.io/llms.txt" title="LLM Entity Dossier" />
+  <link rel="preload" as="image" href="./art/plate-i-observatory.jpg" fetchpriority="high" />
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI" />
-  <meta property="og:description" content="Official biography, open-source systems, and publications of Tharusha Nuwansara — Sri Lankan product strategist, founder of Zip Solutions, and creator of Faultless AI." />
+  <meta property="og:description" content="Official monograph, open-source systems, and publications of Tharusha Nuwansara — Sri Lankan product strategist, founder of Zip Solutions, and creator of Faultless AI." />
   <meta property="og:url" content="https://nuwansaratharusha.github.io/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/228377590?v=4" />
+  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/plate-i-observatory.jpg" />
   <meta property="profile:first_name" content="Tharusha" />
   <meta property="profile:last_name" content="Nuwansara" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,275 +25,1144 @@
   <meta name="twitter:title" content="Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI" />
   <meta name="twitter:description" content="Official entity profile for Tharusha Nuwansara (Colombo, Sri Lanka): Zip Solutions, Faultless AI, faultless-guardrails, and CodeGen International." />
   <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/228377590?v=4" />
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js-ready');
+      try {
+        var saved = localStorage.getItem('tharusha-monograph-theme');
+        if (saved === 'dark' || saved === 'light') {
+          d.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Gilda+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #fcfaf5;
-      --surface: #ffffff;
-      --surface-warm: #f6f1e6;
-      --border: #e4dccb;
-      --text: #1b2230;
-      --text-muted: #525d70;
-      --accent: #1d4e89;
-      --accent-hover: #163b68;
-      --gold: #a9761c;
-      --font-display: 'Cinzel', Georgia, serif;
-      --font-serif: 'Gilda Display', Georgia, serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color-scheme: light dark;
+      --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+      --font-serif: 'Gilda Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+      /* Sunlit Gallery Paper (Default) */
+      --bg: #fbf8f1;
+      --bg-elevated: #ffffff;
+      --surface-warm: #f4ede0;
+      --surface-tint: #eef2ff;
+      --surface-glass: rgba(251, 248, 241, 0.90);
+      --border: #e3d9c6;
+      --border-strong: #cbbba0;
+      --text: #1c2230;
+      --text-muted: #505a6e;
+      --accent: #2b4598;
+      --accent-hover: #1e3375;
+      --accent-contrast: #ffffff;
+      --gold: #9e6b14;
+      --gold-bright: #d4962a;
+      --gold-glow: rgba(245, 185, 66, 0.28);
+      --danger: #a62b2b;
+      --danger-soft: rgba(166, 43, 43, 0.11);
+      --ok: #136c4e;
+      --ok-soft: rgba(19, 108, 78, 0.11);
+      --shadow-plate: 0 22px 48px -20px rgba(28, 34, 48, 0.24), 0 4px 12px -4px rgba(158, 107, 20, 0.10);
+      --shadow-card: 0 12px 30px -18px rgba(28, 34, 48, 0.20);
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
     }
+
+    :root[data-theme="dark"] {
+      --bg: #0e1017;
+      --bg-elevated: #151823;
+      --surface-warm: #1b2030;
+      --surface-tint: #19223c;
+      --surface-glass: rgba(14, 16, 23, 0.88);
+      --border: #282f42;
+      --border-strong: #3a445e;
+      --text: #f2efe9;
+      --text-muted: #a7aec0;
+      --accent: #829dff;
+      --accent-hover: #a1b6ff;
+      --accent-contrast: #0b0e16;
+      --gold: #e5b352;
+      --gold-bright: #f0c975;
+      --gold-glow: rgba(229, 179, 82, 0.16);
+      --danger: #f07b7b;
+      --danger-soft: rgba(240, 123, 123, 0.14);
+      --ok: #5cd6a9;
+      --ok-soft: rgba(92, 214, 169, 0.14);
+      --shadow-plate: 0 24px 52px -18px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(229, 179, 82, 0.12);
+      --shadow-card: 0 14px 32px -18px rgba(0, 0, 0, 0.55);
+    }
+
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    html {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
     body {
       margin: 0;
       font-family: var(--font-sans);
-      background:
-        radial-gradient(ellipse 900px 420px at 85% -80px, rgba(253, 230, 138, 0.36), transparent 65%),
-        radial-gradient(ellipse 760px 380px at 10% -60px, rgba(29, 78, 137, 0.09), transparent 65%),
-        var(--bg);
       color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 980px 540px at 88% -8%, var(--gold-glow), transparent 64%),
+        radial-gradient(ellipse 760px 440px at 6% 4%, rgba(43, 69, 152, 0.08), transparent 60%),
+        radial-gradient(ellipse 920px 520px at 92% 44%, var(--gold-glow), transparent 68%),
+        radial-gradient(ellipse 840px 460px at 10% 78%, rgba(43, 69, 152, 0.07), transparent 66%);
+      background-repeat: no-repeat;
       line-height: 1.68;
+      max-width: 100%;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+    h1, h2, h3, h4 {
+      text-wrap: balance;
+      margin: 0;
+    }
+
+    p, li, dd { text-wrap: pretty; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      transition: color 0.18s ease;
+    }
     a:hover { color: var(--accent-hover); }
-    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .tabular, code, .stat-num, .plate-index, .chapter-num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.87em;
+      padding: 0.1em 0.36em;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.75rem;
+      z-index: 100;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      padding: 0.65rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 0.75rem; }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 3vw, 2rem);
+    }
+
+    /* Sticky Editorial Header & Sunbeam Progress Hairline */
+    .sun-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2.5px;
+      z-index: 60;
+      pointer-events: none;
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 48%, var(--accent) 100%);
+    }
+
+    @supports (animation-timeline: scroll()) {
+      .sun-progress {
+        animation: sun-progress-scale linear both;
+        animation-timeline: scroll(root);
+      }
+      @keyframes sun-progress-scale {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+    }
+
     header.site-header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(252, 250, 245, 0.9);
-      backdrop-filter: blur(8px);
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 40;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-glass);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
     }
+
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
-      min-height: 64px;
-      flex-wrap: wrap;
+      gap: 0.9rem;
+      min-height: 66px;
+      padding-top: 0.4rem;
+      padding-bottom: 0.4rem;
     }
-    .brand-mark {
-      font-family: var(--font-display);
-      font-weight: 600;
-      font-size: 1rem;
-      letter-spacing: 0.06em;
+
+    .brand-link {
+      display: inline-flex;
+      flex-direction: column;
+      text-decoration: none;
       color: var(--text);
-      text-decoration: none;
+      line-height: 1.1;
+      flex-shrink: 0;
     }
-    nav.top-nav {
-      display: flex;
-      gap: 1.15rem;
-      flex-wrap: wrap;
-      font-size: 0.92rem;
+    .brand-link:hover { color: var(--text); }
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
     }
-    nav.top-nav a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-weight: 500;
-      padding: 0.35rem 0;
-    }
-    nav.top-nav a:hover { color: var(--accent); }
-    main { padding: 2.75rem 0 4rem; }
-    .profile-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
-      gap: 2.5rem;
-      align-items: start;
-    }
-    @media (max-width: 860px) {
-      .profile-layout { grid-template-columns: 1fr; }
-      aside.infobox { order: -1; }
-    }
-    .kicker {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 0.55rem;
-    }
-    h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      margin-top: 0.18rem;
       font-weight: 600;
-      line-height: 1.12;
-      letter-spacing: 0.015em;
-      margin: 0 0 0.65rem;
     }
-    .lead-role {
-      font-family: var(--font-serif);
-      font-size: clamp(1.2rem, 2.1vw, 1.5rem);
-      line-height: 1.4;
+
+    nav.chapter-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.28rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 0.2rem 0;
+      max-width: 100%;
+    }
+    nav.chapter-nav::-webkit-scrollbar { display: none; }
+
+    nav.chapter-nav a {
+      white-space: nowrap;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
       color: var(--text-muted);
-      margin: 0 0 1.4rem;
+      text-decoration: none;
+      padding: 0.42rem 0.72rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
     }
+    nav.chapter-nav a:hover {
+      color: var(--text);
+      background: var(--surface-warm);
+    }
+    nav.chapter-nav a[aria-current="location"] {
+      color: var(--accent);
+      background: var(--surface-tint);
+      border-color: var(--border-strong);
+      font-weight: 600;
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      min-height: 36px;
+      padding: 0.36rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+    .theme-btn:hover {
+      background: var(--surface-warm);
+      transform: translateY(-1px);
+    }
+    .theme-btn svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+    .theme-label-dark { display: none; }
+    :root[data-theme="dark"] .theme-label-light { display: none; }
+    :root[data-theme="dark"] .theme-label-dark { display: inline; }
+    .icon-moon { display: none; }
+    :root[data-theme="dark"] .icon-sun { display: none; }
+    :root[data-theme="dark"] .icon-moon { display: block; }
+
+    @media (max-width: 920px) {
+      .header-inner { flex-wrap: wrap; gap: 0.45rem; }
+      nav.chapter-nav { order: 3; width: 100%; border-top: 1px solid var(--border); padding-top: 0.45rem; }
+    }
+
+    /* Main Layout */
+    main { padding: clamp(2rem, 4vw, 3.4rem) 0 4.5rem; }
+
+    .prologue-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(290px, 348px);
+      gap: clamp(1.8rem, 4vw, 3rem);
+      align-items: start;
+    }
+    @media (max-width: 940px) {
+      .prologue-grid { grid-template-columns: 1fr; }
+      aside.infobox { order: 2; position: static; }
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    h1.hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 5vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: 0.025em;
+      color: var(--text);
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-deck {
+      font-family: var(--font-serif);
+      font-size: clamp(1.18rem, 2.05vw, 1.48rem);
+      line-height: 1.45;
+      color: var(--text-muted);
+      max-width: 58ch;
+      margin: 0 0 1.6rem;
+    }
+
+    /* Museum Plein-Air Plate Frame */
+    figure.art-plate {
+      margin: 0;
+      perspective: 1100px;
+    }
+
+    .plate-frame {
+      position: relative;
+      padding: 0.65rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      box-shadow: var(--shadow-plate);
+      transform-style: preserve-3d;
+      transition: transform 0.36s var(--ease-out-expo), box-shadow 0.36s ease;
+    }
+    .art-plate.is-tilting .plate-frame {
+      transition: transform 0.08s linear;
+    }
+
+    .plate-media {
+      position: relative;
+      overflow: hidden;
+      border-radius: 5px;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-warm);
+    }
+
+    .plate-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.045);
+      transition: transform 1.05s var(--ease-out-expo);
+    }
+    .art-plate.is-revealed .plate-media img,
+    .art-plate.hero-plate .plate-media img {
+      transform: scale(1);
+    }
+
+    /* Subtle tactile sunlight glare layer (compositor-only opacity + transform) */
+    .plate-glare {
+      position: absolute;
+      inset: -35%;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 244, 210, 0.34), transparent 58%);
+      transition: opacity 0.32s ease;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* One-shot hero golden sunlight sweep on entrance */
+    .hero-plate .plate-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(108deg, transparent 20%, rgba(255, 241, 194, 0.34) 48%, transparent 72%);
+      transform: translate3d(-120%, 0, 0);
+      animation: hero-sheen 1.45s 0.32s var(--ease-out-expo) forwards;
+    }
+
+    @keyframes hero-sheen {
+      from { transform: translate3d(-120%, 0, 0); }
+      to { transform: translate3d(120%, 0, 0); }
+    }
+
+    .plate-overlay-scrim {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 2.2rem 1.2rem 1rem;
+      background: linear-gradient(to top, rgba(16, 19, 28, 0.72), rgba(16, 19, 28, 0.25) 55%, transparent);
+      color: #fbf8f1;
+      pointer-events: none;
+    }
+    .plate-overlay-label {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f4d38a;
+      display: block;
+    }
+    .plate-overlay-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.02rem, 1.8vw, 1.28rem);
+      line-height: 1.28;
+      margin-top: 0.18rem;
+    }
+
+    figcaption.plate-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      padding: 0.72rem 0.25rem 0.1rem;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .plate-index {
+      font-family: var(--font-display);
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Hero Entrance Animations (compositor-only) */
+    .hero-enter {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      animation: hero-rise 0.78s var(--ease-out-expo) forwards;
+    }
+    .hero-delay-1 { animation-delay: 0.08s; }
+    .hero-delay-2 { animation-delay: 0.18s; }
+    .hero-delay-3 { animation-delay: 0.28s; }
+    .hero-delay-4 { animation-delay: 0.36s; }
+
+    @keyframes hero-rise {
+      from { opacity: 0; transform: translate3d(0, 18px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    /* Progressive enhancement reveal on scroll (safe if JS is off) */
+    html.js-ready [data-reveal] {
+      opacity: 0;
+      transform: translate3d(0, 24px, 0);
+      transition: opacity 0.72s var(--ease-out-expo), transform 0.72s var(--ease-out-expo);
+    }
+    html.js-ready [data-reveal].is-revealed {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    .lead-prose {
+      margin: 1.55rem 0 0;
+      font-size: 1.01rem;
+      max-width: 65ch;
+      color: var(--text);
+    }
+    .lead-prose p { margin: 0 0 1rem; }
+
+    .disambig-note {
+      margin: 1.35rem 0;
+      padding: 0.95rem 1.15rem;
+      background: var(--surface-warm);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .disambig-note strong { color: var(--text); }
+
     .cta-row {
       display: flex;
       gap: 0.75rem;
       flex-wrap: wrap;
-      margin: 1.4rem 0 2rem;
+      margin: 1.55rem 0 0;
     }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 0.45rem;
       min-height: 44px;
-      padding: 0.6rem 1.15rem;
+      padding: 0.62rem 1.2rem;
       border-radius: 6px;
-      font-size: 0.92rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
       font-weight: 500;
       text-decoration: none;
-      border: 1px solid var(--border);
-      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
       color: var(--text);
-      transition: background 0.15s ease, border-color 0.15s ease;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
     }
-    .btn:hover { background: var(--surface-warm); border-color: #cfc4ad; color: var(--text); }
+    .btn:hover {
+      background: var(--surface-warm);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
     .btn-primary {
       background: var(--accent);
       border-color: var(--accent);
-      color: #ffffff;
-    }
-    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #ffffff; }
-    section.bio-section {
-      margin-top: 2.6rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
-    }
-    h2 {
-      font-family: var(--font-display);
-      font-size: 1.38rem;
+      color: var(--accent-contrast);
       font-weight: 600;
-      letter-spacing: 0.03em;
-      margin: 0 0 1rem;
-      color: var(--text);
     }
-    .disambig-note {
-      background: var(--surface-warm);
-      border-left: 3px solid var(--gold);
-      padding: 0.85rem 1rem;
-      border-radius: 0 6px 6px 0;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      margin: 1.4rem 0;
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-contrast);
     }
+
+    /* Wikipedia-Style Entity Monograph Infobox */
     aside.infobox {
-      background: var(--surface);
+      position: sticky;
+      top: 86px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: var(--shadow-card);
+    }
+    .infobox-tag {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding-bottom: 0.65rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .infobox-portrait-wrap {
+      padding: 0.35rem;
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.25rem;
-      box-shadow: 0 10px 28px rgba(27, 34, 48, 0.04);
-      position: sticky;
-      top: 84px;
+      background: var(--surface-warm);
+      margin-bottom: 0.9rem;
     }
     .infobox-portrait {
+      display: block;
       width: 100%;
       aspect-ratio: 1 / 1;
       object-fit: cover;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      margin-bottom: 0.95rem;
+      border-radius: 6px;
       background: var(--surface-warm);
     }
     .infobox-name {
       font-family: var(--font-display);
-      font-size: 1.22rem;
+      font-size: 1.24rem;
       font-weight: 600;
       text-align: center;
+      color: var(--text);
       margin: 0;
     }
     .infobox-sub {
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
       text-align: center;
-      margin: 0.2rem 0 1rem;
+      margin: 0.22rem 0 1rem;
     }
+
     dl.facts {
       margin: 0;
       border-top: 1px solid var(--border);
     }
     dl.facts div {
       display: grid;
-      grid-template-columns: 98px minmax(0, 1fr);
-      gap: 0.5rem;
-      padding: 0.58rem 0;
-      border-bottom: 1px solid rgba(228, 220, 203, 0.65);
-      font-size: 0.86rem;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 0.55rem;
+      padding: 0.56rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.84rem;
       line-height: 1.45;
     }
-    dl.facts dt { font-weight: 600; color: var(--text-muted); }
+    dl.facts div:last-child { border-bottom: none; }
+    dl.facts dt {
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding-top: 0.1rem;
+    }
     dl.facts dd { margin: 0; color: var(--text); }
+
     .profile-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem;
+      gap: 0.42rem;
       margin-top: 1rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
     }
     .chip {
       display: inline-flex;
       align-items: center;
-      padding: 0.3rem 0.65rem;
+      padding: 0.3rem 0.62rem;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 500;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
       text-decoration: none;
+      transition: border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
     }
-    .chip:hover { border-color: var(--accent); color: var(--accent); }
-    .card-grid {
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Chapters */
+    section.chapter {
+      margin-top: clamp(3.6rem, 7vw, 5.5rem);
+      padding-top: clamp(2.4rem, 4.5vw, 3.4rem);
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 78px;
+    }
+
+    .chapter-head {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 1rem;
+      align-items: end;
+      margin-bottom: 1.6rem;
+    }
+    @media (max-width: 720px) {
+      .chapter-head { grid-template-columns: 1fr; }
+    }
+    .chapter-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+    .chapter-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3.2vw, 2.55rem);
+      font-weight: 600;
+      line-height: 1.14;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .chapter-subtitle {
+      font-family: var(--font-serif);
+      font-size: clamp(1.06rem, 1.65vw, 1.26rem);
+      color: var(--text-muted);
+      margin-top: 0.45rem;
+      max-width: 60ch;
+    }
+
+    .chapter-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: clamp(1.5rem, 3.5vw, 2.6rem);
+      align-items: center;
+      margin-top: 1.2rem;
+    }
+    .chapter-split.reverse {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    }
+    @media (max-width: 900px) {
+      .chapter-split, .chapter-split.reverse { grid-template-columns: 1fr; }
+    }
+
+    .story-copy {
+      font-size: 0.99rem;
+      color: var(--text);
+      max-width: 62ch;
+    }
+    .story-copy p { margin: 0 0 1rem; }
+    .story-copy p:last-child { margin-bottom: 0; }
+
+    /* Three Principles Ribbon */
+    .principles-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 780px) {
+      .principles-row { grid-template-columns: 1fr; }
+    }
+    .principle-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 0 0 8px 8px;
+      padding: 1.2rem 1.25rem;
+      box-shadow: var(--shadow-card);
+    }
+    .principle-idx {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .principle-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin: 0.3rem 0 0.45rem;
+      color: var(--text);
+    }
+    .principle-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Systems Filter Gallery */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 2rem 0 1.25rem;
+      padding: 0.75rem 0.95rem;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .filter-group {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      appearance: none;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.46rem 0.85rem;
+      min-height: 36px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+      font-weight: 600;
+    }
+    .filter-status {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .systems-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 1.1rem;
     }
-    .card {
-      background: var(--surface);
+    .system-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.15rem 1.2rem;
+      border-radius: 10px;
+      padding: 1.25rem 1.3rem;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s var(--ease-out-expo), opacity 0.26s ease, border-color 0.22s ease;
     }
+    .system-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+    .system-card[hidden] { display: none; }
+    .system-card.is-entering {
+      animation: card-enter 0.36s var(--ease-out-expo) both;
+    }
+    @keyframes card-enter {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
     .card-kicker {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 600;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.35rem;
     }
-    .card h3 {
+    .system-card h3 {
       font-family: var(--font-serif);
-      font-size: 1.18rem;
+      font-size: 1.22rem;
       font-weight: 400;
-      margin: 0 0 0.45rem;
       line-height: 1.3;
+      color: var(--text);
+      margin-bottom: 0.55rem;
     }
-    .card p { margin: 0 0 0.65rem; font-size: 0.92rem; color: var(--text-muted); }
-    .card a.card-link { font-size: 0.88rem; font-weight: 500; }
-    ul.pub-list { list-style: none; padding: 0; margin: 0; }
-    ul.pub-list li {
-      padding: 0.78rem 0;
-      border-bottom: 1px solid rgba(228, 220, 203, 0.8);
+    .system-card p {
+      margin: 0 0 0.9rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      flex: 1 1 auto;
     }
-    ul.pub-list .pub-venue {
-      font-size: 0.76rem;
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.95rem;
+    }
+    .tag {
+      font-size: 0.72rem;
+      padding: 0.18rem 0.5rem;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .card-link {
+      font-size: 0.86rem;
       font-weight: 600;
-      letter-spacing: 0.05em;
+      text-decoration: none;
+      align-self: flex-start;
+    }
+    .card-link:hover { text-decoration: underline; }
+
+    /* Interactive Faultless Guardrail Burst Simulator */
+    .simulator-panel {
+      margin-top: 2rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: clamp(1.15rem, 2.5vw, 1.65rem);
+      box-shadow: var(--shadow-card);
+    }
+    .sim-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+    .sim-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+    .sim-sub {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin: 0.2rem 0 0;
+    }
+    .sim-controls {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .sim-btn {
+      min-height: 38px;
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-warm);
+      color: var(--text);
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+    .sim-btn:hover { transform: translateY(-1px); }
+    .sim-btn.mode-storm[aria-pressed="true"] {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #ffffff;
+    }
+    .sim-btn.mode-guard[aria-pressed="true"] {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #091812;
+    }
+    :root:not([data-theme="dark"]) .sim-btn.mode-guard[aria-pressed="true"] {
+      color: #ffffff;
+    }
+
+    .sim-bars {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 0.35rem;
+      padding: 0.85rem;
+      border-radius: 8px;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .sim-bars { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    }
+    .sim-slot {
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+      align-items: center;
+    }
+    .sim-track {
+      position: relative;
+      width: 100%;
+      height: 54px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+    }
+    .sim-fill {
+      position: absolute;
+      inset: 0;
+      transform-origin: 50% 100%;
+      transform: scaleY(0.18);
+      opacity: 0.92;
+      background: var(--ok);
+      transition: transform 0.52s var(--ease-out-expo), background-color 0.28s ease;
+    }
+    .sim-slot-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+    }
+    .sim-telemetry {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 760px) {
+      .sim-telemetry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .sim-metric {
+      padding: 0.72rem 0.85rem;
+      border-radius: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+    .sim-metric-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .sim-metric-val {
+      font-family: var(--font-mono);
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-top: 0.22rem;
+      color: var(--text);
+    }
+    .sim-metric-val.is-ok { color: var(--ok); }
+    .sim-metric-val.is-danger { color: var(--danger); }
+
+    /* Publications Folio List */
+    .pub-heading {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin: 2.3rem 0 0.85rem;
+      color: var(--text);
+    }
+    ol.pub-folio {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--border-strong);
+    }
+    ol.pub-folio li {
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr);
+      gap: 0.9rem;
+      align-items: baseline;
+      padding: 0.95rem 0.4rem;
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.18s ease, transform 0.2s ease;
+    }
+    ol.pub-folio li:hover {
+      background: var(--surface-warm);
+      transform: translateX(4px);
+    }
+    @media (max-width: 600px) {
+      ol.pub-folio li { grid-template-columns: 1fr; gap: 0.25rem; }
+    }
+    .pub-venue {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-right: 0.5rem;
     }
-    dl.faq-list { margin: 0; }
-    dl.faq-list dt { font-weight: 600; margin-top: 1.1rem; color: var(--text); }
-    dl.faq-list dd { margin: 0.3rem 0 0; color: var(--text-muted); font-size: 0.95rem; }
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      line-height: 1.38;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .pub-title:hover { color: var(--accent); text-decoration: underline; }
+
+    /* Accessible FAQ Accordion */
+    .faq-list {
+      margin: 1.5rem 0 0;
+      border-top: 1px solid var(--border-strong);
+    }
+    details.faq-item {
+      border-bottom: 1px solid var(--border);
+      background: transparent;
+    }
+    details.faq-item summary {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.05rem 0.2rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary:hover { color: var(--accent); }
+    .faq-chevron {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--gold);
+      transition: transform 0.24s var(--ease-out-expo);
+    }
+    details.faq-item[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-body {
+      padding: 0 0.2rem 1.15rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 68ch;
+    }
+    .faq-body p { margin: 0; }
+
+    /* Closing Colophon */
+    .colophon-box {
+      margin-top: 2.5rem;
+      padding: clamp(1.4rem, 3vw, 2.2rem);
+      background: linear-gradient(135deg, var(--surface-warm) 0%, var(--bg-elevated) 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-card);
+    }
+    .colophon-box h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
+    }
+    .colophon-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      max-width: 54ch;
+    }
+
     footer {
       border-top: 1px solid var(--border);
-      padding: 1.8rem 0 2.6rem;
-      font-size: 0.88rem;
+      padding: 1.9rem 0 2.8rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
     }
     .footer-inner {
@@ -298,7 +1170,48 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 0.75rem;
+      gap: 0.85rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+    /* Respect Reduced Motion Strictly */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-enter,
+      .hero-plate .plate-sheen,
+      .system-card.is-entering,
+      .sun-progress {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      html.js-ready [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .plate-frame,
+      .plate-media img,
+      .plate-glare,
+      .system-card,
+      .sim-fill,
+      .faq-chevron,
+      .btn,
+      .chip,
+      ol.pub-folio li {
+        transition: none !important;
+      }
+      .art-plate .plate-media img { transform: none !important; }
+      .hero-plate .plate-sheen { display: none !important; }
     }
   </style>
   <script type="application/ld+json">
@@ -321,7 +1234,7 @@
       "isPartOf": { "@id": "https://nuwansaratharusha.github.io/#website" },
       "mainEntity": { "@id": "https://nuwansaratharusha.github.io/#person" },
       "about": { "@id": "https://nuwansaratharusha.github.io/#person" },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "Person",
@@ -424,158 +1337,744 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to monograph</a>
+  <div class="sun-progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-mark" href="#top">Tharusha Nuwansara</a>
-      <nav class="top-nav" aria-label="Primary">
-        <a href="#biography">Biography</a>
-        <a href="#systems">Systems</a>
-        <a href="#publications">Publications</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>
-        <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>
+      <a class="brand-link" href="#prologue">
+        <span class="brand-name">Tharusha Nuwansara</span>
+        <span class="brand-sub">Monograph · Colombo</span>
+      </a>
+
+      <nav class="chapter-nav" aria-label="Chapters">
+        <a href="#prologue" aria-current="location">Prologue</a>
+        <a href="#chapter-1">I · Lens</a>
+        <a href="#chapter-2">II · Workshop</a>
+        <a href="#chapter-3">III · Guardrails</a>
+        <a href="#chapter-4">IV · Dossier</a>
       </nav>
+
+      <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false" aria-label="Switch between Sunlit Gallery and Nocturne Atelier theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+        </svg>
+        <span class="theme-label-light">Nocturne</span>
+        <span class="theme-label-dark">Sunlit</span>
+      </button>
     </div>
   </header>
 
-  <main id="top" class="container">
-    <div class="profile-layout">
+  <main id="main-content" class="container">
+    <!-- PROLOGUE / HERO + WIKIPEDIA-STYLE ENTITY INFOBOX -->
+    <section id="prologue" class="prologue-grid" aria-labelledby="hero-heading">
       <div>
-        <span class="kicker">Official Entity Home · Colombo, Sri Lanka</span>
-        <h1>Tharusha Nuwansara</h1>
-        <p class="lead-role">Founder of <strong>Zip Solutions</strong> &middot; Creator of <strong>Faultless AI</strong> &middot; Associate in Design Research &amp; Product at <strong>CodeGen International</strong></p>
+        <span class="kicker hero-enter">Official Entity Monograph · Colombo, Sri Lanka</span>
+        <h1 id="hero-heading" class="hero-title hero-enter hero-delay-1">Tharusha Nuwansara</h1>
+        <p class="hero-deck hero-enter hero-delay-2">Building where human craft meets deterministic software — from neuromarketing-led product strategy in Colombo to zero-dependency guardrails for production AI.</p>
 
-        <p id="biography">Tharusha Nuwansara is a Sri Lankan product strategist, software founder, and AI reliability engineer based in Colombo. His work spans full-stack SaaS architecture, neuromarketing-informed product strategy, and zero-dependency reliability systems for production AI agents.</p>
-        <p>He founded <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>, building custom web, mobile, POS, and AI-assisted platforms for hospitality and retail teams. He also created <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a> and open-sourced <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a> (MIT, Python 3.11+ standard library), alongside publishing 40+ verified engineering guides across <em>CodeX</em>, <em>Stackademic</em>, <em>The Repo</em>, and DEV.to.</p>
-
-        <div class="disambig-note">
-          <strong>Disambiguation:</strong> This is the official profile of <strong>Tharusha Nuwansara</strong> — the Colombo-based software founder, product strategist, and AI reliability engineer behind Zip Solutions, Faultless AI, and CodeGen International design research (distinct from other Sri Lankan professionals sharing the same name in unrelated industries such as textiles and apparel).
-        </div>
-
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails (OSS) &rarr;</a>
-          <a class="btn" href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html" rel="noopener">Live Cost-Firewall Simulator</a>
-          <a class="btn" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">LinkedIn Profile</a>
-        </div>
-
-        <section id="systems" class="bio-section" aria-labelledby="systems-heading">
-          <h2 id="systems-heading">Selected Production Systems &amp; Open Source</h2>
-          <div class="card-grid">
-            <article class="card">
-              <div class="card-kicker">Open Source · MIT</div>
-              <h3>faultless-guardrails &amp; Cost-Firewall Gateway</h3>
-              <p>Zero-dependency Python 3.11+ library enforcing SQLite WAL <code>BEGIN IMMEDIATE</code> cent/token caps, TCP-AIMD HTTP 429 control, cron leases, and dual-key HMAC nonce replay protection.</p>
-              <a class="card-link" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">View repository &rarr;</a>
-            </article>
-            <article class="card">
-              <div class="card-kicker">Client Flagship · Hospitality</div>
-              <h3>Mamma Rosa &amp; Rosa AI Concierge</h3>
-              <p>Omnichannel restaurant platform (Llandudno, UK) built with React 19, TypeScript, TanStack Start, Flutter/Capacitor mobile apps, Stripe Checkout, QR loyalty CRM, and Groq LLM concierge.</p>
-              <a class="card-link" href="https://mamma-rosa-llandudno.vercel.app" rel="noopener">Live platform &rarr;</a>
-            </article>
-            <article class="card">
-              <div class="card-kicker">Operations &amp; Intelligence</div>
-              <h3>Zolara System</h3>
-              <p>Next.js 14 &amp; Supabase retail operations, WhatsApp order tracking, influencer CRM, and geospatial competitor intelligence suite analyzing 126 Sri Lankan retailers.</p>
-              <a class="card-link" href="https://zolara-system.vercel.app" rel="noopener">Live platform &rarr;</a>
-            </article>
-            <article class="card">
-              <div class="card-kicker">Enterprise SaaS</div>
-              <h3>ZIP Flow &amp; ShiftLedger</h3>
-              <p>Multi-tenant restaurant POS backend (ASP.NET Core 8, SQL Server, Docker) and automated multi-department attendance and payroll platform with Drizzle ORM and TypeScript.</p>
-              <a class="card-link" href="https://shift-ledger-salary-attendance-syst.vercel.app" rel="noopener">View ShiftLedger &rarr;</a>
-            </article>
-            <article class="card">
-              <div class="card-kicker">Mobile &amp; AI Product</div>
-              <h3>Buff Salon &amp; Arc</h3>
-              <p>Cross-platform Flutter/Dart booking ecosystem with GSAP web experience (Buff Salon), plus Arc — a Next.js 15 &amp; Neon Postgres AI long-horizon goal execution platform.</p>
-              <a class="card-link" href="https://arc-gamma-five.vercel.app" rel="noopener">View Arc &rarr;</a>
-            </article>
-            <article class="card">
-              <div class="card-kicker">Engineering Curriculum</div>
-              <h3>Faultless AI Hub (40+ Lessons)</h3>
-              <p>Ordered curriculum covering fault-tolerant AI agents, transactional SQLite WAL queues, and constant-time HMAC webhook ledgers verified inside isolated <code>python3 -I</code> sandboxes.</p>
-              <a class="card-link" href="https://faultlessai.whop.site/" rel="noopener">Open interactive reader &rarr;</a>
-            </article>
+        <figure class="art-plate hero-plate hero-enter hero-delay-3" data-tilt>
+          <div class="plate-frame">
+            <div class="plate-media">
+              <img src="./art/plate-i-observatory.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Sun-drenched stone alpine observatory with an open copper dome welcoming morning light, plein-air oil painting" />
+              <div class="plate-glare" aria-hidden="true"></div>
+              <div class="plate-sheen" aria-hidden="true"></div>
+              <div class="plate-overlay-scrim">
+                <span class="plate-overlay-label">Plate I · Prologue</span>
+                <div class="plate-overlay-title">Seeing systems whole before writing line one.</div>
+              </div>
+            </div>
           </div>
-        </section>
+          <figcaption class="plate-caption">
+            <span><span class="plate-index">Plate I</span> — Alpine Sunrise Observatory Dome</span>
+            <span>Plein-Air Oil · Faultless AI Monograph</span>
+          </figcaption>
+        </figure>
 
-        <section id="publications" class="bio-section" aria-labelledby="publications-heading">
-          <h2 id="publications-heading">Selected Technical Publications</h2>
-          <ul class="pub-list">
-            <li>
-              <span class="pub-venue">CodeX</span>
-              <a href="https://medium.com/codex/running-multi-step-ai-workflows-in-sqlite-without-long-write-locks-optimistic-compare-and-swap-a64d925bcffe" rel="noopener">Running Multi-Step AI Workflows in SQLite Without Long Write Locks (Optimistic Compare-And-Swap Sagas)</a>
-            </li>
-            <li>
-              <span class="pub-venue">CodeX</span>
-              <a href="https://medium.com/codex/day-29-30-one-unprotected-ai-endpoint-can-drain-your-api-budget-overnight-per-key-token-ceilings-59043b8f88ca" rel="noopener">One Unprotected AI Endpoint Can Drain Your API Budget Overnight: Per-Key Token Ceilings and AIMD Rate Control</a>
-            </li>
-            <li>
-              <span class="pub-venue">Stackademic</span>
-              <a href="https://blog.stackademic.com/zero-repeat-ai-agent-regressions-deterministic-shadow-eval-scoring-in-python-3ec6c55d7310" rel="noopener">Zero Repeat AI Agent Regressions: Deterministic Shadow-Eval Scoring in Python</a>
-            </li>
-            <li>
-              <span class="pub-venue">Stackademic</span>
-              <a href="https://medium.com/stackademic/day-04-30-why-naive-exponential-backoff-causes-retry-storms-and-fixing-http-429-with-full-jitter-8ba3dec664f4" rel="noopener">Why Naive Exponential Backoff Causes Retry Storms (Fixing HTTP 429 With Full Jitter)</a>
-            </li>
-            <li>
-              <span class="pub-venue">The Repo</span>
-              <a href="https://medium.com/the-repo/what-happens-when-scripts-farm-multi-account-ai-quotas-pure-python-guardrails-7d76912ee351" rel="noopener">What Happens When Scripts Farm Multi-Account AI Quotas (Pure Python Guardrails)</a>
-            </li>
-            <li>
-              <span class="pub-venue">DEV.to</span>
-              <a href="https://dev.to/faultlessai/show-dev-faultless-guardrails-zero-dep-python-stdlib-cost-caps-aimd-429s-wal-leases-2hgo" rel="noopener">Show DEV: Faultless Guardrails — Zero-Dep Python Stdlib Cost Caps, AIMD 429s &amp; WAL Leases</a>
-            </li>
-          </ul>
-        </section>
+        <div class="lead-prose hero-enter hero-delay-4" id="biography">
+          <p><strong>Tharusha Nuwansara</strong> is a Sri Lankan product strategist, software founder, and AI reliability engineer based in Colombo. He is the founder of <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>, the creator of <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a> and the MIT open-source library <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a>, and an Associate in Design Research &amp; Product at <strong>CodeGen International</strong>.</p>
+          <p>Across commercial client platforms in Sri Lanka and the UK and 40+ verified technical guides published in <em>CodeX</em>, <em>Stackademic</em>, <em>The Repo</em>, and DEV.to, his work focuses on one theme: software that stays calm under real human traffic, real operational pressure, and real cost ceilings.</p>
+        </div>
 
-        <section id="faq" class="bio-section" aria-labelledby="faq-heading">
-          <h2 id="faq-heading">Frequently Asked Questions</h2>
-          <dl class="faq-list">
-            <dt>Who is Tharusha Nuwansara?</dt>
-            <dd>Tharusha Nuwansara is a Sri Lankan product strategist, software founder, and AI reliability engineer based in Colombo. He is the founder of Zip Solutions (zipsolutions.lk), creator of Faultless AI and faultless-guardrails, and an Associate in Design Research &amp; Product at CodeGen International.</dd>
-            <dt>What is Zip Solutions?</dt>
-            <dd>Zip Solutions (zipsolutions.lk) is a Sri Lankan digital product, SaaS, and applied AI studio founded by Tharusha Nuwansara, shipping full-stack web, mobile, POS, and automation platforms.</dd>
-            <dt>What is Faultless AI and faultless-guardrails?</dt>
-            <dd>Faultless AI is Tharusha Nuwansara's production reliability publication and toolkit suite covering fault-tolerant AI agents, SQLite WAL queues, and HMAC webhook ledgers. faultless-guardrails is its MIT-licensed zero-dependency Python 3.11+ open-source core on GitHub.</dd>
-            <dt>Where are Tharusha Nuwansara's official profiles?</dt>
-            <dd>Official verified profiles include <a href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">LinkedIn</a>, <a href="https://github.com/nuwansaratharusha" rel="noopener">GitHub</a>, <a href="https://x.com/NuwansaraT" rel="noopener">X (@NuwansaraT)</a>, <a href="https://medium.com/@nuwansarat" rel="noopener">Medium (@nuwansarat)</a>, <a href="https://dev.to/faultlessai" rel="noopener">DEV.to (@faultlessai)</a>, <a href="https://www.patreon.com/NuwansaraT" rel="noopener">Patreon</a>, <a href="https://faultlessai.substack.com/" rel="noopener">Substack</a>, <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>, and <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>.</dd>
-          </dl>
-        </section>
+        <div class="disambig-note hero-enter hero-delay-4">
+          <strong>Entity Disambiguation:</strong> This is the official profile of <strong>Tharusha Nuwansara</strong> — the Colombo-based software founder, product strategist, and AI reliability engineer behind Zip Solutions, Faultless AI, and CodeGen International design research (distinct from other Sri Lankan professionals sharing the name in unrelated sectors such as textiles and apparel).
+        </div>
+
+        <div class="cta-row hero-enter hero-delay-4">
+          <a class="btn btn-primary" href="#chapter-1">Explore the 4-Chapter Story &darr;</a>
+          <a class="btn" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails (MIT) &rarr;</a>
+          <a class="btn" href="https://zipsolutions.lk/" rel="noopener">Zip Solutions &rarr;</a>
+        </div>
       </div>
 
-      <aside class="infobox" aria-label="Biographical Quick Facts">
-        <img class="infobox-portrait" src="https://avatars.githubusercontent.com/u/228377590?v=4" width="320" height="320" alt="Tharusha Nuwansara portrait" />
+      <aside class="infobox hero-enter hero-delay-2" aria-label="Biographical Quick Facts">
+        <div class="infobox-tag">
+          <span>Quick Facts Dossier</span>
+          <span class="tabular">LK · 2026</span>
+        </div>
+        <div class="infobox-portrait-wrap">
+          <img class="infobox-portrait" src="https://avatars.githubusercontent.com/u/228377590?v=4" width="320" height="320" alt="Portrait of Tharusha Nuwansara" />
+        </div>
         <p class="infobox-name">Tharusha Nuwansara</p>
-        <p class="infobox-sub">Product Strategist · Founder · AI Reliability</p>
+        <p class="infobox-sub">Product Strategist &middot; Founder &middot; AI Reliability</p>
+
         <dl class="facts">
-          <div><dt>Location</dt><dd>Colombo, Sri Lanka</dd></div>
-          <div><dt>Ventures</dt><dd><a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a><br /><a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a></dd></div>
-          <div><dt>Role</dt><dd>Design Research &amp; Product, CodeGen International</dd></div>
-          <div><dt>Open Source</dt><dd><a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a></dd></div>
+          <div><dt>Known For</dt><dd>Zip Solutions, Faultless AI, faultless-guardrails</dd></div>
+          <div><dt>Base</dt><dd>Colombo, Sri Lanka</dd></div>
+          <div><dt>Founder</dt><dd><a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a><br /><a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a></dd></div>
+          <div><dt>Product Role</dt><dd>Associate in Design Research &amp; Product, CodeGen International</dd></div>
+          <div><dt>Open Source</dt><dd><a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a> (MIT)</dd></div>
           <div><dt>Published In</dt><dd>CodeX &middot; Stackademic &middot; The Repo &middot; DEV.to</dd></div>
-          <div><dt>Focus Areas</dt><dd>Product Strategy, AI Agents, Python, SQLite WAL, SaaS</dd></div>
+          <div><dt>Disciplines</dt><dd>Product Strategy, Neuromarketing, AI Agents, Python, SQLite WAL, SaaS</dd></div>
         </dl>
+
         <div class="profile-links" aria-label="Official Verified Profiles">
           <a class="chip" href="https://www.linkedin.com/in/tharusha-n/" rel="me noopener">LinkedIn</a>
           <a class="chip" href="https://github.com/nuwansaratharusha" rel="me noopener">GitHub</a>
-          <a class="chip" href="https://x.com/NuwansaraT" rel="me noopener">X</a>
+          <a class="chip" href="https://x.com/NuwansaraT" rel="me noopener">X @NuwansaraT</a>
           <a class="chip" href="https://medium.com/@nuwansarat" rel="me noopener">Medium</a>
           <a class="chip" href="https://dev.to/faultlessai" rel="me noopener">DEV.to</a>
           <a class="chip" href="https://www.patreon.com/NuwansaraT" rel="me noopener">Patreon</a>
           <a class="chip" href="https://faultlessai.substack.com/" rel="me noopener">Substack</a>
           <a class="chip" href="https://zipsolutions.lk/" rel="me noopener">zipsolutions.lk</a>
+          <a class="chip" href="https://faultlessai.whop.site/" rel="me noopener">Faultless AI</a>
         </div>
       </aside>
-    </div>
+    </section>
+
+    <!-- CHAPTER I -->
+    <section id="chapter-1" class="chapter" aria-labelledby="ch1-heading">
+      <div class="chapter-head" data-reveal>
+        <div>
+          <span class="chapter-num">Chapter I</span>
+          <h2 id="ch1-heading" class="chapter-title">The Sighting Lens: Human Behavior Before Software</h2>
+          <p class="chapter-subtitle">Studying why people trust, hesitate, and decide — before choosing a single framework.</p>
+        </div>
+      </div>
+
+      <div class="chapter-split">
+        <figure class="art-plate" data-reveal data-tilt>
+          <div class="plate-frame">
+            <div class="plate-media">
+              <img src="./art/plate-ii-terrace.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Two researchers surveying a bright sunlit coastal sea with brass sighting instruments beneath a lemon pergola, plein-air oil painting" />
+              <div class="plate-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+          <figcaption class="plate-caption">
+            <span><span class="plate-index">Plate II</span> — Sunlit Coastal Sighting Terrace</span>
+            <span>Plein-Air Oil · Research &amp; Strategy</span>
+          </figcaption>
+        </figure>
+
+        <div class="story-copy" data-reveal>
+          <p>Most software fails long before its first bug — it fails when builders solve the wrong human problem. Tharusha's path began by stepping deliberately across two worlds: computer science fundamentals alongside marketing, communication, and neuromarketing study through CIM.</p>
+          <p>As an Associate in Design Research &amp; Product at <strong>CodeGen International</strong>, that dual lens translates into defining sharper feature specifications, reading user friction early, and grounding product bets in evidence rather than guesswork.</p>
+          <p>Through <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a> in Colombo, the same sighting lens turns into commercial execution: web platforms, POS ecosystems, e-commerce suites, and applied AI tools designed for real business owners who measure clarity in booked tables, closed orders, and saved hours.</p>
+        </div>
+      </div>
+
+      <div class="principles-row" data-reveal>
+        <article class="principle-card">
+          <div class="principle-idx">01 · Principle</div>
+          <h3>Behavioral Clarity</h3>
+          <p>Map trust cues, cognitive load, and decision bottlenecks first so every screen and workflow earns attention naturally.</p>
+        </article>
+        <article class="principle-card">
+          <div class="principle-idx">02 · Principle</div>
+          <h3>Commercial Velocity</h3>
+          <p>Ship clean, measurable vertical slices that connect design research directly to bookings, payroll accuracy, or retained revenue.</p>
+        </article>
+        <article class="principle-card">
+          <div class="principle-idx">03 · Principle</div>
+          <h3>Operational Empathy</h3>
+          <p>Build software shaped for busy dining rooms, factory shifts, and real mobile networks — never fragile slide-deck demos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER II -->
+    <section id="chapter-2" class="chapter" aria-labelledby="ch2-heading">
+      <div class="chapter-head" data-reveal>
+        <div>
+          <span class="chapter-num">Chapter II</span>
+          <h2 id="ch2-heading" class="chapter-title">The Living Workshop: Software That Runs Real Floors</h2>
+          <p class="chapter-subtitle">Full-stack hospitality, retail intelligence, payroll automation, and applied AI systems shipped across Sri Lanka and the UK.</p>
+        </div>
+      </div>
+
+      <div class="chapter-split reverse">
+        <div class="story-copy" data-reveal>
+          <p>When a system enters a live restaurant, a multi-branch retail desk, or a morning payroll run, edge cases stop being theoretical. A dropped webhook loses a deposit. A sloppy shift formula breaks trust with a team. An unguarded LLM call turns a helpful concierge into an unbounded bill.</p>
+          <p>The workshop below brings together eight verified production platforms, client flagships, and open-source tools spanning React 19, Next.js, TypeScript, ASP.NET Core 8, Flutter/Dart, PostgreSQL, SQLite WAL, and Python 3.11+ standard library.</p>
+        </div>
+
+        <figure class="art-plate" data-reveal data-tilt>
+          <div class="plate-frame">
+            <div class="plate-media">
+              <img src="./art/plate-iii-conservatory.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Artisans tending living plants inside a sunlit iron-and-glass botanical conservatory, oil and gouache painting" />
+              <div class="plate-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+          <figcaption class="plate-caption">
+            <span><span class="plate-index">Plate III</span> — Sunbeam Glass Atrium Conservatory</span>
+            <span>Oil &amp; Gouache · Living Systems</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="filter-bar" role="toolbar" aria-label="Filter systems by discipline" data-reveal>
+        <div class="filter-group">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Systems (8)</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Reliability (3)</button>
+          <button type="button" class="filter-btn" data-filter="hospitality" aria-pressed="false">Hospitality &amp; Commerce (3)</button>
+          <button type="button" class="filter-btn" data-filter="operations" aria-pressed="false">Operations &amp; Enterprise (2)</button>
+        </div>
+        <span class="filter-status" id="filter-status" aria-live="polite">Showing 8 of 8 systems</span>
+      </div>
+
+      <div class="systems-grid" id="systems-grid">
+        <article class="system-card" data-category="ai">
+          <div class="card-kicker">Open Source · MIT</div>
+          <h3>faultless-guardrails &amp; Cost-Firewall Gateway</h3>
+          <p>Zero-dependency Python 3.11+ library enforcing SQLite WAL <code>BEGIN IMMEDIATE</code> cent and token caps, TCP-AIMD HTTP 429 control, cron leases, and dual-key HMAC nonce replay protection.</p>
+          <div class="tag-row">
+            <span class="tag">Python 3.11+</span>
+            <span class="tag">SQLite WAL</span>
+            <span class="tag">HMAC</span>
+          </div>
+          <a class="card-link" href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">View repository &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="ai">
+          <div class="card-kicker">Client Flagship · UK Hospitality</div>
+          <h3>Mamma Rosa &amp; Rosa AI Concierge</h3>
+          <p>Omnichannel restaurant and e-commerce platform (Llandudno, UK) with real-time reservations, Stripe Checkout boutique, QR loyalty CRM, and Groq LLM dining and ops concierge.</p>
+          <div class="tag-row">
+            <span class="tag">React 19</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Groq LLM</span>
+          </div>
+          <a class="card-link" href="https://mamma-rosa-llandudno.vercel.app" rel="noopener">Live platform &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="ai">
+          <div class="card-kicker">AI Product · Long-Horizon</div>
+          <h3>Arc</h3>
+          <p>Execution platform bridging 3-year strategic goals down to daily accountable schedules with human mentor loops, powered by Next.js 15, Neon Serverless Postgres, and Prisma.</p>
+          <div class="tag-row">
+            <span class="tag">Next.js 15</span>
+            <span class="tag">Neon Postgres</span>
+            <span class="tag">LLM</span>
+          </div>
+          <a class="card-link" href="https://arc-gamma-five.vercel.app" rel="noopener">View Arc &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="hospitality">
+          <div class="card-kicker">Operations &amp; Intelligence</div>
+          <h3>Zolara System</h3>
+          <p>All-in-one retail operations, WhatsApp order margin tracking, influencer scoring CRM, and geospatial competitor intelligence mapping 126 Sri Lankan batik retailers.</p>
+          <div class="tag-row">
+            <span class="tag">Next.js 14</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Recharts</span>
+          </div>
+          <a class="card-link" href="https://zolara-system.vercel.app" rel="noopener">Live platform &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="hospitality">
+          <div class="card-kicker">Enterprise POS</div>
+          <h3>ZIP Flow</h3>
+          <p>Multi-tenant restaurant POS platform for touch terminals, kitchen queues, inventory, and multi-location analytics built on ASP.NET Core 8, SQL Server, JWT RBAC, and Docker.</p>
+          <div class="tag-row">
+            <span class="tag">ASP.NET Core 8</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Docker</span>
+          </div>
+          <a class="card-link" href="https://zipsolutions.lk/" rel="noopener">Explore via Zip Solutions &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="hospitality">
+          <div class="card-kicker">Mobile &amp; Experience</div>
+          <h3>Buff Salon &amp; MTCC Mobile</h3>
+          <p>Cross-platform Flutter/Dart customer booking and ride-hailing engineering featuring GSAP + Lenis web choreography, Agora in-app VoIP calling, and Codemagic CI/CD releases.</p>
+          <div class="tag-row">
+            <span class="tag">Flutter</span>
+            <span class="tag">Dart</span>
+            <span class="tag">GSAP</span>
+          </div>
+          <a class="card-link" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">View case notes on LinkedIn &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="operations">
+          <div class="card-kicker">Payroll Automation</div>
+          <h3>ShiftLedger (ZIPShift)</h3>
+          <p>Multi-department attendance and automated payroll platform handling Showroom, Factory, and Operations shift rules, photo-register checks, and holiday overtime with Drizzle ORM.</p>
+          <div class="tag-row">
+            <span class="tag">Next.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Drizzle ORM</span>
+          </div>
+          <a class="card-link" href="https://shift-ledger-salary-attendance-syst.vercel.app" rel="noopener">View ShiftLedger &rarr;</a>
+        </article>
+
+        <article class="system-card" data-category="operations">
+          <div class="card-kicker">Open Source · Retail Ledger</div>
+          <h3>TourismOS</h3>
+          <p>Multi-branch tourism retail POS and financial ledger featuring a touch cashier terminal with live receipt tape, dedicated Driver and Agent portals, and automated commission splits.</p>
+          <div class="tag-row">
+            <span class="tag">React</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Audit Logs</span>
+          </div>
+          <a class="card-link" href="https://github.com/nuwansaratharusha/TourismOS" rel="noopener">View repository &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER III -->
+    <section id="chapter-3" class="chapter" aria-labelledby="ch3-heading">
+      <div class="chapter-head" data-reveal>
+        <div>
+          <span class="chapter-num">Chapter III</span>
+          <h2 id="ch3-heading" class="chapter-title">The Load-Bearing Span: Faultless AI &amp; Guardrails</h2>
+          <p class="chapter-subtitle">Replacing runaway retry storms and silent state corruption with deterministic Python standard-library primitives.</p>
+        </div>
+      </div>
+
+      <div class="chapter-split">
+        <figure class="art-plate" data-reveal data-tilt>
+          <div class="plate-frame">
+            <div class="plate-media">
+              <img src="./art/plate-iv-bridge.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Two engineers inspecting cables on a sunlit timber suspension bridge spanning a misty redwood canyon bathed in morning sunshafts, plein-air oil painting" />
+              <div class="plate-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+          <figcaption class="plate-caption">
+            <span><span class="plate-index">Plate IV</span> — Redwood Canyon Morning Sunshafts</span>
+            <span>Plein-Air Oil · Load-Bearing Engineering</span>
+          </figcaption>
+        </figure>
+
+        <div class="story-copy" data-reveal>
+          <p>AI agents do not usually explode loudly — they drain budgets silently through synchronized HTTP 429 retry storms, stretched SQLite write locks, duplicate cron workers, and replayed webhooks.</p>
+          <p><strong>Faultless AI</strong> was born to document and engineer the load-bearing cables underneath agent workflows. Every one of its <strong>40+ technical lessons</strong> is tested inside an isolated <code>python3 -I</code> sandbox, and its zero-dependency core ships openly on GitHub as <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a>.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/playground.html" rel="noopener">Open Full Cost-Firewall Simulator &rarr;</a>
+            <a class="btn" href="https://faultlessai.whop.site/" rel="noopener">Read Faultless AI Hub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Inline Micro-Simulator (compositor-only scaleY transitions) -->
+      <div class="simulator-panel" data-reveal aria-labelledby="sim-heading">
+        <div class="sim-header">
+          <div>
+            <div id="sim-heading" class="sim-title">Interactive Burst Trace · 12 Concurrent Agent Calls</div>
+            <p class="sim-sub">Toggle between an unprotected retry storm and Faultless Guardrails enforcing a $2.00 cap + AIMD pacing.</p>
+          </div>
+          <div class="sim-controls" role="group" aria-label="Simulation mode">
+            <button type="button" class="sim-btn mode-guard" id="btn-sim-guard" aria-pressed="true">Enforce Guardrails ($2.00 Cap)</button>
+            <button type="button" class="sim-btn mode-storm" id="btn-sim-storm" aria-pressed="false">Simulate Unprotected Storm</button>
+          </div>
+        </div>
+
+        <div class="sim-bars" id="sim-bars" aria-hidden="true">
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C1</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C2</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C3</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C4</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C5</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C6</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C7</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C8</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C9</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C10</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C11</span></div>
+          <div class="sim-slot"><div class="sim-track"><div class="sim-fill"></div></div><span class="sim-slot-label">C12</span></div>
+        </div>
+
+        <div class="sim-telemetry" aria-live="polite">
+          <div class="sim-metric">
+            <div class="sim-metric-label">Projected Hourly Spend</div>
+            <div class="sim-metric-val is-ok" id="sim-spend">$2.00 / hr cap</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">SQLite Write Lock</div>
+            <div class="sim-metric-val is-ok" id="sim-lock">0.4 ms IMMEDIATE</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">HTTP 429 Handling</div>
+            <div class="sim-metric-val is-ok" id="sim-429">Jittered AIMD</div>
+          </div>
+          <div class="sim-metric">
+            <div class="sim-metric-label">Budget Protected</div>
+            <div class="sim-metric-val is-ok" id="sim-saved">$418.00 saved</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="pub-heading" id="publications" data-reveal>Selected Technical Publications</h3>
+      <ol class="pub-folio" data-reveal>
+        <li>
+          <span class="pub-venue">CodeX</span>
+          <a class="pub-title" href="https://medium.com/codex/running-multi-step-ai-workflows-in-sqlite-without-long-write-locks-optimistic-compare-and-swap-a64d925bcffe" rel="noopener">Running Multi-Step AI Workflows in SQLite Without Long Write Locks (Optimistic Compare-And-Swap Sagas)</a>
+        </li>
+        <li>
+          <span class="pub-venue">CodeX</span>
+          <a class="pub-title" href="https://medium.com/codex/day-29-30-one-unprotected-ai-endpoint-can-drain-your-api-budget-overnight-per-key-token-ceilings-59043b8f88ca" rel="noopener">One Unprotected AI Endpoint Can Drain Your API Budget Overnight: Per-Key Token Ceilings and AIMD Rate Control</a>
+        </li>
+        <li>
+          <span class="pub-venue">Stackademic</span>
+          <a class="pub-title" href="https://blog.stackademic.com/zero-repeat-ai-agent-regressions-deterministic-shadow-eval-scoring-in-python-3ec6c55d7310" rel="noopener">Zero Repeat AI Agent Regressions: Deterministic Shadow-Eval Scoring in Python</a>
+        </li>
+        <li>
+          <span class="pub-venue">Stackademic</span>
+          <a class="pub-title" href="https://medium.com/stackademic/day-04-30-why-naive-exponential-backoff-causes-retry-storms-and-fixing-http-429-with-full-jitter-8ba3dec664f4" rel="noopener">Why Naive Exponential Backoff Causes Retry Storms (Fixing HTTP 429 With Full Jitter)</a>
+        </li>
+        <li>
+          <span class="pub-venue">The Repo</span>
+          <a class="pub-title" href="https://medium.com/the-repo/what-happens-when-scripts-farm-multi-account-ai-quotas-pure-python-guardrails-7d76912ee351" rel="noopener">What Happens When Scripts Farm Multi-Account AI Quotas (Pure Python Guardrails)</a>
+        </li>
+        <li>
+          <span class="pub-venue">DEV.to</span>
+          <a class="pub-title" href="https://dev.to/faultlessai/show-dev-faultless-guardrails-zero-dep-python-stdlib-cost-caps-aimd-429s-wal-leases-2hgo" rel="noopener">Show DEV: Faultless Guardrails — Zero-Dep Python Stdlib Cost Caps, AIMD 429s &amp; WAL Leases</a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CHAPTER IV -->
+    <section id="chapter-4" class="chapter" aria-labelledby="ch4-heading">
+      <div class="chapter-head" data-reveal>
+        <div>
+          <span class="chapter-num">Chapter IV</span>
+          <h2 id="ch4-heading" class="chapter-title">The Heliograph Signal: Entity FAQ &amp; Direct Channels</h2>
+          <p class="chapter-subtitle">Clear provenance for readers, collaborators, and knowledge graphs searching for Tharusha Nuwansara.</p>
+        </div>
+      </div>
+
+      <div class="chapter-split reverse">
+        <div id="faq" data-reveal>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Who is Tharusha Nuwansara?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+              </summary>
+              <div class="faq-body">
+                <p>Tharusha Nuwansara is a Sri Lankan product strategist, software founder, and AI reliability engineer based in Colombo. He is the founder of Zip Solutions (zipsolutions.lk), creator of Faultless AI and faultless-guardrails, and an Associate in Design Research &amp; Product at CodeGen International.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>What is Zip Solutions?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+              </summary>
+              <div class="faq-body">
+                <p>Zip Solutions (zipsolutions.lk) is a Sri Lankan digital product, SaaS, and applied AI studio founded by Tharusha Nuwansara, shipping full-stack web, mobile, POS, and automation platforms.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>What is Faultless AI and faultless-guardrails?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+              </summary>
+              <div class="faq-body">
+                <p>Faultless AI is Tharusha Nuwansara's production reliability publication and toolkit suite covering fault-tolerant AI agents, SQLite WAL queues, and HMAC webhook ledgers. faultless-guardrails is its MIT-licensed zero-dependency Python 3.11+ open-source core on GitHub.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Where are Tharusha Nuwansara's official profiles?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+              </summary>
+              <div class="faq-body">
+                <p>Official verified profiles include <a href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">LinkedIn</a>, <a href="https://github.com/nuwansaratharusha" rel="noopener">GitHub</a>, <a href="https://x.com/NuwansaraT" rel="noopener">X (@NuwansaraT)</a>, <a href="https://medium.com/@nuwansarat" rel="noopener">Medium (@nuwansarat)</a>, <a href="https://dev.to/faultlessai" rel="noopener">DEV.to (@faultlessai)</a>, <a href="https://www.patreon.com/NuwansaraT" rel="noopener">Patreon</a>, <a href="https://faultlessai.substack.com/" rel="noopener">Substack</a>, <a href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>, and <a href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <figure class="art-plate" data-reveal data-tilt>
+          <div class="plate-frame">
+            <div class="plate-media">
+              <img src="./art/plate-v-heliograph.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Signal operator on a golden-hour stone cliffside watchtower sending a bright brass heliograph sunbeam across a cerulean sea, plein-air oil painting" />
+              <div class="plate-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+          <figcaption class="plate-caption">
+            <span><span class="plate-index">Plate V</span> — Cliffside Heliograph Sunburst</span>
+            <span>Plein-Air Oil · Signal &amp; Provenance</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="colophon-box" data-reveal>
+        <div>
+          <h3>Start a Conversation or Explore the Code</h3>
+          <p>Reach out for product strategy collaborations, bespoke software builds through Zip Solutions, or production AI reliability engineering.</p>
+        </div>
+        <div class="cta-row" style="margin: 0;">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/tharusha-n/" rel="noopener">Connect on LinkedIn &rarr;</a>
+          <a class="btn" href="https://zipsolutions.lk/" rel="noopener">Zip Solutions</a>
+          <a class="btn" href="https://faultlessai.whop.site/" rel="noopener">Faultless AI</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
       <span>&copy; 2026 Tharusha Nuwansara &middot; Colombo, Sri Lanka</span>
-      <span><a href="./llms.txt">llms.txt</a> &middot; <a href="./sitemap.xml">sitemap.xml</a> &middot; <a href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/">Faultless AI Hub</a></span>
+      <div class="footer-links">
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./sitemap.xml">sitemap.xml</a>
+        <a href="https://github.com/nuwansaratharusha/faultless-guardrails" rel="noopener">faultless-guardrails</a>
+        <a href="https://nuwansaratharusha.github.io/kofi-devto-autopilot/" rel="noopener">Faultless AI Reader</a>
+      </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var root = document.documentElement;
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      /* 1. Sunlit Gallery / Nocturne Atelier Theme Toggle */
+      var themeBtn = document.getElementById('theme-toggle');
+      var metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      function syncThemeUI() {
+        var isDark = root.getAttribute('data-theme') === 'dark';
+        if (themeBtn) {
+          themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        }
+        if (metaTheme) {
+          metaTheme.setAttribute('content', isDark ? '#0e1017' : '#fbf8f1');
+        }
+      }
+      syncThemeUI();
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          var apply = function () {
+            root.setAttribute('data-theme', next);
+            try { localStorage.setItem('tharusha-monograph-theme', next); } catch (e) {}
+            syncThemeUI();
+          };
+          if (document.startViewTransition && !prefersReduced) {
+            document.startViewTransition(apply);
+          } else {
+            apply();
+          }
+        });
+      }
+
+      /* 2. Progressive-Enhanced Scroll Reveal (IntersectionObserver only) */
+      var revealTargets = document.querySelectorAll('[data-reveal]');
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealTargets.forEach(function (el) { el.classList.add('is-revealed'); });
+      } else {
+        var revealIO = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+        revealTargets.forEach(function (el) { revealIO.observe(el); });
+      }
+
+      /* 3. Live Chapter Wayfinder Indicator (IntersectionObserver only) */
+      var chapterLinks = Array.prototype.slice.call(document.querySelectorAll('nav.chapter-nav a'));
+      var sectionMap = {};
+      chapterLinks.forEach(function (a) {
+        var id = (a.getAttribute('href') || '').replace('#', '');
+        if (id) sectionMap[id] = a;
+      });
+
+      if ('IntersectionObserver' in window) {
+        var activeIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting && sectionMap[entry.target.id]) {
+              chapterLinks.forEach(function (l) { l.removeAttribute('aria-current'); });
+              sectionMap[entry.target.id].setAttribute('aria-current', 'location');
+            }
+          });
+        }, { rootMargin: '-32% 0px -56% 0px', threshold: 0 });
+        Object.keys(sectionMap).forEach(function (id) {
+          var sec = document.getElementById(id);
+          if (sec) activeIO.observe(sec);
+        });
+      }
+
+      /* 4. Tactile 3D Plein-Air Plate Tilt (single read on pointerenter, single rAF) */
+      if (finePointer && !prefersReduced) {
+        document.querySelectorAll('.art-plate[data-tilt]').forEach(function (plate) {
+          var frame = plate.querySelector('.plate-frame');
+          var glare = plate.querySelector('.plate-glare');
+          if (!frame) return;
+
+          var rect = null;
+          var rafId = 0;
+          var lastX = 0;
+          var lastY = 0;
+
+          function updateFrame() {
+            rafId = 0;
+            if (!rect || rect.width === 0 || rect.height === 0) return;
+            var nx = (lastX - rect.left) / rect.width - 0.5;
+            var ny = (lastY - rect.top) / rect.height - 0.5;
+            var rx = (-ny * 6.4).toFixed(2);
+            var ry = (nx * 6.4).toFixed(2);
+            frame.style.transform = 'perspective(1100px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) scale3d(1.012,1.012,1.012)';
+            if (glare) {
+              glare.style.opacity = '0.9';
+              glare.style.transform = 'translate3d(' + (nx * 36).toFixed(1) + '%, ' + (ny * 36).toFixed(1) + '%, 0)';
+            }
+          }
+
+          plate.addEventListener('pointerenter', function () {
+            rect = frame.getBoundingClientRect();
+            plate.classList.add('is-tilting');
+          });
+
+          plate.addEventListener('pointermove', function (e) {
+            if (!rect) return;
+            lastX = e.clientX;
+            lastY = e.clientY;
+            if (!rafId) {
+              rafId = requestAnimationFrame(updateFrame);
+            }
+          });
+
+          plate.addEventListener('pointerleave', function () {
+            if (rafId) {
+              cancelAnimationFrame(rafId);
+              rafId = 0;
+            }
+            rect = null;
+            plate.classList.remove('is-tilting');
+            frame.style.transform = '';
+            if (glare) {
+              glare.style.opacity = '0';
+              glare.style.transform = 'translate3d(0,0,0)';
+            }
+          });
+        });
+      }
+
+      /* 5. Interactive Filterable Systems Gallery */
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.system-card'));
+      var statusEl = document.getElementById('filter-status');
+
+      function applyFilter(filterKey) {
+        var shown = 0;
+        var toEnter = [];
+        cards.forEach(function (card) {
+          var match = filterKey === 'all' || card.getAttribute('data-category') === filterKey;
+          card.classList.remove('is-entering');
+          if (match) {
+            card.hidden = false;
+            shown += 1;
+            toEnter.push(card);
+          } else {
+            card.hidden = true;
+          }
+        });
+        if (!prefersReduced && toEnter.length) {
+          requestAnimationFrame(function () {
+            toEnter.forEach(function (card, idx) {
+              card.style.animationDelay = (idx * 28) + 'ms';
+              card.classList.add('is-entering');
+            });
+          });
+        }
+        filterBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-filter') === filterKey ? 'true' : 'false');
+        });
+        if (statusEl) {
+          statusEl.textContent = 'Showing ' + shown + ' of ' + cards.length + ' systems';
+        }
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-filter') || 'all';
+          if (document.startViewTransition && !prefersReduced) {
+            cards.forEach(function (c, i) { c.style.viewTransitionName = 'sys-card-' + i; });
+            var vt = document.startViewTransition(function () { applyFilter(key); });
+            vt.finished.finally(function () {
+              cards.forEach(function (c) { c.style.viewTransitionName = ''; });
+            });
+          } else {
+            applyFilter(key);
+          }
+        });
+      });
+
+      /* 6. Inline Faultless Guardrail Burst Micro-Simulator */
+      var btnGuard = document.getElementById('btn-sim-guard');
+      var btnStorm = document.getElementById('btn-sim-storm');
+      var simFills = document.querySelectorAll('#sim-bars .sim-fill');
+      var simSpend = document.getElementById('sim-spend');
+      var simLock = document.getElementById('sim-lock');
+      var sim429 = document.getElementById('sim-429');
+      var simSaved = document.getElementById('sim-saved');
+
+      var guardHeights = [0.24, 0.30, 0.28, 0.34, 0.32, 0.26, 0.36, 0.31, 0.29, 0.33, 0.27, 0.30];
+      var stormHeights = [0.58, 0.72, 0.88, 0.96, 1.00, 0.92, 1.00, 0.98, 0.86, 1.00, 0.94, 1.00];
+
+      function setSimMode(mode) {
+        var isStorm = mode === 'storm';
+        if (btnGuard) btnGuard.setAttribute('aria-pressed', isStorm ? 'false' : 'true');
+        if (btnStorm) btnStorm.setAttribute('aria-pressed', isStorm ? 'true' : 'false');
+
+        simFills.forEach(function (bar, i) {
+          var scale = isStorm ? stormHeights[i] : guardHeights[i];
+          bar.style.transitionDelay = prefersReduced ? '0ms' : (i * 22) + 'ms';
+          bar.style.transform = 'scaleY(' + scale + ')';
+          bar.style.backgroundColor = isStorm ? 'var(--danger)' : 'var(--ok)';
+        });
+
+        function updateMetric(el, text, cls) {
+          if (!el) return;
+          el.textContent = text;
+          el.classList.remove('is-ok', 'is-danger');
+          el.classList.add(cls);
+        }
+
+        if (isStorm) {
+          updateMetric(simSpend, '$420.00 / hr runaway', 'is-danger');
+          updateMetric(simLock, '480 ms SQLITE_BUSY', 'is-danger');
+          updateMetric(sim429, 'Synchronized Storm', 'is-danger');
+          updateMetric(simSaved, '$0.00 protected', 'is-danger');
+        } else {
+          updateMetric(simSpend, '$2.00 / hr cap', 'is-ok');
+          updateMetric(simLock, '0.4 ms IMMEDIATE', 'is-ok');
+          updateMetric(sim429, 'Jittered AIMD', 'is-ok');
+          updateMetric(simSaved, '$418.00 saved', 'is-ok');
+        }
+      }
+
+      if (btnGuard && btnStorm) {
+        btnGuard.addEventListener('click', function () { setSimMode('guard'); });
+        btnStorm.addEventListener('click', function () { setSimMode('storm'); });
+        setSimMode('guard');
+      }
+    })();
+  </script>
 </body>
 </html>
