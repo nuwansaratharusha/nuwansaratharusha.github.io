@@ -164,7 +164,6 @@
           <path d="M12 2L21 5.5v7.2c0 4.6-3.7 7.6-9 9.3-5.3-1.7-9-4.7-9-9.3V5.5L12 2z"></path>
           <path d="M7.5 9.2h9M12 9.2v8.3"></path>
         </svg>
-        <span>Tharusha Nuwansara</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
@@ -198,7 +197,6 @@
           <div class="rail">
             <div class="stage-grid-12">
               <div class="stage-left">
-                <span class="stage-eyebrow">01 · Official Entity Home · Colombo, Sri Lanka</span>
                 <h1 id="s1-heading" class="stage-h1">Tharusha Nuwansara</h1>
                 <p class="stage-role">Founder of Zip Solutions · Creator of Faultless AI · Design Research &amp; Product at CodeGen International.</p>
               </div>
@@ -229,7 +227,6 @@
           <div class="rail">
             <div class="sec2-head">
               <div>
-                <span class="stage-eyebrow">02 · Ventures, Systems &amp; Archive</span>
                 <h2 id="s2-heading" class="stage-h2">Software Built for Real Floors.</h2>
               </div>
               <div class="stage-meter tabular">
@@ -397,7 +394,7 @@
         '}',
         'void main() {',
         '  vec2 uv = coverUv(vUv, uViewRes, uTexRes);',
-        '  vec3 paper = vec3(0.965, 0.949, 0.918);',
+        '  vec3 paper = vec3(0.961, 0.965, 0.973);',
         '  vec3 thinCol = texture2D(uThin, uv).rgb;',
         '  vec3 paintCol = texture2D(uPaint, uv).rgb;',
         '',
@@ -417,7 +414,7 @@
         '  float colorMask = smoothstep(colorField - 0.14, colorField + 0.09, colorFront);',
         '  float wetBloom = exp(-pow((colorField - colorFront) / 0.07, 2.0)) * smoothstep(0.02, 0.2, uColor) * (1.0 - smoothstep(0.88, 1.0, uColor));',
         '  col = mix(col, paintCol, colorMask);',
-        '  col += vec3(0.14, 0.10, 0.035) * wetBloom;',
+        '  col += vec3(0.18, 0.075, 0.02) * wetBloom;',
         '  gl_FragColor = vec4(col, 1.0);',
         '}'
       ].join('\n');
