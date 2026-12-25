@@ -1235,6 +1235,7 @@
       z-index: 120;
       pointer-events: none;
       display: none;
+      mix-blend-mode: difference;
     }
     html.has-custom-cursor .ig-cursor { display: block; }
     .ig-cursor-dot,
@@ -1250,7 +1251,7 @@
       height: 5px;
       margin: -2.5px 0 0 -2.5px;
       border-radius: 50%;
-      background: var(--ink);
+      background: #f4f1ea;
       opacity: 0;
       transition: opacity 0.25s ease;
     }
@@ -1259,7 +1260,7 @@
       height: 32px;
       margin: -16px 0 0 -16px;
       border-radius: 50%;
-      border: 1px solid var(--rule-strong);
+      border: 1px solid rgba(244, 241, 234, 0.65);
       opacity: 0;
       transition: opacity 0.25s ease, width 0.28s var(--ease-out), height 0.28s var(--ease-out), margin 0.28s var(--ease-out), border-color 0.25s ease;
     }
@@ -1269,21 +1270,26 @@
       width: 54px;
       height: 54px;
       margin: -27px 0 0 -27px;
-      border-color: var(--ink);
+      border-color: #f4f1ea;
     }
     .ig-cursor-label {
-      margin: 10px 0 0 24px;
+      margin: 10px 0 0 26px;
       font-family: var(--font-grotesk);
       font-size: 12px;
-      font-weight: 400;
+      font-weight: 500;
       letter-spacing: 0.03em;
-      color: var(--ink);
+      color: #f4f1ea;
       white-space: nowrap;
       opacity: 0;
       transition: opacity 0.22s ease;
     }
-    .ig-cursor.has-label .ig-cursor-label { opacity: 0.88; }
-    .ig-cursor.is-ambient .ig-cursor-label { opacity: 0.42; }
+    .ig-cursor.is-flip-x .ig-cursor-label {
+      margin: 10px 0 0 -132px;
+      text-align: right;
+      width: 108px;
+    }
+    .ig-cursor.has-label .ig-cursor-label { opacity: 0.94; }
+    .ig-cursor.is-ambient .ig-cursor-label { opacity: 0.56; }
     .ig-cursor-label .c-char {
       display: inline-block;
       opacity: 0;
@@ -2469,9 +2475,9 @@
           '  float wave = sin(dist * 24.0 - uTime * 5.2) * 0.008 * area;',
           '  vec2 smear = uVel * 0.045 * area;',
           '  vec2 disp = normalize(d + vec2(0.0001)) * wave + smear;',
-          '  float r = texture2D(uTex, clamp(uv + disp * 1.38 + smear * 0.55, 0.0, 1.0)).r;',
+          '  float r = texture2D(uTex, clamp(uv + disp * 1.22 + smear * 0.42, 0.0, 1.0)).r;',
           '  float g = texture2D(uTex, clamp(uv + disp, 0.0, 1.0)).g;',
-          '  float b = texture2D(uTex, clamp(uv + disp * 0.65 - smear * 0.45, 0.0, 1.0)).b;',
+          '  float b = texture2D(uTex, clamp(uv + disp * 0.78 - smear * 0.35, 0.0, 1.0)).b;',
           '  vec3 col = vec3(r, g, b);',
           '  col += vec3(0.045, 0.032, 0.012) * area * (0.4 + abs(wave) * 35.0);',
           '  gl_FragColor = vec4(col, 1.0);',
@@ -2633,6 +2639,7 @@
 
           dotEl.style.transform = 'translate3d(' + cursorX.toFixed(1) + 'px,' + cursorY.toFixed(1) + 'px,0)';
           cursorWrap.classList.add('is-visible');
+          cursorWrap.classList.toggle('is-flip-x', cursorX > window.innerWidth - 155);
 
           var target = e.target && e.target.closest ? e.target.closest('[data-cursor], a, button, summary') : null;
           if (target) {
