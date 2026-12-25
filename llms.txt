@@ -5,6 +5,12 @@
 ## Disambiguation
 Tharusha Nuwansara (Colombo, Sri Lanka) — software founder, product strategist, and AI reliability engineer behind Zip Solutions, Faultless AI, and design research at CodeGen International. Distinct from other Sri Lankan individuals sharing the name in unrelated industries such as textiles and apparel.
 
+## Site Map & Structured Dossiers
+- **Home Monograph** (https://nuwansaratharusha.github.io/): Official entity home, two-stage scroll-colorized visual introduction, and canonical Schema.org Person @graph.
+- **Selected Works** (https://nuwansaratharusha.github.io/works.html): Filterable catalog of 8 verified production systems and MIT open-source libraries (faultless-guardrails, Mamma Rosa & Rosa AI Concierge, Arc, Zolara System, ZIP Flow, Buff Salon & MTCC Mobile, ShiftLedger, TourismOS).
+- **Dispatches & Burst Simulator** (https://nuwansaratharusha.github.io/dispatches.html): Interactive 12-call Guardrail Burst Trace simulator and 6 flagship technical dispatches across CodeX, Stackademic, The Repo, and DEV.to, with direct access to the runnable `faultless_gateway.py` suite.
+- **Biography, Quick Facts & FAQ** (https://nuwansaratharusha.github.io/about.html): Full biographical dossier, Colombo/Sri Lanka entity disambiguation, education/affiliations (CIM, BCS, CodeGen International), and canonical FAQ.
+
 ## Key Ventures & Projects
 - **Zip Solutions** (https://zipsolutions.co/): Digital marketing, SaaS, and applied AI software studio based in Sri Lanka.
 - **Faultless AI** (https://faultlessai.whop.site/): Production AI agent, SQLite WAL, and HMAC webhook reliability engineering hub (40+ verified Python 3.11+ lessons).

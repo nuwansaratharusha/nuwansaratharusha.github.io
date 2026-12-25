@@ -871,6 +871,74 @@ main.sub-main {
 .sim-val { font-family: var(--font-mono); font-size: 1rem; font-weight: 600; margin-top: 0.2rem; }
 .sim-val.ok { color: #34d399; }
 .sim-val.bad { color: #f87171; }
+.sim-cta-bar {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+.sim-cta-copy {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #d4d4dc;
+  max-width: 56ch;
+}
+.sim-cta-copy strong { color: #ffffff; font-weight: 600; }
+.sim-cta-copy code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  background: rgba(255, 98, 7, 0.18);
+  color: #ffd6bc;
+  padding: 0.12rem 0.42rem;
+  border-radius: 4px;
+}
+.sim-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1rem;
+}
+.sim-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  background: #ff6207;
+  color: #09090b;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s var(--ease), background-color 0.2s ease;
+}
+.sim-cta-primary:hover {
+  background: #ff7a2e;
+  transform: translateY(-1px);
+}
+.sim-cta-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #e4e4ea;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  white-space: nowrap;
+}
+.sim-cta-link:hover {
+  color: #ffffff;
+  border-bottom-color: #ff6207;
+}
 
 /* About Page Layout */
 .about-bio {
