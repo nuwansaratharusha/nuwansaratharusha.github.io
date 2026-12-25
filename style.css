@@ -296,9 +296,9 @@ main.home-main {
 .stage-overlay--light {
   background: linear-gradient(
     to top,
-    rgba(246, 242, 234, 0.94) 0%,
-    rgba(246, 242, 234, 0.78) 48%,
-    rgba(246, 242, 234, 0.28) 76%,
+    rgba(246, 242, 234, 0.96) 0%,
+    rgba(246, 242, 234, 0.88) 52%,
+    rgba(246, 242, 234, 0.56) 76%,
     rgba(246, 242, 234, 0) 100%
   );
   color: var(--ink);
