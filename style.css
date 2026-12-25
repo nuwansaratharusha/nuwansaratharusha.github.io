@@ -105,15 +105,17 @@ header.site-nav {
   z-index: 80;
   display: flex;
   align-items: center;
-  background: linear-gradient(to bottom, rgba(245, 246, 248, 0.88) 0%, rgba(245, 246, 248, 0.45) 68%, rgba(245, 246, 248, 0) 100%);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(17, 18, 21, 0.06);
+  background: linear-gradient(to bottom, rgba(245, 246, 248, 0.48) 0%, rgba(245, 246, 248, 0) 100%);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: none;
   transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
 }
 header.site-nav.nav-solid {
   background: rgba(245, 246, 248, 0.94);
-  border-bottom-color: var(--rule);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
 }
 
 .nav-inner {
@@ -259,12 +261,21 @@ main.home-main {
   position: sticky;
   top: 0;
   width: 100%;
-  height: 100svh;
+  height: 100vh;
+  height: 100lvh;
   overflow: hidden;
   background: var(--paper);
 }
 
 .stage-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.stage-picture {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -278,7 +289,7 @@ main.home-main {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 84% 48%;
+  object-position: 50% 42%;
   display: block;
 }
 
@@ -286,7 +297,7 @@ main.home-main {
   position: absolute;
   inset: auto 0 0 0;
   z-index: 4;
-  padding: clamp(5rem, 11vh, 8rem) 0 clamp(2.1rem, 4.5vh, 3.4rem);
+  padding: clamp(5rem, 11vh, 8rem) 0 calc(clamp(2.1rem, 4.5vh, 3.4rem) + env(safe-area-inset-bottom, 0px));
   pointer-events: none;
 }
 .stage-overlay a,
@@ -373,149 +384,57 @@ main.home-main {
   color: var(--white);
 }
 
-/* Architectural 1px Fineliner Sketch -> Solid Ink Text Drawing Animation */
-.draw-head-wrap {
-  position: relative;
+/* Editorial Masked Character Curtain-Rise Text Animation (Pure GPU Compositor) */
+.kin-heading {
   display: block;
 }
-.draw-heading {
-  --stroke-col: rgba(17, 18, 21, 0.88);
-  --fill-col: var(--ink);
+.kin-visual {
   display: block;
 }
-.stage-overlay--dark .draw-heading {
-  --stroke-col: rgba(245, 244, 240, 0.88);
-  --fill-col: var(--white);
-}
-.draw-word {
-  position: relative;
+.kin-word {
   display: inline-block;
-  color: var(--fill-col);
+  white-space: nowrap;
 }
-.js-anim .draw-word {
-  color: transparent;
-  -webkit-text-stroke: 1.15px var(--stroke-col);
-  clip-path: inset(-0.14em 100% -0.22em -0.04em);
-  transition: clip-path 1.15s var(--ease) calc(var(--w-idx, 0) * 0.14s + 0.06s);
+.kin-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding: 0.09em 0.025em 0.18em;
+  margin: -0.09em -0.025em -0.18em;
 }
-.js-anim .draw-word::after {
-  content: attr(data-word);
-  position: absolute;
-  inset: 0;
-  color: var(--fill-col);
-  -webkit-text-stroke: 0 transparent;
-  pointer-events: none;
-  clip-path: inset(-0.14em 100% -0.22em -0.04em);
-  transition: clip-path 1.05s var(--ease) calc(var(--w-idx, 0) * 0.14s + 0.84s);
+.kin-char {
+  display: inline-block;
 }
-.js-anim .is-drawn .draw-word,
-.js-anim .is-drawn .draw-word::after {
-  clip-path: inset(-0.14em -0.04em -0.22em -0.04em);
-}
-
-/* Architectural Drafting Baseline + Copper Nib */
-.draft-rule {
-  position: relative;
-  display: flex;
-  align-items: center;
-  width: min(100%, 280px);
-  height: 12px;
-  margin-top: 0.72rem;
-}
-.draft-tick {
-  width: 1px;
-  height: 8px;
-  background: var(--gold);
-  flex-shrink: 0;
-}
-.stage-overlay--dark .draft-tick {
-  background: var(--gold-light);
-}
-.draft-line {
-  position: relative;
-  flex: 1 1 auto;
-  height: 1px;
-  background: rgba(17, 18, 21, 0.34);
-  transform-origin: 0 50%;
-}
-.stage-overlay--dark .draft-line {
-  background: rgba(245, 244, 240, 0.42);
-}
-.draft-nib {
-  width: 5px;
-  height: 5px;
-  border-radius: 999px;
-  background: var(--gold-light);
-  box-shadow: 0 0 10px rgba(255, 98, 7, 0.65);
-  margin-left: -2px;
-  flex-shrink: 0;
-}
-.js-anim .draft-tick {
+.js-anim .kin-char {
   opacity: 0;
-  transform: scaleY(0);
-  transition: transform 0.35s var(--ease) 0.08s, opacity 0.3s ease 0.08s;
+  transform: translate3d(0, 115%, 0);
+  transition:
+    transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--c-idx, 0) * 0.026s + 0.08s),
+    opacity 0.65s ease calc(var(--c-idx, 0) * 0.026s + 0.08s);
 }
-.js-anim .draft-line {
-  transform: scaleX(0);
-  transition: transform 1.45s var(--ease) 0.16s;
-}
-.js-anim .draft-nib {
-  opacity: 0;
-  transform: scale(0.4);
-  transition: transform 0.45s var(--ease) 1.38s, opacity 0.4s ease 1.38s;
-}
-.js-anim .is-drawn .draft-tick {
+.js-anim .is-drawn .kin-char {
   opacity: 1;
-  transform: scaleY(1);
-}
-.js-anim .is-drawn .draft-line {
-  transform: scaleX(1);
-}
-.js-anim .is-drawn .draft-nib {
-  opacity: 1;
-  transform: scale(1);
+  transform: translate3d(0, 0, 0);
 }
 
 /* Staggered Compositor Reveal for Supporting Copy, Buttons & Portal Cards */
 .js-anim .draw-reveal {
   opacity: 0;
-  transform: translate3d(0, 12px, 0);
+  transform: translate3d(0, 16px, 0);
   transition:
-    opacity 0.72s ease calc(var(--r-delay, 0.85s)),
-    transform 0.86s var(--ease) calc(var(--r-delay, 0.85s));
+    opacity 0.72s ease calc(var(--r-delay, 0.55s)),
+    transform 0.88s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--r-delay, 0.55s));
 }
 .js-anim .is-drawn .draw-reveal {
   opacity: 1;
   transform: translate3d(0, 0, 0);
 }
 .js-anim .portal-card.draw-reveal {
-  position: relative;
-  overflow: hidden;
   transition:
-    opacity 0.72s ease calc(var(--r-delay, 0.65s)),
-    transform 0.82s var(--ease) calc(var(--r-delay, 0.65s)),
+    opacity 0.72s ease calc(var(--r-delay, 0.50s)),
+    transform 0.82s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--r-delay, 0.50s)),
     border-color 0.22s ease,
     background-color 0.22s ease;
-}
-.portal-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1.5px;
-  background: var(--gold-light);
-  transform-origin: 0 50%;
-  transform: scaleX(1);
-  opacity: 0.72;
-  pointer-events: none;
-}
-.js-anim .portal-card::before {
-  transform: scaleX(0);
-  transition: transform 0.95s var(--ease) calc(var(--r-delay, 0.65s) + 0.16s);
-}
-.js-anim .is-drawn .portal-card::before {
-  transform: scaleX(1);
 }
 .js-anim .is-drawn .portal-card.draw-reveal:hover {
   transform: translateY(-3px);
@@ -680,6 +599,12 @@ main.home-main {
     flex-direction: row;
     align-items: center;
     padding: 0.9rem 1.05rem;
+  }
+}
+@media (max-width: 340px) {
+  .portal-card {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
@@ -1162,20 +1087,9 @@ details.faq-item summary::-webkit-details-marker { display: none; }
   .thin-card-canvas .curtain { display: none !important; }
   .thin-card-canvas img.layer-paint { opacity: 1 !important; transition: none !important; }
   .sim-fill, .portal-card, .pill-btn { transition: none !important; }
-  .js-anim .draw-word {
-    color: var(--fill-col) !important;
-    -webkit-text-stroke: 0 transparent !important;
-    clip-path: none !important;
-    transition: none !important;
-  }
-  .js-anim .draw-word::after { display: none !important; }
-  .js-anim .draft-tick, .js-anim .draft-line, .js-anim .draft-nib, .js-anim .draw-reveal {
+  .js-anim .kin-char, .js-anim .draw-reveal {
     opacity: 1 !important;
     transform: none !important;
-    transition: none !important;
-  }
-  .js-anim .portal-card::before {
-    transform: scaleX(1) !important;
     transition: none !important;
   }
 }

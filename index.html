@@ -14,15 +14,17 @@
   <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48x48.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
   <link rel="alternate" type="text/plain" href="https://nuwansaratharusha.github.io/llms.txt" title="LLM Entity Dossier" />
-  <link rel="preload" as="image" href="./art/hero-thin.jpg?v=v8" fetchpriority="high" />
-  <link rel="preload" as="image" href="./art/hero-paint.jpg?v=v8" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-thin.jpg?v=v9" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-paint.jpg?v=v9" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-thin-mobile.jpg?v=v9" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-paint-mobile.jpg?v=v9" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
   <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-anim');}</script>
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI" />
   <meta property="og:description" content="Official monograph, software systems, and publications of Tharusha Nuwansara — founder of Zip Solutions (zipsolutions.co) and creator of Faultless AI." />
   <meta property="og:url" content="https://nuwansaratharusha.github.io/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/228377590?v=4" />
-  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/hero-paint.jpg?v=v8" />
+  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/hero-paint.jpg?v=v9" />
   <meta property="profile:first_name" content="Tharusha" />
   <meta property="profile:last_name" content="Nuwansara" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -192,33 +194,30 @@
   </div>
 
   <main id="main-content" class="home-main">
-    <!-- SECTION 01: Full-Bleed Thin-Line Drawing -> Scroll-Colorized Sunlit Heritage Library -->
+    <!-- SECTION 01: Full-Bleed Complete Line Art -> Scroll-Colorized Sunlit Heritage Library -->
     <section id="section-1" class="scroll-stage" aria-labelledby="s1-heading">
       <div class="stage-viewport">
-        <img class="stage-fallback" src="./art/hero-paint.jpg?v=v8" width="2560" height="1440" fetchpriority="high" alt="Tharusha Nuwansara working on an aluminum laptop at an antique walnut reading table with a crystal prism inside a sunlit old-world heritage library" />
+        <picture class="stage-picture">
+          <source media="(max-aspect-ratio: 19/20)" srcset="./art/hero-paint-mobile.jpg?v=v9" />
+          <img class="stage-fallback" src="./art/hero-paint.jpg?v=v9" width="2560" height="1440" fetchpriority="high" alt="Tharusha Nuwansara working on an aluminum laptop at an antique walnut reading table with a crystal prism inside a sunlit old-world heritage library" />
+        </picture>
         <canvas class="stage-canvas" id="gl-stage-1" aria-hidden="true"></canvas>
 
         <div class="stage-overlay stage-overlay--light">
           <div class="rail">
             <div class="stage-grid-12">
               <div class="stage-left">
-                <div class="draw-head-wrap" id="s1-draw-wrap">
-                  <h1 id="s1-heading" class="stage-h1 draw-heading">
-                    <span class="draw-word" style="--w-idx:0" data-word="Tharusha">Tharusha</span>
-                    <span class="draw-word" style="--w-idx:1" data-word="Nuwansara">Nuwansara</span>
-                  </h1>
-                  <div class="draft-rule" aria-hidden="true"><span class="draft-tick"></span><span class="draft-line"></span><span class="draft-nib"></span></div>
-                </div>
-                <p class="stage-role draw-reveal" style="--r-delay:0.88s">Founder of Zip Solutions · Creator of Faultless AI · Design Research &amp; Product at CodeGen International.</p>
+                <h1 id="s1-heading" class="stage-h1 kin-heading">Tharusha Nuwansara</h1>
+                <p class="stage-role draw-reveal" style="--r-delay:0.42s">Founder of Zip Solutions · Creator of Faultless AI · Design Research &amp; Product at CodeGen International.</p>
               </div>
 
               <div class="stage-right">
-                <div class="btn-row draw-reveal" style="--r-delay:1.08s">
+                <div class="btn-row draw-reveal" style="--r-delay:0.56s">
                   <a class="pill-btn pill-btn--solid" href="./works.html">Selected Works &rarr;</a>
                   <a class="pill-btn pill-btn--outline" href="https://zipsolutions.co/" rel="noopener">zipsolutions.co &nearr;</a>
                 </div>
-                <div class="stage-meter tabular draw-reveal" style="--r-delay:1.22s">
-                  <span id="s1-label">Drawing thin lines</span>
+                <div class="stage-meter tabular draw-reveal" style="--r-delay:0.68s">
+                  <span id="s1-label">Drawing line art</span>
                   <span class="meter-bar"><span id="s1-bar"></span></span>
                 </div>
               </div>
@@ -228,33 +227,27 @@
       </div>
     </section>
 
-    <!-- SECTION 02: Full-Bleed Thin-Line Drawing -> Scroll-Colorized Colombo Sunset Sky-Bridge + 3 Page Portals -->
+    <!-- SECTION 02: Full-Bleed Complete Line Art -> Scroll-Colorized Colombo Sunset Sky-Bridge + 3 Page Portals -->
     <section id="section-2" class="scroll-stage" aria-labelledby="s2-heading">
       <div class="stage-viewport">
-        <img class="stage-fallback" src="./art/sec2-paint.jpg?v=v8" width="2560" height="1440" loading="lazy" alt="Tharusha Nuwansara standing on a heritage sandstone rooftop sky-bridge overlooking Colombo palms, terracotta roofs, and the Indian Ocean at orange sunset beside a copper clockwork gyroscope" />
+        <picture class="stage-picture">
+          <source media="(max-aspect-ratio: 19/20)" srcset="./art/sec2-paint-mobile.jpg?v=v9" />
+          <img class="stage-fallback" src="./art/sec2-paint.jpg?v=v9" width="2560" height="1440" loading="lazy" alt="Tharusha Nuwansara standing on a heritage sandstone rooftop sky-bridge overlooking Colombo palms, terracotta roofs, and the Indian Ocean at orange sunset beside a copper clockwork gyroscope" />
+        </picture>
         <canvas class="stage-canvas" id="gl-stage-2" aria-hidden="true"></canvas>
 
         <div class="stage-overlay stage-overlay--dark">
           <div class="rail">
             <div class="sec2-head">
-              <div class="draw-head-wrap" id="s2-draw-wrap">
-                <h2 id="s2-heading" class="stage-h2 draw-heading">
-                  <span class="draw-word" style="--w-idx:0" data-word="Software">Software</span>
-                  <span class="draw-word" style="--w-idx:1" data-word="Built">Built</span>
-                  <span class="draw-word" style="--w-idx:2" data-word="for">for</span>
-                  <span class="draw-word" style="--w-idx:3" data-word="Real">Real</span>
-                  <span class="draw-word" style="--w-idx:4" data-word="Floors.">Floors.</span>
-                </h2>
-                <div class="draft-rule" aria-hidden="true"><span class="draft-tick"></span><span class="draft-line"></span><span class="draft-nib"></span></div>
-              </div>
-              <div class="stage-meter tabular draw-reveal" style="--r-delay:0.85s">
+              <h2 id="s2-heading" class="stage-h2 kin-heading">Software Built for Real Floors.</h2>
+              <div class="stage-meter tabular draw-reveal" style="--r-delay:0.52s">
                 <span id="s2-label">Scroll to colorize</span>
                 <span class="meter-bar"><span id="s2-bar"></span></span>
               </div>
             </div>
 
             <div class="portal-grid">
-              <a class="portal-card draw-reveal" style="--r-delay:0.55s" href="./works.html">
+              <a class="portal-card draw-reveal" style="--r-delay:0.34s" href="./works.html">
                 <div>
                   <span class="portal-kicker">01 / Systems</span>
                   <h3>Selected Works (8)</h3>
@@ -263,7 +256,7 @@
                 <span class="portal-link-row">Open Works &rarr;</span>
               </a>
 
-              <a class="portal-card draw-reveal" style="--r-delay:0.72s" href="./dispatches.html">
+              <a class="portal-card draw-reveal" style="--r-delay:0.46s" href="./dispatches.html">
                 <div>
                   <span class="portal-kicker">02 / Reliability</span>
                   <h3>Dispatches &amp; Simulator</h3>
@@ -272,7 +265,7 @@
                 <span class="portal-link-row">Open Dispatches &rarr;</span>
               </a>
 
-              <a class="portal-card draw-reveal" style="--r-delay:0.89s" href="./about.html">
+              <a class="portal-card draw-reveal" style="--r-delay:0.58s" href="./about.html">
                 <div>
                   <span class="portal-kicker">03 / Provenance</span>
                   <h3>Biography &amp; Dossier</h3>
@@ -441,9 +434,10 @@
       function createStage(cfg) {
         var section = document.getElementById(cfg.sectionId);
         var canvas = document.getElementById(cfg.canvasId);
+        var viewport = section ? section.querySelector('.stage-viewport') : null;
         var barEl = document.getElementById(cfg.barId);
         var labelEl = document.getElementById(cfg.labelId);
-        if (!section || !canvas) return null;
+        if (!section || !canvas || !viewport) return null;
 
         var gl = canvas.getContext('webgl', { alpha: false, antialias: false }) ||
                  canvas.getContext('experimental-webgl');
@@ -483,12 +477,24 @@
         var uOrigin = gl.getUniformLocation(prog, 'uOrigin');
         var uFocal = gl.getUniformLocation(prog, 'uFocal');
 
-        var texThin = null, texPaint = null, ready = 0;
+        var texThin = null, texPaint = null;
+        var currentMode = null;
+        var loadGen = 0;
+
         var state = {
           section: section,
           canvas: canvas,
+          viewport: viewport,
           docTop: 0,
           trackSpan: 1,
+          cssW: 1,
+          cssH: 1,
+          texW: 1920,
+          texH: 1080,
+          focalX: cfg.focalX,
+          focalY: cfg.focalY,
+          originX: cfg.originX,
+          originY: cfg.originY,
           drawStarted: cfg.autoStart,
           drawElapsed: 0,
           drawDuration: cfg.drawDuration,
@@ -512,18 +518,63 @@
           return t;
         }
 
-        function resize() {
-          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-          var w = Math.max(1, Math.floor(window.innerWidth * dpr));
-          var h = Math.max(1, Math.floor(window.innerHeight * dpr));
-          canvas.width = w;
-          canvas.height = h;
-          gl.viewport(0, 0, w, h);
-          state.docTop = section.offsetTop;
-          state.trackSpan = Math.max(1, section.offsetHeight - window.innerHeight);
+        function loadPair(isPortrait) {
+          var mode = isPortrait ? 'portrait' : 'landscape';
+          if (currentMode === mode) return;
+          currentMode = mode;
+          loadGen += 1;
+          var gen = loadGen;
+          var thinSrc = isPortrait ? cfg.mobileThinUrl : cfg.thinUrl;
+          var paintSrc = isPortrait ? cfg.mobilePaintUrl : cfg.paintUrl;
+          state.focalX = isPortrait ? cfg.mobileFocalX : cfg.focalX;
+          state.focalY = isPortrait ? cfg.mobileFocalY : cfg.focalY;
+          state.originX = isPortrait ? cfg.mobileOriginX : cfg.originX;
+          state.originY = isPortrait ? cfg.mobileOriginY : cfg.originY;
+
+          var done = 0;
+          var loadedT = null, loadedP = null;
+          function commit() {
+            if (gen !== loadGen || done < 2) return;
+            if (texThin) gl.deleteTexture(texThin);
+            if (texPaint) gl.deleteTexture(texPaint);
+            texThin = makeTex(0, loadedT);
+            texPaint = makeTex(1, loadedP);
+            state.texW = loadedP.naturalWidth || (isPortrait ? 1440 : 2560);
+            state.texH = loadedP.naturalHeight || (isPortrait ? 2560 : 1440);
+            state.ready = true;
+            state.render();
+            wake();
+          }
+          var imT = new Image();
+          imT.onload = function () { loadedT = imT; done += 1; commit(); };
+          imT.src = thinSrc;
+          var imP = new Image();
+          imP.onload = function () { loadedP = imP; done += 1; commit(); };
+          imP.src = paintSrc;
         }
-        resize();
-        state.resize = resize;
+
+        function resize() {
+          var rect = viewport.getBoundingClientRect();
+          var cssW = Math.max(1, rect.width || window.innerWidth);
+          var cssH = Math.max(1, rect.height || window.innerHeight);
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          state.cssW = cssW;
+          state.cssH = cssH;
+          var bw = Math.max(1, Math.round(cssW * dpr));
+          var bh = Math.max(1, Math.round(cssH * dpr));
+          if (canvas.width !== bw || canvas.height !== bh) {
+            canvas.width = bw;
+            canvas.height = bh;
+          }
+          gl.viewport(0, 0, canvas.width, canvas.height);
+          state.docTop = section.offsetTop;
+          state.trackSpan = Math.max(1, section.offsetHeight - cssH);
+
+          var wantPortrait = currentMode === 'portrait'
+            ? (cssH > cssW * 0.95)
+            : (cssH > cssW * 1.05);
+          loadPair(wantPortrait);
+        }
 
         state.render = function () {
           if (!state.ready) return;
@@ -532,12 +583,12 @@
           gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, texPaint);
           gl.uniform1i(uThin, 0);
           gl.uniform1i(uPaint, 1);
-          gl.uniform2f(uViewRes, canvas.width, canvas.height);
-          gl.uniform2f(uTexRes, 1920, 1080);
+          gl.uniform2f(uViewRes, state.cssW, state.cssH);
+          gl.uniform2f(uTexRes, state.texW, state.texH);
           gl.uniform1f(uDraw, state.draw);
           gl.uniform1f(uColor, state.color);
-          gl.uniform2f(uOrigin, cfg.originX, cfg.originY);
-          gl.uniform2f(uFocal, cfg.focalX, cfg.focalY);
+          gl.uniform2f(uOrigin, state.originX, state.originY);
+          gl.uniform2f(uFocal, state.focalX, state.focalY);
           gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 
           if (barEl) {
@@ -547,22 +598,21 @@
             var pct = Math.round(state.color * 100);
             var txt = pct >= 99 ? 'Colorized · 100%'
               : pct > 2 ? 'Colorizing · ' + pct + '%'
-              : state.draw < 0.96 ? 'Drawing thin lines · ' + Math.round(state.draw * 100) + '%'
+              : state.draw < 0.96 ? 'Drawing line art · ' + Math.round(state.draw * 100) + '%'
               : 'Scroll to colorize';
             if (labelEl.textContent !== txt) labelEl.textContent = txt;
           }
         };
 
-        function onLoad() {
-          ready += 1;
-          if (ready === 2) {
-            state.ready = true;
+        resize();
+        state.resize = resize;
+        if ('ResizeObserver' in window) {
+          var ro = new ResizeObserver(function () {
+            resize();
             state.render();
-            wake();
-          }
+          });
+          ro.observe(viewport);
         }
-        var imT = new Image(); imT.onload = function () { texThin = makeTex(0, imT); onLoad(); }; imT.src = cfg.thinUrl;
-        var imP = new Image(); imP.onload = function () { texPaint = makeTex(1, imP); onLoad(); }; imP.src = cfg.paintUrl;
         return state;
       }
 
@@ -572,28 +622,40 @@
           canvasId: 'gl-stage-1',
           barId: 's1-bar',
           labelId: 's1-label',
-          thinUrl: './art/hero-thin.jpg?v=v8',
-          paintUrl: './art/hero-paint.jpg?v=v8',
+          thinUrl: './art/hero-thin.jpg?v=v9',
+          paintUrl: './art/hero-paint.jpg?v=v9',
+          mobileThinUrl: './art/hero-thin-mobile.jpg?v=v9',
+          mobilePaintUrl: './art/hero-paint-mobile.jpg?v=v9',
           autoStart: true,
-          drawDuration: 4.2,
-          originX: 0.68,
+          drawDuration: 3.4,
+          originX: 0.62,
           originY: 0.54,
-          focalX: 0.84,
-          focalY: 0.52
+          focalX: 0.58,
+          focalY: 0.50,
+          mobileOriginX: 0.50,
+          mobileOriginY: 0.54,
+          mobileFocalX: 0.50,
+          mobileFocalY: 0.52
         }),
         createStage({
           sectionId: 'section-2',
           canvasId: 'gl-stage-2',
           barId: 's2-bar',
           labelId: 's2-label',
-          thinUrl: './art/sec2-thin.jpg?v=v8',
-          paintUrl: './art/sec2-paint.jpg?v=v8',
+          thinUrl: './art/sec2-thin.jpg?v=v9',
+          paintUrl: './art/sec2-paint.jpg?v=v9',
+          mobileThinUrl: './art/sec2-thin-mobile.jpg?v=v9',
+          mobilePaintUrl: './art/sec2-paint-mobile.jpg?v=v9',
           autoStart: false,
-          drawDuration: 3.8,
-          originX: 0.66,
-          originY: 0.54,
-          focalX: 0.66,
-          focalY: 0.54
+          drawDuration: 3.2,
+          originX: 0.58,
+          originY: 0.52,
+          focalX: 0.56,
+          focalY: 0.52,
+          mobileOriginX: 0.50,
+          mobileOriginY: 0.52,
+          mobileFocalX: 0.50,
+          mobileFocalY: 0.54
         })
       ].filter(Boolean);
 
@@ -672,7 +734,45 @@
         wake();
       }
 
-      /* One-Shot Architectural Text-Drawing Reveals (Zero Scroll-Polling) */
+      /* Progressive-Enhancement Masked Character Curtain-Rise Heading Splitter */
+      if (!prefersReduced) {
+        document.querySelectorAll('.kin-heading').forEach(function (el) {
+          var full = (el.textContent || '').trim().replace(/\s+/g, ' ');
+          if (!full) return;
+          el.textContent = '';
+          var sr = document.createElement('span');
+          sr.className = 'sr-only';
+          sr.textContent = full;
+          var vis = document.createElement('span');
+          vis.className = 'kin-visual';
+          vis.setAttribute('aria-hidden', 'true');
+          var words = full.split(' ');
+          var cIdx = 0;
+          words.forEach(function (word, wi) {
+            var wSpan = document.createElement('span');
+            wSpan.className = 'kin-word';
+            for (var i = 0; i < word.length; i += 1) {
+              var mask = document.createElement('span');
+              mask.className = 'kin-mask';
+              var ch = document.createElement('span');
+              ch.className = 'kin-char';
+              ch.style.setProperty('--c-idx', String(cIdx));
+              ch.textContent = word[i];
+              mask.appendChild(ch);
+              wSpan.appendChild(mask);
+              cIdx += 1;
+            }
+            vis.appendChild(wSpan);
+            if (wi < words.length - 1) {
+              vis.appendChild(document.createTextNode(' '));
+            }
+          });
+          el.appendChild(sr);
+          el.appendChild(vis);
+        });
+      }
+
+      /* One-Shot Compositor Reveals (Zero Scroll-Polling) */
       var s1El = document.getElementById('section-1');
       var s2El = document.getElementById('section-2');
       if (prefersReduced) {
