@@ -14,17 +14,17 @@
   <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48x48.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
   <link rel="alternate" type="text/plain" href="https://nuwansaratharusha.github.io/llms.txt" title="LLM Entity Dossier" />
-  <link rel="preload" as="image" href="./art/hero-thin.jpg?v=v9" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
-  <link rel="preload" as="image" href="./art/hero-paint.jpg?v=v9" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
-  <link rel="preload" as="image" href="./art/hero-thin-mobile.jpg?v=v9" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
-  <link rel="preload" as="image" href="./art/hero-paint-mobile.jpg?v=v9" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-thin.jpg?v=v10" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-paint.jpg?v=v10" media="(min-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-thin-mobile.jpg?v=v10" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
+  <link rel="preload" as="image" href="./art/hero-paint-mobile.jpg?v=v10" media="(max-aspect-ratio: 19/20)" fetchpriority="high" />
   <script>if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-anim');}</script>
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Tharusha Nuwansara — Founder of Zip Solutions &amp; Creator of Faultless AI" />
   <meta property="og:description" content="Official monograph, software systems, and publications of Tharusha Nuwansara — founder of Zip Solutions (zipsolutions.co) and creator of Faultless AI." />
   <meta property="og:url" content="https://nuwansaratharusha.github.io/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/228377590?v=4" />
-  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/hero-paint.jpg?v=v9" />
+  <meta property="og:image" content="https://nuwansaratharusha.github.io/art/hero-paint.jpg?v=v10" />
   <meta property="profile:first_name" content="Tharusha" />
   <meta property="profile:last_name" content="Nuwansara" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -198,8 +198,8 @@
     <section id="section-1" class="scroll-stage" aria-labelledby="s1-heading">
       <div class="stage-viewport">
         <picture class="stage-picture">
-          <source media="(max-aspect-ratio: 19/20)" srcset="./art/hero-paint-mobile.jpg?v=v9" />
-          <img class="stage-fallback" src="./art/hero-paint.jpg?v=v9" width="2560" height="1440" fetchpriority="high" alt="Tharusha Nuwansara working on an aluminum laptop at an antique walnut reading table with a crystal prism inside a sunlit old-world heritage library" />
+          <source media="(max-aspect-ratio: 19/20)" srcset="./art/hero-paint-mobile.jpg?v=v10" />
+          <img class="stage-fallback" src="./art/hero-paint.jpg?v=v10" width="2560" height="1440" fetchpriority="high" alt="Tharusha Nuwansara working on an aluminum laptop at an antique walnut reading table with a crystal prism inside a sunlit old-world heritage library" />
         </picture>
         <canvas class="stage-canvas" id="gl-stage-1" aria-hidden="true"></canvas>
 
@@ -217,7 +217,7 @@
                   <a class="pill-btn pill-btn--outline" href="https://zipsolutions.co/" rel="noopener">zipsolutions.co &nearr;</a>
                 </div>
                 <div class="stage-meter tabular draw-reveal" style="--r-delay:0.68s">
-                  <span id="s1-label">Drawing line art</span>
+                  <span id="s1-label">Sketching pencil</span>
                   <span class="meter-bar"><span id="s1-bar"></span></span>
                 </div>
               </div>
@@ -231,8 +231,8 @@
     <section id="section-2" class="scroll-stage" aria-labelledby="s2-heading">
       <div class="stage-viewport">
         <picture class="stage-picture">
-          <source media="(max-aspect-ratio: 19/20)" srcset="./art/sec2-paint-mobile.jpg?v=v9" />
-          <img class="stage-fallback" src="./art/sec2-paint.jpg?v=v9" width="2560" height="1440" loading="lazy" alt="Tharusha Nuwansara standing on a heritage sandstone rooftop sky-bridge overlooking Colombo palms, terracotta roofs, and the Indian Ocean at orange sunset beside a copper clockwork gyroscope" />
+          <source media="(max-aspect-ratio: 19/20)" srcset="./art/sec2-paint-mobile.jpg?v=v10" />
+          <img class="stage-fallback" src="./art/sec2-paint.jpg?v=v10" width="2560" height="1440" loading="lazy" alt="Tharusha Nuwansara standing on a heritage sandstone rooftop sky-bridge overlooking Colombo palms, terracotta roofs, and the Indian Ocean at orange sunset beside a copper clockwork gyroscope" />
         </picture>
         <canvas class="stage-canvas" id="gl-stage-2" aria-hidden="true"></canvas>
 
@@ -410,14 +410,43 @@
         '  vec3 thinCol = texture2D(uThin, uv).rgb;',
         '  vec3 paintCol = texture2D(uPaint, uv).rgb;',
         '',
-        '  /* Stage 1: Slow architectural 1px thin-line drawing spreading across ivory paper */',
-        '  float dDist = length((uv - uOrigin) * vec2(1.15, 1.0));',
-        '  float drawField = dDist * 0.72 + fbm(uv * 6.0 + vec2(1.4, 0.6)) * 0.34;',
-        '  float drawFront = uDraw * 1.48 - 0.04;',
-        '  float drawMask = smoothstep(drawField - 0.14, drawField + 0.03, drawFront);',
-        '  float tipGlow = exp(-pow((drawField - drawFront) / 0.045, 2.0)) * smoothstep(0.02, 0.15, uDraw) * (1.0 - smoothstep(0.90, 1.0, uDraw));',
-        '  vec3 col = mix(paper, thinCol, drawMask);',
-        '  col -= vec3(0.06, 0.045, 0.025) * tipGlow * (1.0 - thinCol.r);',
+        '  /* Stage 1: Slow 2-pass anisotropic directional 2H pencil-stroke drafting reveal */',
+        '  float thinLum = dot(thinCol, vec3(0.299, 0.587, 0.114));',
+        '  float inkStrength = clamp((0.955 - thinLum) * 2.6, 0.0, 1.0);',
+        '  float dDist = length((uv - uOrigin) * vec2(1.08, 0.96));',
+        '  float sweep = dDist * 0.68 + fbm(uv * 5.2 + vec2(1.4, 0.6)) * 0.24;',
+        '',
+        '  /* Anisotropic hand-drafting stroke fields (45 deg & -32 deg) */',
+        '  vec2 p = uv - uOrigin;',
+        '  vec2 rotA = vec2(p.x * 0.7071 - p.y * 0.7071, p.x * 0.7071 + p.y * 0.7071);',
+        '  vec2 rotB = vec2(p.x * 0.8480 + p.y * 0.5299, -p.x * 0.5299 + p.y * 0.8480);',
+        '  float strokeA = noise(vec2(rotA.x * 16.0, rotA.y * 155.0) + vec2(2.1, 0.7));',
+        '  float strokeB = noise(vec2(rotB.x * 18.0, rotB.y * 140.0) + vec2(5.4, 3.2));',
+        '  float tooth = noise(uv * vec2(420.0, 420.0));',
+        '',
+        '  /* Pass 1: primary light contour lay-in (arrives first on strong graphite edges) */',
+        '  float p1Prog = clamp(uDraw * 1.28, 0.0, 1.0);',
+        '  float p1Field = sweep + (strokeA - 0.5) * 0.16 + (1.0 - inkStrength) * 0.18;',
+        '  float p1Front = p1Prog * 1.38 - 0.06;',
+        '  float pass1 = smoothstep(p1Field - 0.055, p1Field + 0.018, p1Front);',
+        '',
+        '  /* Pass 2: cross-hatched delicate secondary lines & tonal whisper */',
+        '  float p2Prog = smoothstep(0.18, 1.0, uDraw);',
+        '  float p2Field = sweep * 0.94 + (strokeB - 0.5) * 0.19 + (1.0 - inkStrength) * 0.08;',
+        '  float p2Front = p2Prog * 1.36 - 0.06;',
+        '  float pass2 = smoothstep(p2Field - 0.075, p2Field + 0.025, p2Front);',
+        '',
+        '  float pencilReveal = clamp(max(pass1 * 0.62, pass2), 0.0, 1.0);',
+        '  if (uDraw >= 0.995) { pencilReveal = 1.0; }',
+        '',
+        '  /* Active graphite lead edge & cotton-paper tooth texture */',
+        '  float lead1 = exp(-pow((p1Field - p1Front) / 0.032, 2.0)) * smoothstep(0.01, 0.08, uDraw) * (1.0 - smoothstep(0.76, 0.94, uDraw));',
+        '  float lead2 = exp(-pow((p2Field - p2Front) / 0.036, 2.0)) * smoothstep(0.20, 0.34, uDraw) * (1.0 - smoothstep(0.88, 0.99, uDraw));',
+        '  float activeLead = max(lead1 * 0.65, lead2 * 0.55) * (0.55 + 0.45 * tooth);',
+        '  float grainMix = mix(pencilReveal, pencilReveal * (0.72 + 0.28 * tooth), activeLead);',
+        '',
+        '  vec3 col = mix(paper, thinCol, grainMix);',
+        '  col -= vec3(0.042, 0.042, 0.048) * activeLead * inkStrength;',
         '',
         '  /* Stage 2: Scroll-driven organic sunlit oil colorization blooming over thin lines */',
         '  float cDist = length((uv - vec2(uOrigin.x - 0.16, 0.72)) * vec2(0.95, 1.05));',
@@ -598,7 +627,7 @@
             var pct = Math.round(state.color * 100);
             var txt = pct >= 99 ? 'Colorized · 100%'
               : pct > 2 ? 'Colorizing · ' + pct + '%'
-              : state.draw < 0.96 ? 'Drawing line art · ' + Math.round(state.draw * 100) + '%'
+              : state.draw < 0.96 ? 'Sketching pencil · ' + Math.round(state.draw * 100) + '%'
               : 'Scroll to colorize';
             if (labelEl.textContent !== txt) labelEl.textContent = txt;
           }
@@ -622,12 +651,12 @@
           canvasId: 'gl-stage-1',
           barId: 's1-bar',
           labelId: 's1-label',
-          thinUrl: './art/hero-thin.jpg?v=v9',
-          paintUrl: './art/hero-paint.jpg?v=v9',
-          mobileThinUrl: './art/hero-thin-mobile.jpg?v=v9',
-          mobilePaintUrl: './art/hero-paint-mobile.jpg?v=v9',
+          thinUrl: './art/hero-thin.jpg?v=v10',
+          paintUrl: './art/hero-paint.jpg?v=v10',
+          mobileThinUrl: './art/hero-thin-mobile.jpg?v=v10',
+          mobilePaintUrl: './art/hero-paint-mobile.jpg?v=v10',
           autoStart: true,
-          drawDuration: 3.4,
+          drawDuration: 8.4,
           originX: 0.62,
           originY: 0.54,
           focalX: 0.58,
@@ -635,19 +664,19 @@
           mobileOriginX: 0.50,
           mobileOriginY: 0.54,
           mobileFocalX: 0.50,
-          mobileFocalY: 0.52
+          mobileFocalY: 0.54
         }),
         createStage({
           sectionId: 'section-2',
           canvasId: 'gl-stage-2',
           barId: 's2-bar',
           labelId: 's2-label',
-          thinUrl: './art/sec2-thin.jpg?v=v9',
-          paintUrl: './art/sec2-paint.jpg?v=v9',
-          mobileThinUrl: './art/sec2-thin-mobile.jpg?v=v9',
-          mobilePaintUrl: './art/sec2-paint-mobile.jpg?v=v9',
+          thinUrl: './art/sec2-thin.jpg?v=v10',
+          paintUrl: './art/sec2-paint.jpg?v=v10',
+          mobileThinUrl: './art/sec2-thin-mobile.jpg?v=v10',
+          mobilePaintUrl: './art/sec2-paint-mobile.jpg?v=v10',
           autoStart: false,
-          drawDuration: 3.2,
+          drawDuration: 7.4,
           originX: 0.58,
           originY: 0.52,
           focalX: 0.56,
@@ -692,13 +721,14 @@
           if (st.drawStarted && st.draw < 1.0) {
             st.drawElapsed += dt;
             var lin = Math.min(1.0, st.drawElapsed / st.drawDuration);
-            /* Slow meditative ease-out drawing curve */
-            st.draw = 1.0 - Math.pow(1.0 - lin, 1.85);
+            /* Slow, steady realistic pencil drafting curve (no rushed start) */
+            var s = lin * lin * (3.0 - 2.0 * lin);
+            st.draw = 0.42 * lin + 0.58 * s;
             keep = true;
           }
           var diff = st.targetColor - st.color;
-          if (Math.abs(diff) > 0.0018) {
-            st.color += diff * 0.065;
+          if (Math.abs(diff) > 0.0012) {
+            st.color += diff * 0.042;
             keep = true;
           } else {
             st.color = st.targetColor;
