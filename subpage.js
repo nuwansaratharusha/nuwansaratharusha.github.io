@@ -74,7 +74,7 @@
     fills.forEach(function (b, i) {
       b.style.transitionDelay = prefersReduced ? '0ms' : (i * 22) + 'ms';
       b.style.transform = 'scaleY(' + (storm ? stormH[i] : guardH[i]) + ')';
-      b.style.backgroundColor = storm ? '#ef4444' : '#10b981';
+      b.style.backgroundColor = storm ? 'rgba(255, 255, 255, 0.38)' : '#ffffff';
     });
     function up(el, t, cls) { if (!el) return; el.textContent = t; el.className = 'sim-val ' + cls; }
     if (storm) {
